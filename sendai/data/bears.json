@@ -1,12 +1,50 @@
 {
-  "generatedAt": "2026-12-02T12:06+09:00",
+  "generatedAt": "2026-12-03T11:44+09:00",
   "source": {
     "label": "出典：宮城県「令和8年度クマ目撃等情報」",
-    "asOf": "令和8年11月30日9時時点",
+    "asOf": "令和8年12月2日9時時点",
     "url": "https://www.pref.miyagi.jp/"
   },
   "alerts": [],
   "items": [
+    {
+      "id": "bear-2026-1475",
+      "category": "wildlife",
+      "type": "bear-official",
+      "typeLabel": "クマ（宮城県の目撃等情報）",
+      "typeIcon": "🐾",
+      "official": true,
+      "title": "青葉区 芋沢でクマ目撃（１頭）",
+      "summary": "11月30日 16:30ごろ、青葉区芋沢字青野木305でクマの目撃（１頭）。市街地判定: 住居集合地域等以外。",
+      "source": "宮城県「令和8年度クマ目撃等情報」",
+      "url": "https://www.pref.miyagi.jp/",
+      "published": "2026-11-30T16:30+09:00",
+      "place": "芋沢",
+      "placeKind": "area",
+      "matched": "芋沢",
+      "ward": "青葉区",
+      "lat": 38.2979,
+      "lng": 140.77186
+    },
+    {
+      "id": "bear-2026-1473",
+      "category": "wildlife",
+      "type": "bear-official",
+      "typeLabel": "クマ（宮城県の目撃等情報）",
+      "typeIcon": "🐾",
+      "official": true,
+      "title": "太白区 秋保町長袋でクマ痕跡（１頭）",
+      "summary": "11月29日 13:30ごろ、太白区秋保町長袋字清水久保地内でクマの痕跡（１頭）。市街地判定: 住居集合地域等以外。",
+      "source": "宮城県「令和8年度クマ目撃等情報」",
+      "url": "https://www.pref.miyagi.jp/",
+      "published": "2026-11-29T13:30+09:00",
+      "place": "秋保町長袋",
+      "placeKind": "area",
+      "matched": "秋保町長袋",
+      "ward": "太白区",
+      "lat": 38.2633,
+      "lng": 140.66742
+    },
     {
       "id": "bear-2026-1469",
       "category": "wildlife",
@@ -27,6 +65,25 @@
       "lng": 140.82107
     },
     {
+      "id": "bear-2026-1472",
+      "category": "wildlife",
+      "type": "bear-official",
+      "typeLabel": "クマ（宮城県の目撃等情報）",
+      "typeIcon": "🐾",
+      "official": true,
+      "title": "青葉区 上愛子でクマ目撃（１頭）",
+      "summary": "11月27日 01:40ごろ、青葉区上愛子字上十三枚田10でクマの目撃（１頭）。市街地判定: 住居集合地域等以外。",
+      "source": "宮城県「令和8年度クマ目撃等情報」",
+      "url": "https://www.pref.miyagi.jp/",
+      "published": "2026-11-27T01:40+09:00",
+      "place": "上愛子",
+      "placeKind": "area",
+      "matched": "上愛子",
+      "ward": "青葉区",
+      "lat": 38.27011,
+      "lng": 140.75573
+    },
+    {
       "id": "bear-2026-1468",
       "category": "wildlife",
       "type": "bear-official",
@@ -42,8 +99,8 @@
       "placeKind": "area",
       "matched": "上愛子",
       "ward": "青葉区",
-      "lat": 38.27011,
-      "lng": 140.75573
+      "lat": 38.269778,
+      "lng": 140.756104
     },
     {
       "id": "bear-2026-1466",
@@ -137,8 +194,8 @@
       "placeKind": "area",
       "matched": "秋保町長袋",
       "ward": "太白区",
-      "lat": 38.2633,
-      "lng": 140.66742
+      "lat": 38.262968,
+      "lng": 140.667794
     },
     {
       "id": "bear-2026-1444",
@@ -194,8 +251,8 @@
       "placeKind": "area",
       "matched": "上愛子",
       "ward": "青葉区",
-      "lat": 38.269778,
-      "lng": 140.756104
+      "lat": 38.270166,
+      "lng": 140.75495
     },
     {
       "id": "bear-2026-1438",
@@ -251,8 +308,8 @@
       "placeKind": "area",
       "matched": "芋沢",
       "ward": "青葉区",
-      "lat": 38.2979,
-      "lng": 140.77186
+      "lat": 38.297568,
+      "lng": 140.772234
     }
   ]
 }
