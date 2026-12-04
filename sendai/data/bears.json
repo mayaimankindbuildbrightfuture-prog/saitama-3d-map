@@ -1,12 +1,31 @@
 {
-  "generatedAt": "2026-12-04T13:38+09:00",
+  "generatedAt": "2026-12-05T00:08+09:00",
   "source": {
     "label": "出典：宮城県「令和8年度クマ目撃等情報」",
-    "asOf": "令和8年12月3日9時時点",
+    "asOf": "令和8年12月4日9時時点",
     "url": "https://www.pref.miyagi.jp/"
   },
   "alerts": [],
   "items": [
+    {
+      "id": "bear-2026-1485",
+      "category": "wildlife",
+      "type": "bear-official",
+      "typeLabel": "クマ（宮城県の目撃等情報）",
+      "typeIcon": "🐾",
+      "official": true,
+      "title": "太白区でクマ目撃（１頭）",
+      "summary": "12月2日 16:10ごろ、太白区山田自由が丘でクマの目撃（１頭）。市街地判定: 住居集合地域等以外。",
+      "source": "宮城県「令和8年度クマ目撃等情報」",
+      "url": "https://www.pref.miyagi.jp/",
+      "published": "2026-12-02T16:10+09:00",
+      "place": "太白区",
+      "placeKind": "ward",
+      "matched": "太白区",
+      "ward": "太白区",
+      "lat": 38.22432,
+      "lng": 140.87715
+    },
     {
       "id": "bear-2026-1481",
       "category": "wildlife",
