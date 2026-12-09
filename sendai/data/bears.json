@@ -1,12 +1,31 @@
 {
-  "generatedAt": "2026-12-09T15:00+09:00",
+  "generatedAt": "2026-12-10T06:26+09:00",
   "source": {
     "label": "出典：宮城県「令和8年度クマ目撃等情報」",
-    "asOf": "令和8年12月8日9時時点",
+    "asOf": "令和8年12月9日9時時点",
     "url": "https://www.pref.miyagi.jp/"
   },
   "alerts": [],
   "items": [
+    {
+      "id": "bear-2026-1493",
+      "category": "wildlife",
+      "type": "bear-official",
+      "typeLabel": "クマ（宮城県の目撃等情報）",
+      "typeIcon": "🐾",
+      "official": true,
+      "title": "泉区 松森でクマ目撃（複数頭）",
+      "summary": "12月8日 09:00ごろ、泉区松森字戌亥沢でクマの目撃（複数頭）。市街地判定: 住居集合地域等以外。",
+      "source": "宮城県「令和8年度クマ目撃等情報」",
+      "url": "https://www.pref.miyagi.jp/",
+      "published": "2026-12-08T09:00+09:00",
+      "place": "松森",
+      "placeKind": "area",
+      "matched": "松森",
+      "ward": "泉区",
+      "lat": 38.3107,
+      "lng": 140.91495
+    },
     {
       "id": "bear-2026-1488",
       "category": "wildlife",
