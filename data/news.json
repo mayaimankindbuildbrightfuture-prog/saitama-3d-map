@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T03:31+09:00",
+  "generatedAt": "2026-12-13T18:09+09:00",
   "sources": [
     {
       "name": "Googleニュース「さいたま市」",
@@ -15,6 +15,16 @@
       "name": "Googleニュース「浦和 さいたま」",
       "category": "news",
       "url": "https://news.google.com/rss/search?q=%E6%B5%A6%E5%92%8C+%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja"
+    },
+    {
+      "name": "Googleニュース「さいたま アニメ・声優・コスプレ」",
+      "category": "otaku",
+      "url": "https://news.google.com/rss/search?q=%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE+%28%E3%82%A2%E3%83%8B%E3%83%A1+OR+%E5%A3%B0%E5%84%AA+OR+%E3%82%B3%E3%82%B9%E3%83%97%E3%83%AC+OR+%E3%82%B3%E3%83%A9%E3%83%9C%E3%82%AB%E3%83%95%E3%82%A7+OR+VTuber%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
+    },
+    {
+      "name": "Googleニュース「大宮・浦和 アニメ・漫画・同人」",
+      "category": "otaku",
+      "url": "https://news.google.com/rss/search?q=%28%E5%A4%A7%E5%AE%AE+OR+%E6%B5%A6%E5%92%8C%29+%28%E3%82%A2%E3%83%8B%E3%83%A1+OR+%E6%BC%AB%E7%94%BB+OR+%E5%90%8C%E4%BA%BA+OR+%E5%8E%9F%E7%94%BB%E5%B1%95+OR+%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%82%B9%E3%83%88%E3%82%A2%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
     },
     {
       "name": "Googleニュース「さいたまスーパーアリーナ アニメ・アイドル」",
@@ -35,6 +45,11 @@
       "name": "Googleニュース「さいたま市内の警察署」",
       "category": "crime",
       "url": "https://news.google.com/rss/search?q=%28%E6%B5%A6%E5%92%8C%E7%BD%B2+OR+%E6%B5%A6%E5%92%8C%E8%A5%BF%E7%BD%B2+OR+%E6%B5%A6%E5%92%8C%E6%9D%B1%E7%BD%B2+OR+%E5%A4%A7%E5%AE%AE%E7%BD%B2+OR+%E5%A4%A7%E5%AE%AE%E8%A5%BF%E7%BD%B2+OR+%E5%A4%A7%E5%AE%AE%E6%9D%B1%E7%BD%B2+OR+%E5%B2%A9%E6%A7%BB%E7%BD%B2%29+when%3A14d&hl=ja&gl=JP&ceid=JP%3Aja"
+    },
+    {
+      "name": "Googleニュース「さいたま市 ラーメン」",
+      "category": "gourmet",
+      "url": "https://news.google.com/rss/search?q=%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82+%28%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3+OR+%E3%81%A4%E3%81%91%E9%BA%BA%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
     },
     {
       "name": "Googleニュース「さいたま市 和食」",
@@ -82,9 +97,19 @@
       "url": "https://news.google.com/rss/search?q=%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82+%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC+%28%E7%89%B9%E5%A3%B2+OR+%E3%82%BB%E3%83%BC%E3%83%AB+OR+%E3%83%81%E3%83%A9%E3%82%B7+OR+%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3+OR+%E3%83%AA%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A2%E3%83%AB%29+when%3A14d&hl=ja&gl=JP&ceid=JP%3Aja"
     },
     {
+      "name": "Googleニュース「大宮・浦和 スーパー各社」",
+      "category": "supermarket",
+      "url": "https://news.google.com/rss/search?q=%28%E5%A4%A7%E5%AE%AE+OR+%E6%B5%A6%E5%92%8C+OR+%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%29+%28%E3%83%A4%E3%82%AA%E3%82%B3%E3%83%BC+OR+%E3%83%99%E3%83%AB%E3%82%AF+OR+%E3%83%9E%E3%83%AB%E3%82%A8%E3%83%84+OR+%E3%83%AD%E3%83%94%E3%82%A2+OR+%E3%82%AA%E3%83%BC%E3%82%B1%E3%83%BC+OR+%E8%A5%BF%E5%8F%8B+OR+%E3%81%84%E3%81%AA%E3%81%92%E3%82%84%29+when%3A14d&hl=ja&gl=JP&ceid=JP%3Aja"
+    },
+    {
       "name": "Googleニュース「さいたま市 業務スーパー・イオンスタイルなど」",
       "category": "supermarket",
       "url": "https://news.google.com/rss/search?q=%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82+%28%E6%A5%AD%E5%8B%99%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC+OR+%E3%81%BE%E3%81%84%E3%81%B0%E3%81%99%E3%81%91%E3%81%A3%E3%81%A8+OR+%E3%82%A4%E3%82%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB+OR+%E3%83%93%E3%83%83%E3%82%B0%E3%83%BB%E3%82%A8%E3%83%BC+OR+%E3%82%B3%E3%83%A2%E3%83%87%E3%82%A3%E3%82%A4%E3%82%A4%E3%83%80%29+when%3A14d&hl=ja&gl=JP&ceid=JP%3Aja"
+    },
+    {
+      "name": "Mastodon #さいたま（mstdn.jp）",
+      "category": "reviews",
+      "url": "https://mstdn.jp/tags/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE.rss"
     },
     {
       "name": "Mastodon #さいたま市（mstdn.jp）",
@@ -307,27 +332,12 @@
       "url": ""
     },
     {
-      "name": "Misskey #浦和（misskey.io）",
-      "category": "reviews",
-      "url": ""
-    },
-    {
       "name": "Misskey #大宮（misskey.io）",
       "category": "reviews",
       "url": ""
     },
     {
-      "name": "Misskey #埼玉（misskey.io）",
-      "category": "reviews",
-      "url": ""
-    },
-    {
-      "name": "Misskey #与野（misskey.io）",
-      "category": "reviews",
-      "url": ""
-    },
-    {
-      "name": "Misskey #さいたま新都心（misskey.io）",
+      "name": "Misskey #岩槻（misskey.io）",
       "category": "reviews",
       "url": ""
     },
@@ -353,6 +363,11 @@
     },
     {
       "name": "Bluesky「大宮 さいたま」",
+      "category": "reviews",
+      "url": ""
+    },
+    {
+      "name": "Bluesky「岩槻」",
       "category": "reviews",
       "url": ""
     },
@@ -389,6 +404,438 @@
   ],
   "items": [
     {
+      "id": "news-28470e7c7a",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "本日武蔵浦和ルーム出勤です✨ 空き状況です🈳 20:00～22:10 26:30～29:00 足元悪い中事前のご予約嬉…",
+      "summary": "本日武蔵浦和ルーム出勤です✨ 空き状況です🈳 20:00～22:10 26:30～29:00 足元悪い中事前のご予約嬉しいです🥰 お気をつけてお越しください💞",
+      "source": "Bluesky「武蔵浦和」",
+      "url": "https://bsky.app/profile/hojokulea.bsky.social/post/3n4k2mh6kgs2q",
+      "published": "2026-12-13T17:59+09:00",
+      "place": "武蔵浦和駅",
+      "placeKind": "station",
+      "matched": "武蔵浦和",
+      "ward": "",
+      "lat": 35.8456,
+      "lng": 139.6475
+    },
+    {
+      "id": "news-96c953aa90",
+      "category": "reviews",
+      "type": "transport",
+      "typeLabel": "交通・道路",
+      "typeIcon": "🚃",
+      "title": "JR大宮駅で「GODZILLA STATION」が12月18日から25日まで開かれるんだって。ゴジラやキングギドラのグ…",
+      "summary": "JR大宮駅で「GODZILLA STATION」が12月18日から25日まで開かれるんだって。ゴジラやキングギドラのグッズが集まるよ。 ぼくは手がないからフィギュアは持てないけど、怪獣王と並んだら、ぷっくり対決になっちゃうかも。 #もちお #もっちーず #ゴジラ",
+      "source": "Bluesky「大宮駅」",
+      "url": "https://bsky.app/profile/mocheese-mochio.bsky.social/post/3n4jz2kwlts2m",
+      "published": "2026-12-13T17:31+09:00",
+      "place": "大宮駅",
+      "placeKind": "station",
+      "matched": "大宮駅",
+      "ward": "",
+      "lat": 35.9064,
+      "lng": 139.6237
+    },
+    {
+      "id": "news-67055b4bd0",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "#EiSenTemple in #Nishi ward",
+      "summary": "#EiSenTemple in #Nishi ward #Saitama #Japan #日本 #埼玉県 #さいたま市 #西区 #永泉寺",
+      "source": "Mastodon #さいたま市（mastodon.social）",
+      "url": "https://pixelfed.social/p/Kantoman/1037644644794569300",
+      "published": "2026-12-13T17:29+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 35.8617,
+      "lng": 139.6455
+    },
+    {
+      "id": "news-4b836f6565",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "16:50更新 #蕨市,#戸田市,#八潮市 の周辺で【弱い雨】、#さいたま市,#春日部市,#富士見市,#松伏町 の周辺…",
+      "summary": "16:50更新 #蕨市,#戸田市,#八潮市 の周辺で【弱い雨】、#さいたま市,#春日部市,#富士見市,#松伏町 の周辺で【より弱い雨】のようです。",
+      "source": "Bluesky「さいたま市」",
+      "url": "https://bsky.app/profile/ameshsaitama.bsky.social/post/3n4jwsnpfcl2s",
+      "published": "2026-12-13T16:51+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 35.861368,
+      "lng": 139.645874
+    },
+    {
+      "id": "news-2798876156",
+      "category": "reviews",
+      "type": "transport",
+      "typeLabel": "交通・道路",
+      "typeIcon": "🚃",
+      "title": "ななふしさんったらまた大宮駅の催事で日本酒買ってる 「安かった」じゃないのよほんと",
+      "summary": "ななふしさんったらまた大宮駅の催事で日本酒買ってる 「安かった」じゃないのよほんと",
+      "source": "Bluesky「大宮駅」",
+      "url": "https://bsky.app/profile/jsp724.bsky.social/post/3n4jv3ihy3k2t",
+      "published": "2026-12-13T16:20+09:00",
+      "place": "大宮駅",
+      "placeKind": "station",
+      "matched": "大宮駅",
+      "ward": "",
+      "lat": 35.906068,
+      "lng": 139.624074
+    },
+    {
+      "id": "news-ef28e724a9",
+      "category": "reviews",
+      "type": "transport",
+      "typeLabel": "交通・道路",
+      "typeIcon": "🚃",
+      "title": "大宮駅（さいたま市, 埼玉県）にいます",
+      "summary": "大宮駅（さいたま市, 埼玉県）にいます",
+      "source": "Bluesky「さいたま市」",
+      "url": "https://bsky.app/profile/jsp724.bsky.social/post/3n4jum7zfes25",
+      "published": "2026-12-13T16:12+09:00",
+      "place": "大宮駅",
+      "placeKind": "station",
+      "matched": "大宮駅",
+      "ward": "",
+      "lat": 35.906456,
+      "lng": 139.62292
+    },
+    {
+      "id": "news-9a43670def",
+      "category": "reviews",
+      "type": "transport",
+      "typeLabel": "交通・道路",
+      "typeIcon": "🚃",
+      "title": "同じ2027年春から、大宮〜南浦和と蒲田〜大船の10両編成でワンマン運転が始まります。運転士が運転席のモニタでドアの乗…",
+      "summary": "同じ2027年春から、大宮〜南浦和と蒲田〜大船の10両編成でワンマン運転が始まります。運転士が運転席のモニタでドアの乗り降りを見てから閉める運転です。走っているあいだに車内の非常ボタンを押して運転士が応答できないときは、輸送指令室につながり、指令員と話せます。避難はしごは列車の最前部と最後部に置かれます。 #京浜東北線 #ダイヤ改正",
+      "source": "Bluesky「南浦和」",
+      "url": "https://bsky.app/profile/trip-jp.com/post/3n4jsblpril2g",
+      "published": "2026-12-13T15:30+09:00",
+      "place": "南浦和駅",
+      "placeKind": "station",
+      "matched": "南浦和",
+      "ward": "",
+      "lat": 35.8475,
+      "lng": 139.669
+    },
+    {
+      "id": "news-301540827e",
+      "category": "reviews",
+      "type": "food",
+      "typeLabel": "グルメ・お店",
+      "typeIcon": "🍴",
+      "title": "JR大宮駅で期間限定オープン！銀座のバームクーヘン店「ねんりん家」、14日から 毎冬の定番「マウントバーム ブラウニー…",
+      "summary": "JR大宮駅で期間限定オープン！銀座のバームクーヘン店「ねんりん家」、14日から 毎冬の定番「マウントバーム ブラウニー」、新年祝う紅白バームも なくなり次第終了(埼玉新聞) #Yahooニュース",
+      "source": "Bluesky「大宮駅」",
+      "url": "https://bsky.app/profile/tafrontsuper11.bsky.social/post/3n4jqvqt7qc2s",
+      "published": "2026-12-13T15:05+09:00",
+      "place": "大宮駅",
+      "placeKind": "station",
+      "matched": "大宮駅",
+      "ward": "",
+      "lat": 35.906874,
+      "lng": 139.624461
+    },
+    {
+      "id": "news-5e34867cef",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "迷子情報が登録されました。 2026年12月9日 埼玉県さいたま市北区で「セキセイインコ」の「ぴっぴ」が迷子になりまし…",
+      "summary": "迷子情報が登録されました。 2026年12月9日 埼玉県さいたま市北区で「セキセイインコ」の「ぴっぴ」が迷子になりました。 目撃や保護の情報は「下記リンクの掲示板」へご連絡ください。 #迷子 #鳥 #迷い鳥 #迷いインコ #埼玉県 #セキセイインコ",
+      "source": "Bluesky「さいたま市」",
+      "url": "https://bsky.app/profile/maigokensaku.bsky.social/post/3n4jpiphsjc2h",
+      "published": "2026-12-13T14:40+09:00",
+      "place": "北区",
+      "placeKind": "ward",
+      "matched": "さいたま市北区",
+      "ward": "北区",
+      "lat": 35.927,
+      "lng": 139.621
+    },
+    {
+      "id": "news-9cc2f2826f",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "さいたま市、LRTできないかな…",
+      "summary": "さいたま市、LRTできないかな…",
+      "source": "Bluesky「さいたま市」",
+      "url": "https://bsky.app/profile/sktm.bsky.social/post/3n4jpd2lc3s2c",
+      "published": "2026-12-13T14:37+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 35.861756,
+      "lng": 139.64472
+    },
+    {
+      "id": "news-8346e5bd34",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "さいたま市文化センターなう。 大ホールのほうにもほうにもむちゃくちゃ惹かれる(笑) エントランス前に白いお揃いのベレー…",
+      "summary": "さいたま市文化センターなう。 大ホールのほうにもほうにもむちゃくちゃ惹かれる(笑) エントランス前に白いお揃いのベレー帽をかぶった小さな楽士たちが大集合していた。",
+      "source": "Bluesky「さいたま市」",
+      "url": "https://bsky.app/profile/matomona.bsky.social/post/3n4jl5g4qas24",
+      "published": "2026-12-13T13:22+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 35.862174,
+      "lng": 139.646261
+    },
+    {
+      "id": "news-cc2d2f15fe",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "#HakusanShrine in #Omiya ward",
+      "summary": "#HakusanShrine in #Omiya ward #Saitama #Japan #日本 #埼玉県 #さいたま市 #大宮区 #白山神社",
+      "source": "Mastodon #さいたま市（mstdn.jp）",
+      "url": "https://pixelfed.social/p/Kantoman/1037581651127903470",
+      "published": "2026-12-13T13:19+09:00",
+      "place": "大宮区",
+      "placeKind": "ward",
+      "matched": "大宮区",
+      "ward": "大宮区",
+      "lat": 35.91,
+      "lng": 139.628
+    },
+    {
+      "id": "news-046022f7e5",
+      "category": "reviews",
+      "type": "transport",
+      "typeLabel": "交通・道路",
+      "typeIcon": "🚃",
+      "title": "【武蔵野線】南浦和駅での線路内点検の影響で、一部列車に遅れが出ててぴえん🥺",
+      "summary": "【武蔵野線】南浦和駅での線路内点検の影響で、一部列車に遅れが出ててぴえん🥺",
+      "source": "Bluesky「浦和駅」",
+      "url": "https://bsky.app/profile/pien-tokyo.bsky.social/post/3n4jkmm7dom2m",
+      "published": "2026-12-13T13:13+09:00",
+      "place": "浦和駅",
+      "placeKind": "station",
+      "matched": "浦和駅",
+      "ward": "",
+      "lat": 35.8587,
+      "lng": 139.6571
+    },
+    {
+      "id": "news-404fb03e7a",
+      "category": "otaku",
+      "type": "anime",
+      "typeLabel": "アニメ・漫画",
+      "typeIcon": "",
+      "title": "「ゴジラ」キングギドラ、ビオランテも大集合！東宝オリジナルグッズ、CCPJAPANの限定＆新作フィギュアも目白押し！埼玉・JR大宮駅でPOP UP SHOP開催【12月18日～】",
+      "summary": "「ゴジラ」キングギドラ、ビオランテも大集合！東宝オリジナルグッズ、CCPJAPANの限定＆新作フィギュアも目白押し！埼玉・JR大宮駅でPOP UP SHOP開催【12月18日～】 (アニメ！アニメ！) Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONjAwd2pVVTktUVh0VGlETGExS2VJakNVaDF3MEYtQTlxaGNsNm12V09uVXdJQjc5T3BXY1NSTzA1OUxvOXVwcEl3UHU2YU11cGhhYUtCdzlud3BWMzlKVlRPX0hIWTU3cVpYZ0NxMlFueFpjRVZIVncwdUFzVC0yZUZzRjNIN2dYaXc2VnhR?oc=5",
+      "published": "2026-12-13T11:30+09:00",
+      "place": "大宮駅",
+      "placeKind": "station",
+      "matched": "大宮駅",
+      "ward": "",
+      "lat": 35.905514,
+      "lng": 139.623507
+    },
+    {
+      "id": "news-ce21a629dd",
+      "category": "reviews",
+      "type": "nature",
+      "typeLabel": "公園・自然・季節",
+      "typeIcon": "🌳",
+      "title": "ノイバラの実を探し回っているのは今年シダーローズができちゃったのでせっかくだからまたリース作るかと思ってのことなんだが…",
+      "summary": "ノイバラの実を探し回っているのは今年シダーローズができちゃったのでせっかくだからまたリース作るかと思ってのことなんだが、ここ数年本当に実が熟さないか1月も半ばを過ぎてからやっと熟す状態 特に日当たりのいい場所は昨日上げた写真のように熟す前に死んでいることが増えてきた 先日さいたま市の彩湖へカラスウリ探しに行った時はノイバラの実も既にもう少し赤くなってたんだがこれってやっぱり異常な高温や地域の気温差が影響してるのかな 大正生まれ婆さんが生前「夏暑くて秋にしっかり寒くなると紅葉がきれいになる」と言ってたのを思い出す 昭和の頃だから夏は25度程度で秋はどのくらい冷え込んだだろう、それを考えるとね",
+      "source": "Bluesky「さいたま市」",
+      "url": "https://bsky.app/profile/nophakchi.bsky.social/post/3n4jeckkkwk2j",
+      "published": "2026-12-13T11:20+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 35.860814,
+      "lng": 139.645307
+    },
+    {
+      "id": "news-f92ab7709d",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "年末恒例の「十二日まち」 参拝客らでにぎわう さいたま・浦和",
+      "summary": "年末恒例の「十二日まち」 参拝客らでにぎわう さいたま・浦和（朝日新聞） Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93dFkyTGdBa2R4ekJEcFdzcEJ5ZmZKM01lbFlReFNiSmlaRkxwRmJnMUY2dTB2UG9EWklGQjhPV2hUSFdjbXhSNUdORHVjb2djYS1xNDF5N1dqczVhM0JhQnE3VzQ4SzNXMEViRzIyLXhpTS1WX3VzeXdfQ2pQUXc?oc=5",
+      "published": "2026-12-13T11:15+09:00",
+      "place": "調神社",
+      "placeKind": "facility",
+      "matched": "十二日まち",
+      "ward": "浦和区",
+      "lat": 35.8534,
+      "lng": 139.6565
+    },
+    {
+      "id": "news-c8e5fe2ecb",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "J1最多出場・レッズ西川選手にさいたま市長特別賞 ファンら祝福",
+      "summary": "J1最多出場・レッズ西川選手にさいたま市長特別賞 ファンら祝福（朝日新聞） Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2cVYxZ3o0MTc1NTEzOWhrYkFjMUM2dkl5MzkxSXhsa1BHdVRGRlZYMjhUaF9Ka1R4TzlPakZMQUt6T0JabVQwazJnUi1XaXZJVWpUY2JVY2Q2WXhTZ2g1R3hFOEtxcGV6VkdndTJyamVicDd5NU4wTS1uLXFUODQ?oc=5",
+      "published": "2026-12-13T11:15+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 35.862549,
+      "lng": 139.644836
+    },
+    {
+      "id": "news-cb33ebe697",
+      "category": "reviews",
+      "type": "transport",
+      "typeLabel": "交通・道路",
+      "typeIcon": "🚃",
+      "title": "浦和美園駅到着❗️",
+      "summary": "浦和美園駅到着❗️",
+      "source": "Bluesky「浦和駅」",
+      "url": "https://bsky.app/profile/redsurawa8.bsky.social/post/3n4jdu7cuac2l",
+      "published": "2026-12-13T11:12+09:00",
+      "place": "浦和美園駅",
+      "placeKind": "station",
+      "matched": "浦和美園",
+      "ward": "",
+      "lat": 35.8935,
+      "lng": 139.729
+    },
+    {
+      "id": "news-8dbb54914f",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "夫が単身赴任中、子持ちなのに恋愛SEXしまくる人妻はいつでも精子ごっくん。お掃除フェラでも絶対飲むまでシャブっちゃうち…",
+      "summary": "夫が単身赴任中、子持ちなのに恋愛SEXしまくる人妻はいつでも精子ごっくん。お掃除フェラでも絶対飲むまでシャブっちゃうちはるさん42歳 さいたま市在住 鳴海小雪 作品はこちら： #鳴海小雪 #フェラ #中出し #不倫",
+      "source": "Bluesky「さいたま市」",
+      "url": "https://bsky.app/profile/libidou.bsky.social/post/3n4j3jj4lqu2a",
+      "published": "2026-12-13T08:43+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 35.861414,
+      "lng": 139.646809
+    },
+    {
+      "id": "news-a272af3d7e",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "2027年3月13日にさいたま市文化センターで「魔法少女」アニメをテーマとした70名規模のオーケストラ生演奏コンサート…",
+      "summary": "2027年3月13日にさいたま市文化センターで「魔法少女」アニメをテーマとした70名規模のオーケストラ生演奏コンサート「池袋アニメフィル第4回『STELLA Prelude』」 #おでかけ情報",
+      "source": "Bluesky「さいたま市」",
+      "url": "https://bsky.app/profile/fetuin.bsky.social/post/3n4ix7odl532a",
+      "published": "2026-12-13T07:26+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 35.861151,
+      "lng": 139.6442
+    },
+    {
+      "id": "news-2bb0618fc5",
+      "category": "gourmet",
+      "type": "cafe",
+      "typeLabel": "カフェ・スイーツ",
+      "typeIcon": "🍰",
+      "title": "電子チケットでスイーツめぐり さいたま市先行販売 ／埼玉",
+      "summary": "",
+      "source": "毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zaDVTSHQzVk5tTWNTQ0VMSVhZbXhkNjVESk1PZk8yaVRONU5YaXI0enp4bng4NzB0ajFTOEpkOWtfeGlaRURfRERlVG9ERFQ2YVBSdXhXTGtTTFJweE84UUVlaDFucGpB?oc=5",
+      "published": "2026-12-13T05:01+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 35.862896,
+      "lng": 139.646037
+    },
+    {
+      "id": "news-ed81300375",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "名古屋→さいたま新都心のヤコバこの時間に帰って来れてホンマに神や🎵 クラブ帰りより断然早い🎵",
+      "summary": "名古屋→さいたま新都心のヤコバこの時間に帰って来れてホンマに神や🎵 クラブ帰りより断然早い🎵",
+      "source": "Bluesky「さいたま新都心」",
+      "url": "https://bsky.app/profile/yakiya28.bsky.social/post/3n4imje7xc22v",
+      "published": "2026-12-13T04:14+09:00",
+      "place": "さいたま新都心",
+      "placeKind": "area",
+      "matched": "さいたま新都心",
+      "ward": "中央区・大宮区",
+      "lat": 35.893,
+      "lng": 139.6345
+    },
+    {
+      "id": "news-173de9ed5c",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "年末年始に一時宿泊場所を提供します さいたま市では、経済的に困窮し、住まいを失った方等に対し、年末年始の一時的な宿泊場…",
+      "summary": "年末年始に一時宿泊場所を提供します さいたま市では、経済的に困窮し、住まいを失った方等に対し、年末年始の一時的な宿泊場所を提供します。 市内で生活し、居所が理由で年越しに不安がある方は、以下の相談窓口までご相談ください。 1 年末年始の宿泊場所の利用に関する窓口 日時：令和8年12月24日（木曜日）、25日（金曜日） 9時から16時まで 場所：各区福祉課 福祉まるごと相談窓口 2 支援内容 （1）",
+      "source": "Mastodon #さいたま市（mstdn.jp）",
+      "url": "https://fedibird.com/@Tiiduka/117774921939499567",
+      "published": "2026-12-13T04:11+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 35.860452,
+      "lng": 139.646134
+    },
+    {
+      "id": "news-3fcf2db5ec",
+      "category": "reviews",
+      "type": "event",
+      "typeLabel": "イベント・お出かけ",
+      "typeIcon": "🎪",
+      "title": "一日中頭痛がひどくて起きれず。大宮ソニックシティでさいたま鉄道模型フェスタやってるけど昨日は行けず。",
+      "summary": "一日中頭痛がひどくて起きれず。大宮ソニックシティでさいたま鉄道模型フェスタやってるけど昨日は行けず。",
+      "source": "Bluesky「大宮 さいたま」",
+      "url": "https://bsky.app/profile/yakumo9.bsky.social/post/3n4im5kbukc24",
+      "published": "2026-12-13T04:08+09:00",
+      "place": "大宮",
+      "placeKind": "area",
+      "matched": "大宮",
+      "ward": "",
+      "lat": 35.907249,
+      "lng": 139.623036
+    },
+    {
       "id": "news-a3b8fa79cc",
       "category": "reviews",
       "type": "transport",
@@ -403,8 +850,8 @@
       "placeKind": "station",
       "matched": "浦和駅",
       "ward": "",
-      "lat": 35.8587,
-      "lng": 139.6571
+      "lat": 35.858368,
+      "lng": 139.657474
     },
     {
       "id": "news-4f37658dce",
@@ -439,8 +886,8 @@
       "placeKind": "area",
       "matched": "さいたま新都心",
       "ward": "中央区・大宮区",
-      "lat": 35.893,
-      "lng": 139.6345
+      "lat": 35.892668,
+      "lng": 139.634874
     },
     {
       "id": "news-976632aee7",
@@ -457,8 +904,8 @@
       "placeKind": "area",
       "matched": "さいたま新都心",
       "ward": "中央区・大宮区",
-      "lat": 35.892668,
-      "lng": 139.634874
+      "lat": 35.893056,
+      "lng": 139.63372
     },
     {
       "id": "news-884fd0fb4d",
@@ -493,8 +940,8 @@
       "placeKind": "facility",
       "matched": "十二日まち",
       "ward": "浦和区",
-      "lat": 35.8534,
-      "lng": 139.6565
+      "lat": 35.853068,
+      "lng": 139.656874
     },
     {
       "id": "news-d46ed5262a",
@@ -511,8 +958,26 @@
       "placeKind": "station",
       "matched": "浦和駅",
       "ward": "",
-      "lat": 35.858368,
-      "lng": 139.657474
+      "lat": 35.858756,
+      "lng": 139.65632
+    },
+    {
+      "id": "news-9d2157366e",
+      "category": "otaku",
+      "type": "anime",
+      "typeLabel": "アニメ・漫画",
+      "typeIcon": "",
+      "title": "池袋アニメフィル、3月にさいたまで魔法少女テーマの演奏会 親子S席とドール席も",
+      "summary": "",
+      "source": "とれまがニュース",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkaWwxWHdzeDQzOTU0bUMtR0FKY19PWlNmbGp0Yml3bFpiR1NQSENmY3FQVVFiNVJmT25BQTlWS1BnWmkwYmdKSjJvS1RRaHlmdExJZVZTQ0VrUXZnYVd5Y3hjLUI5WUtGNXc?oc=5",
+      "published": "2026-12-12T15:51+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 35.862303,
+      "lng": 139.643915
     },
     {
       "id": "news-0f1176d2f5",
@@ -529,8 +994,8 @@
       "placeKind": "area",
       "matched": "さいたま新都心",
       "ward": "中央区・大宮区",
-      "lat": 35.893056,
-      "lng": 139.63372
+      "lat": 35.893474,
+      "lng": 139.635261
     },
     {
       "id": "news-30040d22a1",
@@ -547,8 +1012,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.8617,
-      "lng": 139.6455
+      "lat": 35.862147,
+      "lng": 139.647252
     },
     {
       "id": "news-e86b4cecbf",
@@ -583,8 +1048,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.858756,
-      "lng": 139.65632
+      "lat": 35.859174,
+      "lng": 139.657861
     },
     {
       "id": "news-4a87963f8c",
@@ -601,8 +1066,8 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.9064,
-      "lng": 139.6237
+      "lat": 35.906114,
+      "lng": 139.625009
     },
     {
       "id": "news-6cbeaed3b8",
@@ -619,8 +1084,8 @@
       "placeKind": "station",
       "matched": "武蔵浦和",
       "ward": "",
-      "lat": 35.8456,
-      "lng": 139.6475
+      "lat": 35.845268,
+      "lng": 139.647874
     },
     {
       "id": "news-8956fa8961",
@@ -637,8 +1102,8 @@
       "placeKind": "station",
       "matched": "大宮駅",
       "ward": "",
-      "lat": 35.906068,
-      "lng": 139.624074
+      "lat": 35.905851,
+      "lng": 139.6224
     },
     {
       "id": "news-83eced3b59",
@@ -655,8 +1120,8 @@
       "placeKind": "station",
       "matched": "南浦和",
       "ward": "",
-      "lat": 35.8475,
-      "lng": 139.669
+      "lat": 35.847168,
+      "lng": 139.669374
     },
     {
       "id": "news-5bfc4683e7",
@@ -673,26 +1138,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.859174,
-      "lng": 139.657861
-    },
-    {
-      "id": "news-145e116625",
-      "category": "reviews",
-      "type": "transport",
-      "typeLabel": "交通・道路",
-      "typeIcon": "🚃",
-      "title": "【高崎線】大宮〜宮原駅間での線路内点検の影響で、一部列車に遅れが出ててぴえん🥺",
-      "summary": "【高崎線】大宮〜宮原駅間での線路内点検の影響で、一部列車に遅れが出ててぴえん🥺",
-      "source": "Bluesky「大宮駅」",
-      "url": "https://bsky.app/profile/pien-tokyo.bsky.social/post/3n4guak3dze2a",
-      "published": "2026-12-12T11:27+09:00",
-      "place": "大宮",
-      "placeKind": "area",
-      "matched": "大宮",
-      "ward": "",
-      "lat": 35.906456,
-      "lng": 139.62292
+      "lat": 35.857814,
+      "lng": 139.656907
     },
     {
       "id": "news-dbd273abb3",
@@ -763,8 +1210,8 @@
       "placeKind": "station",
       "matched": "浦和美園",
       "ward": "",
-      "lat": 35.8935,
-      "lng": 139.729
+      "lat": 35.893168,
+      "lng": 139.729374
     },
     {
       "id": "news-806f0ffa4a",
@@ -785,6 +1232,24 @@
       "lng": 139.717974
     },
     {
+      "id": "news-af5d76cd40",
+      "category": "otaku",
+      "type": "cafe",
+      "typeLabel": "コラボカフェ・グッズ",
+      "typeIcon": "",
+      "title": "【大宮】「ちいかわ POP UP STORE」がそごう大宮店で開催へ。12月18日から限定特典も",
+      "summary": "",
+      "source": "au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYQ21ITkNUUEdNb3hlTkFtSmpjaU80SkVxMmxIMkZ4ejVKOXdCc0lTZm82Z2tPZTFZQVgzUmowM2VxTk02RnF4YkFNMnppTjhlV05zejlzZVdzaW5lTkdCaWc5MG9KaGtwcHppZTZR?oc=5",
+      "published": "2026-12-12T07:52+09:00",
+      "place": "大宮",
+      "placeKind": "area",
+      "matched": "大宮",
+      "ward": "",
+      "lat": 35.907596,
+      "lng": 139.624237
+    },
+    {
       "id": "news-d96cca9713",
       "category": "news",
       "type": "",
@@ -799,8 +1264,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.857814,
-      "lng": 139.656907
+      "lat": 35.859549,
+      "lng": 139.656436
     },
     {
       "id": "news-d87f03cb0c",
@@ -853,8 +1318,8 @@
       "placeKind": "station",
       "matched": "浦和駅",
       "ward": "",
-      "lat": 35.859549,
-      "lng": 139.656436
+      "lat": 35.858414,
+      "lng": 139.658409
     },
     {
       "id": "news-eb99ad27fa",
@@ -871,8 +1336,8 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.906874,
-      "lng": 139.624461
+      "lat": 35.905152,
+      "lng": 139.624334
     },
     {
       "id": "news-64051b9928",
@@ -889,8 +1354,8 @@
       "placeKind": "station",
       "matched": "大宮駅",
       "ward": "",
-      "lat": 35.905514,
-      "lng": 139.623507
+      "lat": 35.907003,
+      "lng": 139.622115
     },
     {
       "id": "news-37e6fdb33b",
@@ -907,8 +1372,8 @@
       "placeKind": "station",
       "matched": "大宮駅",
       "ward": "",
-      "lat": 35.907249,
-      "lng": 139.623036
+      "lat": 35.906847,
+      "lng": 139.625452
     },
     {
       "id": "news-dd720a151b",
@@ -943,8 +1408,8 @@
       "placeKind": "station",
       "matched": "浦和駅",
       "ward": "",
-      "lat": 35.858414,
-      "lng": 139.658409
+      "lat": 35.858151,
+      "lng": 139.6558
     },
     {
       "id": "news-4129a3a261",
@@ -961,8 +1426,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.858151,
-      "lng": 139.6558
+      "lat": 35.859896,
+      "lng": 139.657637
     },
     {
       "id": "news-fc0a17bf6f",
@@ -979,8 +1444,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.861368,
-      "lng": 139.645874
+      "lat": 35.860351,
+      "lng": 139.644539
     },
     {
       "id": "news-da5ed0b823",
@@ -997,8 +1462,26 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.906114,
-      "lng": 139.625009
+      "lat": 35.905051,
+      "lng": 139.622739
+    },
+    {
+      "id": "news-d8301c11a4",
+      "category": "gourmet",
+      "type": "cafe",
+      "typeLabel": "カフェ・スイーツ",
+      "typeIcon": "🍰",
+      "title": "浦和経・年間PV1位は東浦和のおうちカフェ「かふぇらら」",
+      "summary": "",
+      "source": "ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ibGV6bXFDdjlsWnBVd1ExNlhXM0VMQlA1MGZsaVA2YVp5ektCY1Z3VTZhaGJTMUk0dW5ieC02SmhtZHhydk15NzRvV0FEa2VseGlia09rSk9VMUJfeEg0dE5acENfTHNET3B6S2xaWkJtVk1xTm5NZkNB0gF_QVVfeXFMT3VwaHQwZmstSS0wS0l2WkxGM25uLWoyVmxVRE0tWUdTZ3BMYUlJVFhmUHZ5MEp0b3VOQlZWWGh0ajFfSzlNV2Y2bE94MmRBRl9mR1VsVnJtUF80LUhmbWZDV0NURndlRENtUHMtOTN1WEZYanBUd1F1Y1E5ZVFVaw?oc=5",
+      "published": "2026-12-11T18:25+09:00",
+      "place": "東浦和駅",
+      "placeKind": "station",
+      "matched": "東浦和",
+      "ward": "",
+      "lat": 35.8642,
+      "lng": 139.6839
     },
     {
       "id": "news-bddbf85547",
@@ -1015,8 +1498,8 @@
       "placeKind": "station",
       "matched": "南浦和",
       "ward": "",
-      "lat": 35.847168,
-      "lng": 139.669374
+      "lat": 35.847556,
+      "lng": 139.66822
     },
     {
       "id": "news-d5810e049e",
@@ -1033,8 +1516,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.859896,
-      "lng": 139.657637
+      "lat": 35.857452,
+      "lng": 139.657734
     },
     {
       "id": "news-96e00e5c4e",
@@ -1051,8 +1534,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.861756,
-      "lng": 139.64472
+      "lat": 35.863285,
+      "lng": 139.645071
     },
     {
       "id": "news-9d4fa654f9",
@@ -1069,8 +1552,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.862174,
-      "lng": 139.646261
+      "lat": 35.860732,
+      "lng": 139.647194
     },
     {
       "id": "news-06fee3c37a",
@@ -1087,26 +1570,26 @@
       "placeKind": "station",
       "matched": "南浦和",
       "ward": "",
-      "lat": 35.847556,
-      "lng": 139.66822
+      "lat": 35.847974,
+      "lng": 139.669761
     },
     {
-      "id": "news-86a9a93550",
+      "id": "news-fa81802fcc",
       "category": "news",
       "type": "",
       "typeLabel": "",
       "typeIcon": "",
-      "title": "大宮区役所前歯科、多職種向け嚥下セミナーを無料開催へ",
+      "title": "東浦和の「マック」が移転の為、閉店するみたい。『新しいお店で、また会いましょう！』",
       "summary": "",
-      "source": "Dellows News",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE93TndaUkltVzNTaVMtUjZkWEJQSEtYRjYyUy14emdGWHRxQklLQ1FCTWttdlBJYUdpUWhHc2NsN01SUlNCUHZ3?oc=5",
-      "published": "2026-12-11T15:10+09:00",
-      "place": "大宮区",
-      "placeKind": "ward",
-      "matched": "大宮区",
-      "ward": "大宮区",
-      "lat": 35.91,
-      "lng": 139.628
+      "source": "川口マガジン",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JTHVXbWI4UkM3eEp2TmdUWF9YR0NPZi1EdDBJdDVaY29xSFFGYlZHTGx5YzdaZEdVdFNXX3YyR21adGpSaTcweVpmZzdHZk9RMHhrTEo2S2laZw?oc=5",
+      "published": "2026-12-11T15:33+09:00",
+      "place": "東浦和駅",
+      "placeKind": "station",
+      "matched": "東浦和",
+      "ward": "",
+      "lat": 35.863868,
+      "lng": 139.684274
     },
     {
       "id": "news-d210df8e67",
@@ -1141,8 +1624,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.860814,
-      "lng": 139.645307
+      "lat": 35.861476,
+      "lng": 139.643374
     },
     {
       "id": "news-866035c911",
@@ -1159,8 +1642,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.857452,
-      "lng": 139.657734
+      "lat": 35.859303,
+      "lng": 139.655515
     },
     {
       "id": "news-3bab1adbf6",
@@ -1177,8 +1660,8 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.905851,
-      "lng": 139.6224
+      "lat": 35.907985,
+      "lng": 139.623271
     },
     {
       "id": "news-2418fe3eaa",
@@ -1195,8 +1678,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.862549,
-      "lng": 139.644836
+      "lat": 35.863076,
+      "lng": 139.646927
     },
     {
       "id": "news-38ca3e3b9d",
@@ -1213,8 +1696,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.861414,
-      "lng": 139.646809
+      "lat": 35.859846,
+      "lng": 139.645594
     },
     {
       "id": "news-e3598aecc0",
@@ -1231,8 +1714,8 @@
       "placeKind": "station",
       "matched": "大宮駅",
       "ward": "",
-      "lat": 35.907596,
-      "lng": 139.624237
+      "lat": 35.905432,
+      "lng": 139.625394
     },
     {
       "id": "news-d2a1c81dde",
@@ -1249,8 +1732,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.859303,
-      "lng": 139.655515
+      "lat": 35.859147,
+      "lng": 139.658852
     },
     {
       "id": "news-b322d861d4",
@@ -1267,8 +1750,8 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.905152,
-      "lng": 139.624334
+      "lat": 35.906176,
+      "lng": 139.621574
     },
     {
       "id": "news-8bff917c39",
@@ -1303,8 +1786,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.859147,
-      "lng": 139.658852
+      "lat": 35.857351,
+      "lng": 139.656139
     },
     {
       "id": "news-f03d3eafdb",
@@ -1321,8 +1804,8 @@
       "placeKind": "ward",
       "matched": "さいたま市北区",
       "ward": "北区",
-      "lat": 35.927,
-      "lng": 139.621
+      "lat": 35.926668,
+      "lng": 139.621374
     },
     {
       "id": "news-620ade3666",
@@ -1339,8 +1822,26 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.861151,
-      "lng": 139.6442
+      "lat": 35.863053,
+      "lng": 139.643843
+    },
+    {
+      "id": "news-d0a7f5cde4",
+      "category": "otaku",
+      "type": "cafe",
+      "typeLabel": "コラボカフェ・グッズ",
+      "typeIcon": "",
+      "title": "ChroNoiRのさいたま公演グッズ、にじさんじが事前受注を開始",
+      "summary": "",
+      "source": "とれまがニュース",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5b1F4N2FCc0lkQm1WLV8xVTYxblltZ3F6TjFjMWVTYng1Umw3cDRMbWItRjJOS0tuY1dOMU1OdGJFcV92dmhKaXI4djJ6M0drSlEwVGJDZmtXcmVGdEh4c0hpMFNkM2lQQ2c0QQ?oc=5",
+      "published": "2026-12-11T09:55+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 35.86161,
+      "lng": 139.64791
     },
     {
       "id": "news-9bbe73f333",
@@ -1357,8 +1858,8 @@
       "placeKind": "ward",
       "matched": "さいたま市北区",
       "ward": "北区",
-      "lat": 35.926668,
-      "lng": 139.621374
+      "lat": 35.927056,
+      "lng": 139.62022
     },
     {
       "id": "news-4243c199a7",
@@ -1375,8 +1876,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.862896,
-      "lng": 139.646037
+      "lat": 35.86041,
+      "lng": 139.6436
     },
     {
       "id": "news-96cc936e55",
@@ -1393,8 +1894,8 @@
       "placeKind": "station",
       "matched": "南浦和",
       "ward": "",
-      "lat": 35.847974,
-      "lng": 139.669761
+      "lat": 35.846614,
+      "lng": 139.668807
     },
     {
       "id": "news-e88d874f60",
@@ -1411,8 +1912,8 @@
       "placeKind": "facility",
       "matched": "十二日まち",
       "ward": "浦和区",
-      "lat": 35.853068,
-      "lng": 139.656874
+      "lat": 35.853456,
+      "lng": 139.65572
     },
     {
       "id": "news-42bf18d515",
@@ -1429,8 +1930,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.860452,
-      "lng": 139.646134
+      "lat": 35.863744,
+      "lng": 139.645838
     },
     {
       "id": "news-46e91a22e9",
@@ -1447,8 +1948,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.862303,
-      "lng": 139.643915
+      "lat": 35.859968,
+      "lng": 139.646983
     },
     {
       "id": "news-aedf81df58",
@@ -1483,44 +1984,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.862147,
-      "lng": 139.647252
-    },
-    {
-      "id": "news-94c0e9e197",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "23:30更新 #さいたま市,#加須市,#深谷市,#上尾市,#蕨市,#戸田市,#朝霞市,#志木市,#和光市,#新座市,…",
-      "summary": "23:30更新 #さいたま市,#加須市,#深谷市,#上尾市,#蕨市,#戸田市,#朝霞市,#志木市,#和光市,#新座市,#富士見市,#坂戸市,#鶴ヶ島市,#ふじみ野市,#伊奈町,#三芳町 の周辺で【弱い雨】、",
-      "source": "Bluesky「さいたま市」",
-      "url": "https://bsky.app/profile/ameshsaitama.bsky.social/post/3n4d3sgtztw2k",
-      "published": "2026-12-10T23:32+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 35.860351,
-      "lng": 139.644539
-    },
-    {
-      "id": "news-d27440036d",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "23:20更新 #さいたま市,#加須市,#春日部市,#上尾市,#朝霞市,#和光市,#蓮田市,#伊奈町,#吉見町 の周辺…",
-      "summary": "23:20更新 #さいたま市,#加須市,#春日部市,#上尾市,#朝霞市,#和光市,#蓮田市,#伊奈町,#吉見町 の周辺で【より弱い雨】、",
-      "source": "Bluesky「さいたま市」",
-      "url": "https://bsky.app/profile/ameshsaitama.bsky.social/post/3n4d3adciqj2z",
-      "published": "2026-12-10T23:22+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 35.863285,
-      "lng": 139.645071
+      "lat": 35.862174,
+      "lng": 139.64291
     },
     {
       "id": "news-6dcc75c0b7",
@@ -1537,8 +2002,8 @@
       "placeKind": "station",
       "matched": "大宮駅",
       "ward": "",
-      "lat": 35.907003,
-      "lng": 139.622115
+      "lat": 35.907776,
+      "lng": 139.625127
     },
     {
       "id": "news-41a9af4812",
@@ -1555,80 +2020,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.857351,
-      "lng": 139.656139
-    },
-    {
-      "id": "news-0892dc6e3d",
-      "category": "reviews",
-      "type": "nature",
-      "typeLabel": "公園・自然・季節",
-      "typeIcon": "🌳",
-      "title": "21:15更新 #さいたま市,#川越市,#川口市,#春日部市,#蕨市,#戸田市,#鶴ヶ島市,#越生町,#小鹿野町 の周…",
-      "summary": "21:15更新 #さいたま市,#川越市,#川口市,#春日部市,#蕨市,#戸田市,#鶴ヶ島市,#越生町,#小鹿野町 の周辺で【弱い雨】、#桶川市,#川島町,#鳩山町,#ときがわ町 の周辺で【より弱い雨】、",
-      "source": "Bluesky「さいたま市」",
-      "url": "https://bsky.app/profile/ameshsaitama.bsky.social/post/3n4cuaqtvos27",
-      "published": "2026-12-10T21:16+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 35.860732,
-      "lng": 139.647194
-    },
-    {
-      "id": "news-d53a15c329",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "20:40更新 #さいたま市,#蕨市,#志木市,#奥秩父山麓 の周辺で【より弱い雨】のようです。",
-      "summary": "20:40更新 #さいたま市,#蕨市,#志木市,#奥秩父山麓 の周辺で【より弱い雨】のようです。",
-      "source": "Bluesky「さいたま市」",
-      "url": "https://bsky.app/profile/ameshsaitama.bsky.social/post/3n4csbwnbsm2s",
-      "published": "2026-12-10T20:41+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 35.861476,
-      "lng": 139.643374
-    },
-    {
-      "id": "news-77a6adb899",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "【楽待】埼玉県さいたま市浦和区 1棟マンション",
-      "summary": "【楽待】埼玉県さいたま市浦和区 1棟マンション | 収益物件数No.1不動産投資サイト rakumachi.jp",
-      "source": "rakumachi.jp",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNVl5X3I5V2JDUHc4eTZWQk83djg0SUpfRVQ1YU51N0V3UU9YNXljRm9BLUtaMk1JaWdXMVNHTGZ4dURSVUJsR0lqUUh0SDNGTUdsQzJjQlBTb0FmcUE0UTVxLWJlcU4yLWpJRFFEbUhSUkp4cFhhZWFOU0g0cGJSSi1sNWY?oc=5",
-      "published": "2026-12-10T19:46+09:00",
-      "place": "浦和区",
-      "placeKind": "ward",
-      "matched": "浦和区",
-      "ward": "浦和区",
-      "lat": 35.861668,
-      "lng": 139.650374
-    },
-    {
-      "id": "news-5ee8a470ca",
-      "category": "reviews",
-      "type": "nature",
-      "typeLabel": "公園・自然・季節",
-      "typeIcon": "🌳",
-      "title": "19:40更新 #秩父市,#小鹿野町 の周辺で【やや強い雨】、#横瀬町,#彩の国ふれあいの森 の周辺で【並の雨】、#さ…",
-      "summary": "19:40更新 #秩父市,#小鹿野町 の周辺で【やや強い雨】、#横瀬町,#彩の国ふれあいの森 の周辺で【並の雨】、#さいたま市,#蕨市,#戸田市,#志木市,#富士見市,#吉川市,#三芳町 の周辺で【弱い雨】のようです。",
-      "source": "Bluesky「さいたま市」",
-      "url": "https://bsky.app/profile/ameshsaitama.bsky.social/post/3n4cowdcqee2s",
-      "published": "2026-12-10T19:41+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 35.863076,
-      "lng": 139.646927
+      "lat": 35.860285,
+      "lng": 139.656671
     },
     {
       "id": "news-3819970d6b",
@@ -1645,8 +2038,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.859846,
-      "lng": 139.645594
+      "lat": 35.862796,
+      "lng": 139.647853
     },
     {
       "id": "news-a9d6909068",
@@ -1663,26 +2056,26 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.906847,
-      "lng": 139.625452
+      "lat": 35.904546,
+      "lng": 139.623794
     },
     {
-      "id": "news-5a65f098ea",
+      "id": "news-ab8b1424bc",
       "category": "reviews",
       "type": "other",
       "typeLabel": "つぶやき",
       "typeIcon": "💬",
-      "title": "19:00更新 #さいたま市,#秩父市,#深谷市,#志木市,#富士見市,#ふじみ野市,#横瀬町,#美里町 の周辺で【や…",
-      "summary": "19:00更新 #さいたま市,#秩父市,#深谷市,#志木市,#富士見市,#ふじみ野市,#横瀬町,#美里町 の周辺で【やや強い雨】、",
-      "source": "Bluesky「さいたま市」",
-      "url": "https://bsky.app/profile/ameshsaitama.bsky.social/post/3n4cmp4jmzq2b",
-      "published": "2026-12-10T19:01+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
+      "title": "昔のノリで2秒で埼玉高速を岩槻まで伸ばしてくれ",
+      "summary": "昔のノリで2秒で埼玉高速を岩槻まで伸ばしてくれ",
+      "source": "Bluesky「岩槻」",
+      "url": "https://bsky.app/profile/kc-hu2mlca.bsky.social/post/3n4cmg3rgkk22",
+      "published": "2026-12-10T18:56+09:00",
+      "place": "岩槻",
+      "placeKind": "area",
+      "matched": "岩槻",
       "ward": "",
-      "lat": 35.863053,
-      "lng": 139.643843
+      "lat": 35.9502,
+      "lng": 139.6936
     },
     {
       "id": "news-2428224b9e",
@@ -1699,62 +2092,26 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.86161,
-      "lng": 139.64791
+      "lat": 35.859556,
+      "lng": 139.644659
     },
     {
-      "id": "news-ac21f9edab",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "18:25更新 #さいたま市,#東松山市,#羽生市,#蕨市,#戸田市,#吉見町 の周辺で【やや強い雨】、#秩父市,#久…",
-      "summary": "18:25更新 #さいたま市,#東松山市,#羽生市,#蕨市,#戸田市,#吉見町 の周辺で【やや強い雨】、#秩父市,#久喜市,#幸手市,#小鹿野町,#宮代町,#白岡町,#杉戸町 の周辺で【並の雨】、",
-      "source": "Bluesky「さいたま市」",
-      "url": "https://bsky.app/profile/ameshsaitama.bsky.social/post/3n4ckqokzr22z",
-      "published": "2026-12-10T18:26+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 35.86041,
-      "lng": 139.6436
-    },
-    {
-      "id": "news-7682958b1d",
+      "id": "news-b0e2200eef",
       "category": "news",
       "type": "",
       "typeLabel": "",
       "typeIcon": "",
-      "title": "さいたま市、小学校勤務の観察実験アシスタント…105人募集",
+      "title": "さいたま市、小学校勤務の観察実験アシスタント…105人募集 1枚目の写真・画像",
       "summary": "",
       "source": "リセマム",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BTzFtY2xyTEdFY0FlcHl4VVp2NDZtNXFfS0VaQ0x3YUpqUEF1N3JLY2VIUHFOMFlWZG4yTTc4aWJ5RUMyckRxTXlIUFBJMjlPSi0tTVcxc0M3WXNJN3llN19oWjdxUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01VTJSX2JDZFBJVll0eVNLR0pfemdzeHlfYW93ZFBZZFk1RkU3TFVxS2d3cFpHR3Y3UXJPUU9RY2JlZ19SNWUzWUFHcHZJNG92NXNBT1diWF9xQklLZmlhYTB4Unlsd092dzRodUVac3lZMFE?oc=5",
       "published": "2026-12-10T18:15+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.863744,
-      "lng": 139.645838
-    },
-    {
-      "id": "news-c18595bcd3",
-      "category": "reviews",
-      "type": "nature",
-      "typeLabel": "公園・自然・季節",
-      "typeIcon": "🌳",
-      "title": "18:05更新 #さいたま市,#川口市,#飯能市,#蕨市,#戸田市,#嵐山町,#小川町,#ときがわ町,#皆野町,#東秩…",
-      "summary": "18:05更新 #さいたま市,#川口市,#飯能市,#蕨市,#戸田市,#嵐山町,#小川町,#ときがわ町,#皆野町,#東秩父村 の周辺で【やや強い雨】、#坂戸市,#越生町,#寄居町 の周辺で【並の雨】、",
-      "source": "Bluesky「さいたま市」",
-      "url": "https://bsky.app/profile/ameshsaitama.bsky.social/post/3n4cjmxpgn22o",
-      "published": "2026-12-10T18:06+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 35.859968,
-      "lng": 139.646983
+      "lat": 35.863783,
+      "lng": 139.644316
     },
     {
       "id": "news-eaf553d696",
@@ -1771,8 +2128,8 @@
       "placeKind": "ward",
       "matched": "浦和区",
       "ward": "浦和区",
-      "lat": 35.862056,
-      "lng": 139.64922
+      "lat": 35.861668,
+      "lng": 139.650374
     },
     {
       "id": "news-ee9fadc8cb",
@@ -1789,8 +2146,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.860285,
-      "lng": 139.656671
+      "lat": 35.857732,
+      "lng": 139.658794
     },
     {
       "id": "news-78db100d7e",
@@ -1807,8 +2164,8 @@
       "placeKind": "station",
       "matched": "大宮駅",
       "ward": "",
-      "lat": 35.905051,
-      "lng": 139.622739
+      "lat": 35.907753,
+      "lng": 139.622043
     },
     {
       "id": "news-48b2ab0e2a",
@@ -1843,8 +2200,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.862174,
-      "lng": 139.64291
+      "lat": 35.860797,
+      "lng": 139.648153
     },
     {
       "id": "news-6df18426ef",
@@ -1861,8 +2218,44 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.857732,
-      "lng": 139.658794
+      "lat": 35.858476,
+      "lng": 139.654974
+    },
+    {
+      "id": "news-78dddf66a3",
+      "category": "otaku",
+      "type": "anime",
+      "typeLabel": "アニメ・漫画",
+      "typeIcon": "",
+      "title": "【そごう大宮店】色鮮やかなアフリカンアートで楽しむクリスマス！「ティンガティンガ原画展」開催",
+      "summary": "",
+      "source": "ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vTE1JRl91b1EwOThJR1ZnRVBycjkxdWJ0VmtmN0NhOHE5cXFUQmhnN0JXTzgzVUZtMkUzbnVUMS1LdGtVU2QxWUJ2cEZCMHR5ZFdNOGtiRmM0RTdaMkxvQ0FsQ1kxblRsU3R4MWxoVU1CSnIyQlE?oc=5",
+      "published": "2026-12-10T14:00+09:00",
+      "place": "大宮",
+      "placeKind": "area",
+      "matched": "大宮",
+      "ward": "",
+      "lat": 35.90631,
+      "lng": 139.62611
+    },
+    {
+      "id": "news-f68868e348",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "キャラメルマシーンサイエンスマジックショー@さいたま市民会館いわつき",
+      "summary": "",
+      "source": "stib.jp",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfUTB2cW5OME9SalBxRnE2UUhTSHdJSTZWbmpxMWZtSmNuMG5RVVlWTEgtTlpsU0VFMGF6U0Y2c1NydjAxc2w2OG5rNWo3VVZVZFpHd3AydTQ3VjR5OGptcw?oc=5",
+      "published": "2026-12-10T12:50+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 35.860894,
+      "lng": 139.642744
     },
     {
       "id": "news-d0da6cdb7c",
@@ -1879,8 +2272,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.858476,
-      "lng": 139.654974
+      "lat": 35.860076,
+      "lng": 139.658527
     },
     {
       "id": "news-1b3b009966",
@@ -1897,8 +2290,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.862796,
-      "lng": 139.647853
+      "lat": 35.863845,
+      "lng": 139.646886
     },
     {
       "id": "news-6cc5f06673",
@@ -1933,8 +2326,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.860076,
-      "lng": 139.658527
+      "lat": 35.856846,
+      "lng": 139.657194
     },
     {
       "id": "news-0fee81e5f0",
@@ -1951,8 +2344,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.856846,
-      "lng": 139.657194
+      "lat": 35.860053,
+      "lng": 139.655443
     },
     {
       "id": "news-5a4b47109e",
@@ -1969,8 +2362,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.859556,
-      "lng": 139.644659
+      "lat": 35.859317,
+      "lng": 139.646273
     },
     {
       "id": "news-b7cc697304",
@@ -1987,8 +2380,8 @@
       "placeKind": "area",
       "matched": "さいたま新都心",
       "ward": "中央区・大宮区",
-      "lat": 35.893474,
-      "lng": 139.635261
+      "lat": 35.892114,
+      "lng": 139.634307
     },
     {
       "id": "news-c925978206",
@@ -2000,13 +2393,13 @@
       "summary": "",
       "source": "浦和レッズ",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxdDg3OUhWcjdsV3Q2LVJRNFBNSWJWUE1FOGg2U3Y0cGx6WGt5My1oRkF2dTR2c2FYUUpYb0FTWDJTZWZXSWN4RzFGcGZRUGc3a3laVEFVLWVid3M5REt3?oc=5",
-      "published": "2026-12-10T10:34+09:00",
+      "published": "2026-12-10T10:33+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.863783,
-      "lng": 139.644316
+      "lat": 35.863055,
+      "lng": 139.642908
     },
     {
       "id": "news-6496a31bac",
@@ -2023,26 +2416,8 @@
       "placeKind": "station",
       "matched": "浦和駅",
       "ward": "",
-      "lat": 35.860053,
-      "lng": 139.655443
-    },
-    {
-      "id": "news-780603716f",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "キャラメルマシーンサイエンスマジックショー@さいたま市民会館いわつき",
-      "summary": "",
-      "source": "ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZDM1c1AwYnota0RYa09fa2VINEFJMzZBaUlBTEFYa3liZ0hOOW5ENGxWRDdKMXdxb2FOcmNoRlhCcHY2ZnhBUnNoS0JIVTZxclZYTnBCZThjRTlvQzVPQWlYMFVCX1hSbGExNWdGZi1qY2pFSURJQTcwVm5SNmRnNGNuWEJXd9IBhgFBVV95cUxPZDM1c1AwYnota0RYa09fa2VINEFJMzZBaUlBTEFYa3liZ0hOOW5ENGxWRDdKMXdxb2FOcmNoRlhCcHY2ZnhBUnNoS0JIVTZxclZYTnBCZThjRTlvQzVPQWlYMFVCX1hSbGExNWdGZi1qY2pFSURJQTcwVm5SNmRnNGNuWEJXdw?oc=5",
-      "published": "2026-12-10T10:00+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 35.860797,
-      "lng": 139.648153
+      "lat": 35.85861,
+      "lng": 139.65951
     },
     {
       "id": "news-90b365df6e",
@@ -2059,8 +2434,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.860894,
-      "lng": 139.642744
+      "lat": 35.862131,
+      "lng": 139.648586
     },
     {
       "id": "news-3e74a12cd1",
@@ -2077,44 +2452,26 @@
       "placeKind": "station",
       "matched": "浦和駅",
       "ward": "",
-      "lat": 35.85861,
-      "lng": 139.65951
-    },
-    {
-      "id": "news-13c6fceb42",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "〈国吉好弘の埼玉NOW〉1点が遠い浦和 瞬時の冷静さ 突き詰めよ",
-      "summary": "",
-      "source": "東京新聞",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNZ0hmaFVWanFzamU4dHJJNlRYeDctR21FSDhNOG54MGdFLXNyNFJ1c0tkU3RsYTFLUnVZZ2Jnemd5dXViZnJIWmNWUzFUUjZQZTQ0?oc=5",
-      "published": "2026-12-10T07:43+09:00",
-      "place": "浦和",
-      "placeKind": "area",
-      "matched": "浦和",
-      "ward": "",
       "lat": 35.85741,
       "lng": 139.6552
     },
     {
-      "id": "news-1844171b68",
-      "category": "crime",
-      "type": "fraud",
-      "typeLabel": "詐欺",
-      "typeIcon": "",
-      "title": "さいたま 警察官かたる詐欺 金塊など1億3000万円余被害",
-      "summary": "",
-      "source": "NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NbmlGNS1ndEh2ck90RHhCemMtdFRFRlg2WmhKZUdNam50SWVCUHhwTzh1TVE2ZTItUDZlWkRJNi1VUlBfcFJ4bVJiTW11QWJKUUQtVjJnWExjV3Z5ckJn?oc=5",
-      "published": "2026-12-09T22:43+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
+      "id": "news-6fafca945a",
+      "category": "reviews",
+      "type": "food",
+      "typeLabel": "グルメ・お店",
+      "typeIcon": "🍴",
+      "title": "【本日のまとめ】ガーデン東大宮とメガガイア岩槻がバッチバチ／鈴木もぐらさんの結婚式の挨拶／スロパチ全員来店にお気持ち表…",
+      "summary": "【本日のまとめ】ガーデン東大宮とメガガイア岩槻がバッチバチ／鈴木もぐらさんの結婚式の挨拶／スロパチ全員来店にお気持ち表明した人の闇が判明 その他",
+      "source": "Bluesky「岩槻」",
+      "url": "https://bsky.app/profile/pachiport.bsky.social/post/3n4bg3ocpfl2a",
+      "published": "2026-12-10T07:30+09:00",
+      "place": "東大宮駅",
+      "placeKind": "station",
+      "matched": "東大宮",
       "ward": "",
-      "lat": 35.863845,
-      "lng": 139.646886
+      "lat": 35.9447,
+      "lng": 139.6385
     },
     {
       "id": "news-613204ce7c",
@@ -2131,8 +2488,8 @@
       "placeKind": "station",
       "matched": "武蔵浦和",
       "ward": "",
-      "lat": 35.845268,
-      "lng": 139.647874
+      "lat": 35.845656,
+      "lng": 139.64672
     },
     {
       "id": "news-25c62a9554",
@@ -2149,8 +2506,8 @@
       "placeKind": "station",
       "matched": "大宮駅",
       "ward": "",
-      "lat": 35.907985,
-      "lng": 139.623271
+      "lat": 35.90511,
+      "lng": 139.6218
     },
     {
       "id": "news-46f0195bf5",
@@ -2167,8 +2524,8 @@
       "placeKind": "station",
       "matched": "浦和美園",
       "ward": "",
-      "lat": 35.893168,
-      "lng": 139.729374
+      "lat": 35.893556,
+      "lng": 139.72822
     },
     {
       "id": "news-626e6e7cac",
@@ -2185,8 +2542,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.859317,
-      "lng": 139.646273
+      "lat": 35.859656,
+      "lng": 139.643553
     },
     {
       "id": "news-fd79b3d318",
@@ -2239,8 +2596,8 @@
       "placeKind": "station",
       "matched": "大宮駅",
       "ward": "",
-      "lat": 35.905432,
-      "lng": 139.625394
+      "lat": 35.908444,
+      "lng": 139.624038
     },
     {
       "id": "news-5812eba35a",
@@ -2261,42 +2618,6 @@
       "lng": 139.618074
     },
     {
-      "id": "news-e285c11706",
-      "category": "reviews",
-      "type": "transport",
-      "typeLabel": "交通・道路",
-      "typeIcon": "🚃",
-      "title": "先日の上京の折、浦和駅で下車して別所沼公園を訪ねました。釣りをする人や絵を描く人、ジョギングする人など、それぞれの人々…",
-      "summary": "先日の上京の折、浦和駅で下車して別所沼公園を訪ねました。釣りをする人や絵を描く人、ジョギングする人など、それぞれの人々が楽しんで時を過ごしている姿が印象的でした。 公園内にある立原道造設計の「ヒヤシンスハウス」も素敵でした。立原は詩人として有名ですが、職業は建築家。東大の一学年下が丹下健三です。24歳の若さで亡くならなければ、建築家として名をはせていたかもしれない。そのことが改めて残念に思いました。 #立原道造 #ヒヤシンスハウス",
-      "source": "Bluesky「浦和駅」",
-      "url": "https://bsky.app/profile/ihatovo.bsky.social/post/3n47p5wibkk2b",
-      "published": "2026-12-09T15:07+09:00",
-      "place": "別所沼公園",
-      "placeKind": "facility",
-      "matched": "別所沼",
-      "ward": "南区",
-      "lat": 35.850668,
-      "lng": 139.640874
-    },
-    {
-      "id": "news-65ec414f83",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "「まさに音楽劇！」といったシーン お楽しみに チビゲキVol.8『セロ唄いのゴーシュ』 ●公演日：2026/12/12…",
-      "summary": "「まさに音楽劇！」といったシーン お楽しみに チビゲキVol.8『セロ唄いのゴーシュ』 ●公演日：2026/12/12(土) ●開演時間：11:00 / 14:00(開場は各1時間前) ●公演時間：約60分 ●チケット代： ・中学生以上 1000円 ・小学生以下 500円 ・3歳以下 無料 ※当日精算 ●会場：さいたま市浦和コミュニティセンター 多目的ホール(浦和パルコ10F) ご予約はこちらから！ #宮沢賢治 #セロ弾きのゴーシュ #親子観劇 #チビゲキ",
-      "source": "Bluesky「浦和 さいたま」",
-      "url": "https://bsky.app/profile/suzuju3rdq.bsky.social/post/3n47lp56rrc2p",
-      "published": "2026-12-09T14:06+09:00",
-      "place": "浦和",
-      "placeKind": "area",
-      "matched": "浦和",
-      "ward": "",
-      "lat": 35.860744,
-      "lng": 139.657438
-    },
-    {
       "id": "news-3773c3695a",
       "category": "gourmet",
       "type": "meat",
@@ -2311,170 +2632,80 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.856968,
-      "lng": 139.658583
+      "lat": 35.860744,
+      "lng": 139.657438
     },
     {
-      "id": "news-ff5691cabe",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "天皇杯さいたまダービー 経済効果は1.4億円 埼玉りそな財団が推計：東京新聞デジタル",
-      "summary": "天皇杯さいたまダービー 経済効果は1.4億円 埼玉りそな財団が推計：東京新聞デジタル",
-      "source": "Bluesky「浦和 さいたま」",
-      "url": "https://bsky.app/profile/tafrontsuper11.bsky.social/post/3n47fu3itxs2n",
-      "published": "2026-12-09T12:21+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 35.863055,
-      "lng": 139.642908
-    },
-    {
-      "id": "news-2abcf1f145",
-      "category": "reviews",
-      "type": "transport",
-      "typeLabel": "交通・道路",
-      "typeIcon": "🚃",
-      "title": "ぜひ来て…大宮で福井の魅力を発信するベント 冬のグルメ、取りそろえる 新幹線で直送のセイコガニ30杯、12日に限定販売…",
-      "summary": "ぜひ来て…大宮で福井の魅力を発信するベント 冬のグルメ、取りそろえる 新幹線で直送のセイコガニ30杯、12日に限定販売も いいもの発掘フェア、20日まで(埼玉新聞) #Yahooニュース",
-      "source": "Bluesky「大宮駅」",
-      "url": "https://bsky.app/profile/tafrontsuper11.bsky.social/post/3n47fcp2des2n",
-      "published": "2026-12-09T12:11+09:00",
-      "place": "大宮",
-      "placeKind": "area",
-      "matched": "大宮",
-      "ward": "",
-      "lat": 35.906176,
-      "lng": 139.621574
-    },
-    {
-      "id": "news-cecb8b70c3",
+      "id": "news-55e2825522",
       "category": "gourmet",
       "type": "cafe",
       "typeLabel": "カフェ・スイーツ",
       "typeIcon": "🍰",
-      "title": "ケーキもかき氷も、人気スイーツ大集合 来月さいたまでイベント",
-      "summary": "ケーキもかき氷も、人気スイーツ大集合 来月さいたまでイベント（朝日新聞） Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JWmFkOHpQVTFqck5BV2FOVWFycGdsaFdTcEUyVDEwV2FCMmJWV2FMWTNlbm1LZFBPZGZWay0yNEJTNkdEV0M5azNsMTdXQ1B6TlNycTNSNXRyV3NwOW9wTjBWaEYyYUlYeURQVUQ0R2lmbEsxR0FkRjEwMVJQOW8?oc=5",
+      "title": "ケーキもかき氷も、人気スイーツ大集合 来月さいたまでイベント [埼玉県]",
+      "summary": "",
+      "source": "朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52b2dSdVNBelpQS3JpODVfbk5TRmtPTnowMEY3Ykg1c1hiX2tkWDh5d2hlNlFodDhJWkVhVmlSa0lsdmVhMWFGVWJNMkZjcXE4SjlsaTE1UU5LQ2kxbXBFazlycmU1NVU?oc=5",
       "published": "2026-12-09T11:15+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.862131,
-      "lng": 139.648586
+      "lat": 35.864315,
+      "lng": 139.645233
     },
     {
-      "id": "news-fb1d87268b",
-      "category": "reviews",
-      "type": "transport",
-      "typeLabel": "交通・道路",
-      "typeIcon": "🚃",
-      "title": "最近の北陸が暖かすぎて感覚がおかしくなってるけど、仙台めっちゃ寒いね？大宮駅ですでにちょっと寒いんだけど大丈夫かしら。…",
-      "summary": "最近の北陸が暖かすぎて感覚がおかしくなってるけど、仙台めっちゃ寒いね？大宮駅ですでにちょっと寒いんだけど大丈夫かしら。もう少し厚着が必要？？",
-      "source": "Bluesky「大宮駅」",
-      "url": "https://bsky.app/profile/wiggie-y.bsky.social/post/3n477e6c6a22c",
-      "published": "2026-12-09T10:25+09:00",
-      "place": "大宮駅",
-      "placeKind": "station",
-      "matched": "大宮駅",
-      "ward": "",
-      "lat": 35.907776,
-      "lng": 139.625127
-    },
-    {
-      "id": "news-b44f0b4855",
-      "category": "reviews",
-      "type": "transport",
-      "typeLabel": "交通・道路",
-      "typeIcon": "🚃",
-      "title": ".@terrermine-g8 ようつべ 埼玉合衆国】埼玉に国境線があった！？乗る電車で分かれる7つ生活圏【ゆっくり解…",
-      "summary": ".@terrermine-g8 ようつべ 埼玉合衆国】埼玉に国境線があった！？乗る電車で分かれる7つ生活圏【ゆっくり解説】 2026/12/06 日本地理おもしろ特捜部【ゆっくり解説】 ＞ 埼玉・生活圏・大宮・所沢・川越・池袋・熊谷・秩父・鉄道・沿線。乗る電車で国のように分かれる埼玉の暮らし さいたま県西武池袋線沿線いなか民としては 池袋に領事館が欲しいわね",
-      "source": "Bluesky「大宮 さいたま」",
-      "url": "https://bsky.app/profile/terrermine-g8.bsky.social/post/3n46sb2jmss24",
-      "published": "2026-12-09T06:30+09:00",
+      "id": "news-51f6f1b6c3",
+      "category": "gourmet",
+      "type": "other",
+      "typeLabel": "その他のグルメ",
+      "typeIcon": "🍴",
+      "title": "ぜひ来て…大宮で福井の魅力を発信するベント 冬のグルメ、取りそろえる 新幹線で直送のセイコガニ30杯、12日に限定販売も いいもの発掘フェア、20日まで",
+      "summary": "ぜひ来て…大宮で福井の魅力を発信するベント 冬のグルメ、取りそろえる 新幹線で直送のセイコガニ30杯、12日に限定販売も いいもの発掘フェア、20日まで (埼玉新聞) Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVjRrUzVORFR1U3lBZ1BPZXV5TEtERlM2Vm92MjFOTkhfeGdqOHZmXy1PekhhYjJhS0s0VmdaQmVWOGxPVzJwRVFncWdqa0Fid0xwQ1RCRHh0b19OZHFVVmdtWUdhdlNyT3ljTG9rbThmcjRiZ2VHUzFrX3lwbzZ0d1preHZ6WG9Iek5YX3l3?oc=5",
+      "published": "2026-12-09T11:01+09:00",
       "place": "大宮",
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.904546,
-      "lng": 139.623794
+      "lat": 35.904668,
+      "lng": 139.625183
     },
     {
-      "id": "news-6c5f339b0f",
-      "category": "reviews",
-      "type": "food",
-      "typeLabel": "グルメ・お店",
-      "typeIcon": "🍴",
-      "title": "今日は夫がお休みで出かけてきていいよとのことだったので、チケットをもらったので北浦和の近代美術館に行った後二郎系ラーメ…",
-      "summary": "今日は夫がお休みで出かけてきていいよとのことだったので、チケットをもらったので北浦和の近代美術館に行った後二郎系ラーメンを食べて、なりゆきでカラオケ配信しました🎤 さよならの向う側 ひと夏の経験 美・サイレント 愛の嵐 恋人よ 桃色吐息 概要欄にタイムスタンプ付けてみました✨ twitcasting.tv/turusennninn...",
-      "source": "Bluesky「北浦和」",
-      "url": "https://bsky.app/profile/turusennninn33.bsky.social/post/3n4626cxcrc2m",
-      "published": "2026-12-08T23:19+09:00",
-      "place": "北浦和駅",
-      "placeKind": "station",
-      "matched": "北浦和",
+      "id": "news-ba3dc7f30d",
+      "category": "otaku",
+      "type": "anime",
+      "typeLabel": "アニメ・漫画",
+      "typeIcon": "",
+      "title": "魔法少女アニメの名曲を70名規模のオーケストラで生演奏！池袋アニメフィル「STELLA Prelude」を2027年3月13日、さいたまで開催 ～ささかまリス子、MoeMi、加藤里保菜がゲスト歌唱。懐かしの主題歌から変身シーンのBGMまで～",
+      "summary": "",
+      "source": "千葉テレビ放送株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fWE5haDY0ZzZGMXlCVUlXYnBNRm5sdkwxU3dYbldnbEtJUzE2YjVyM3k1TWhlVUNIV3hYSGc3SkFqODFNa2ZDRThobEJLTDBHNEJ3MEtCVkIyWXZtbUVF?oc=5",
+      "published": "2026-12-09T02:32+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
       "ward": "",
-      "lat": 35.871856,
-      "lng": 139.64472
+      "lat": 35.859892,
+      "lng": 139.647904
     },
     {
-      "id": "news-d9e8a20949",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "1月！短歌読書会！ さいたま市在住の歌人、伊波真人さんがゲストです〜📚 ・ 📖伊波真人『ブルーアワー』 (書肆侃侃房)…",
-      "summary": "1月！短歌読書会！ さいたま市在住の歌人、伊波真人さんがゲストです〜📚 ・ 📖伊波真人『ブルーアワー』 (書肆侃侃房) 🗓️1/16(土)18:00〜20:30 📍本と喫茶 夢中飛行(さいたま市大宮区) muchuhiko-172.peatix.com #読書会",
-      "source": "Bluesky「大宮 さいたま」",
-      "url": "https://bsky.app/profile/masa13pub.bsky.social/post/3n45xv3wzkk2m",
-      "published": "2026-12-08T22:38+09:00",
+      "id": "news-27ed5a7b48",
+      "category": "otaku",
+      "type": "cafe",
+      "typeLabel": "コラボカフェ・グッズ",
+      "typeIcon": "",
+      "title": "【さいたま市大宮区】Suicaのペンギングッズ専門店「ぺんすた」跡地でドラえもんのポップアップストアがスタートします",
+      "summary": "",
+      "source": "号外NET さいたま市",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZmRGaGFzcDlSMTRPNkhCNVhfaVZUajVMeWloazBNeWVBVTlscFgwZXdQSUl4RVJjMkxMejh0d1BaSEJUM1FNd2VfOEVOXzZqTFZYY2lGcnpVUDNEUFJhckZub3RxbDhQSV9tU0x0b2ZQVElBOHRTN3BjUXhfaV9DN0Ntd3A1VDRyU1ZLWWV5Yw?oc=5",
+      "published": "2026-12-09T00:15+09:00",
       "place": "大宮区",
       "placeKind": "ward",
       "matched": "大宮区",
       "ward": "大宮区",
       "lat": 35.909668,
       "lng": 139.628374
-    },
-    {
-      "id": "news-c14b8827c0",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "武蔵浦和でちんこもぐ",
-      "summary": "武蔵浦和でちんこもぐ",
-      "source": "Bluesky「武蔵浦和」",
-      "url": "https://bsky.app/profile/ikaandebi.bsky.social/post/3n45uqokjtk2o",
-      "published": "2026-12-08T21:42+09:00",
-      "place": "武蔵浦和駅",
-      "placeKind": "station",
-      "matched": "武蔵浦和",
-      "ward": "",
-      "lat": 35.845656,
-      "lng": 139.64672
-    },
-    {
-      "id": "news-e76c8103e0",
-      "category": "reviews",
-      "type": "transport",
-      "typeLabel": "交通・道路",
-      "typeIcon": "🚃",
-      "title": "大宮駅は大内裏の最寄駅として建設された",
-      "summary": "大宮駅は大内裏の最寄駅として建設された",
-      "source": "Bluesky「大宮駅」",
-      "url": "https://bsky.app/profile/hk84omiya.bsky.social/post/3n45qsmw5is2o",
-      "published": "2026-12-08T20:32+09:00",
-      "place": "大宮駅",
-      "placeKind": "station",
-      "matched": "大宮駅",
-      "ward": "",
-      "lat": 35.907753,
-      "lng": 139.622043
     },
     {
       "id": "news-dc3bd8f437",
@@ -2491,8 +2722,8 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.90631,
-      "lng": 139.62611
+      "lat": 35.906874,
+      "lng": 139.62111
     },
     {
       "id": "news-234d68a5f1",
@@ -2509,8 +2740,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.859656,
-      "lng": 139.643553
+      "lat": 35.861713,
+      "lng": 139.642179
     },
     {
       "id": "news-4e6e3db9c4",
@@ -2527,26 +2758,8 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.90511,
-      "lng": 139.6218
-    },
-    {
-      "id": "news-138ff5cf93",
-      "category": "gourmet",
-      "type": "western",
-      "typeLabel": "洋食・イタリアン",
-      "typeIcon": "🍝",
-      "title": "「なさんの2026年12月の投稿」",
-      "summary": "「なさんの2026年12月の投稿」 | イタリアンダイニング DONA ドナ 大宮店(イタリアン・フレンチ)の口コミ ホットペッパーグルメ",
-      "source": "ホットペッパーグルメ",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOFNualR5dnVyRlFaYTJad0NxWUlUZVRiajhYamw5dGtEUU92cWRHZGpYNW80WWdPVEczNUZrX2MxWDBOSG5sOU9HWXVBZk85UWlUN2ExNFU5LW5iWWhnRkRBR3RIdFdMVWtsNVBmM3hKVXl0bmJlb09FT1FhY2k4NVhHZmdyZXZCUTlV?oc=5",
-      "published": "2026-12-07T17:00+09:00",
-      "place": "大宮",
-      "placeKind": "area",
-      "matched": "大宮",
-      "ward": "",
-      "lat": 35.908444,
-      "lng": 139.624038
+      "lat": 35.907496,
+      "lng": 139.626053
     },
     {
       "id": "news-5d49871255",
@@ -2563,26 +2776,44 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.904668,
-      "lng": 139.625183
+      "lat": 35.904256,
+      "lng": 139.622859
     },
     {
-      "id": "news-2343964f33",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "At #KakushinTemple in #Urawa ward",
-      "summary": "At #KakushinTemple in #Urawa ward #Saitama #Japan #日本 #埼玉県 #さいたま市 #浦和区 #廓信寺",
-      "source": "Mastodon #さいたま市（mastodon.social）",
-      "url": "https://pixelfed.social/p/Kantoman/1035032285827726740",
-      "published": "2026-12-06T12:28+09:00",
-      "place": "浦和区",
-      "placeKind": "ward",
-      "matched": "浦和区",
-      "ward": "浦和区",
-      "lat": 35.862474,
-      "lng": 139.650761
+      "id": "news-435ef9658e",
+      "category": "otaku",
+      "type": "anime",
+      "typeLabel": "アニメ・漫画",
+      "typeIcon": "",
+      "title": "「キン肉マン」悪魔将軍＆ウォーズマンの限定フィギュアも！「キン肉マンSTATION」埼玉・大宮駅で開催",
+      "summary": "「キン肉マン」悪魔将軍＆ウォーズマンの限定フィギュアも！「キン肉マンSTATION」埼玉・大宮駅で開催 (アニメ！アニメ！) Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVR2b3NKbWZEOGJ2Z2xXaHR3cmNpMmJGblJfcWNnN0tMMDFiYzF0SjJfUkJJNjYxdGJZc3VKSjQzSEtrNGdSS2cxNkpqS3hUOWtTT3dRVlpuQ3MyYW9KRXN2elRhRG9WbHY5LXI3c29jOVFETGY3OWFMZnJ2QlFSUkVuaEFRdmFIQXRNcmFR?oc=5",
+      "published": "2026-12-07T11:56+09:00",
+      "place": "大宮駅",
+      "placeKind": "station",
+      "matched": "大宮駅",
+      "ward": "",
+      "lat": 35.908483,
+      "lng": 139.622516
+    },
+    {
+      "id": "news-f45b542b64",
+      "category": "gourmet",
+      "type": "izakaya",
+      "typeLabel": "居酒屋",
+      "typeIcon": "🏮",
+      "title": "「東大モクローさんの2026年12月の投稿」",
+      "summary": "「東大モクローさんの2026年12月の投稿」 | 旨いつくねと和食 けむり浦和店(居酒屋)の口コミ ホットペッパーグルメ",
+      "source": "ホットペッパーグルメ",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNUNHdHRoUGpxY3pIa25acDAyd19TWFY5N3ZmbmhGV1BjVVE1N2VYeEdZS0h2d0k0VE1PWnBpNTR5Mk1JM1dmeS11TVVUQkp3akkzXzA0U3otb3BISnFvNEotek1LYy1KRVNkbXVfNkJTbmNIN3owOHBGTWdtOXRWbVR1MVZKQ3F4STNV?oc=5",
+      "published": "2026-12-06T17:00+09:00",
+      "place": "浦和",
+      "placeKind": "area",
+      "matched": "浦和",
+      "ward": "",
+      "lat": 35.856968,
+      "lng": 139.658583
     },
     {
       "id": "news-35cdcc5290",
@@ -2599,8 +2830,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.864315,
-      "lng": 139.645233
+      "lat": 35.863539,
+      "lng": 139.647993
     },
     {
       "id": "news-e223cfc168",
@@ -2617,8 +2848,26 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.859892,
-      "lng": 139.647904
+      "lat": 35.858938,
+      "lng": 139.645186
+    },
+    {
+      "id": "news-8804e18130",
+      "category": "gourmet",
+      "type": "ramen",
+      "typeLabel": "ラーメン",
+      "typeIcon": "🍜",
+      "title": "食べログ「ラーメン 百名店 2026」発表！今年から埼玉が単独エリアに 浦和からは過去最多9店舗が選出",
+      "summary": "",
+      "source": "浦和シティネット",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1BYUFhTzlQYW03RlpReTJVNERiZGFOLTYxODE3ZmF2T242dTQ4ZjYxc3ZjTmlsS0FkejdqZldQVG4?oc=5",
+      "published": "2026-12-04T17:00+09:00",
+      "place": "浦和",
+      "placeKind": "area",
+      "matched": "浦和",
+      "ward": "",
+      "lat": 35.859174,
+      "lng": 139.65451
     },
     {
       "id": "news-559931b55f",
@@ -2635,44 +2884,26 @@
       "placeKind": "station",
       "matched": "北浦和",
       "ward": "",
-      "lat": 35.872274,
-      "lng": 139.646261
+      "lat": 35.871856,
+      "lng": 139.64472
     },
     {
-      "id": "news-0d867fe754",
+      "id": "news-b363e2d1ae",
       "category": "gourmet",
       "type": "cafe",
       "typeLabel": "カフェ・スイーツ",
       "typeIcon": "🍰",
       "title": "【横浜／大宮】華やかなバレンタインを彩る、いちごとチョコとハーゲンダッツの贅沢スイーツ「いちごとチョコレートのご褒美アフタヌーンティーwithハーゲンダッツ」",
       "summary": "",
-      "source": "時事ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0ycUY1Y2VjUHBKazQtMzVRc3J2MG9qQjExOGs3dEFkWVZWejFPUnNVRC1sY1c3ejRqOHJOVFE5djE5ZXlUYjZKYWo1OHB6aUE1dWVMVDJnTUFSRmtkU3JKc0UwR2JiLWUyZzY0?oc=5",
-      "published": "2026-12-04T14:46+09:00",
+      "source": "PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBibXNpMlpfc3luVHdQOHA3Mm00ZUszOVlsRTVOOS1wcm9YOTZja1dESlZ3Snk0SXhUR0RlTklKcHZKbUduN3JldmZ1WHYwRm0xcXp5SjNCdFZUaDFMQlM2SzVkZHA2S0FKRmc?oc=5",
+      "published": "2026-12-04T13:00+09:00",
       "place": "大宮",
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.906874,
-      "lng": 139.62111
-    },
-    {
-      "id": "news-921dac67ee",
-      "category": "gourmet",
-      "type": "cafe",
-      "typeLabel": "カフェ・スイーツ",
-      "typeIcon": "🍰",
-      "title": "ハーゲンダッツ入り上段スイーツとフリルパフェでいちごとチョコを満喫！リストランテ マンジャーレ 伊勢山 / 大宮璃宮 カフェ&レストラン 四季庭「いちごとチョコレートのご褒美アフタヌーンティーwithハーゲンダッツ」",
-      "summary": "",
-      "source": "Dtimes",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9rc0F2MHNxSWVRRUpOeERvS1hoZ1g5UFozeGZlbkd2NUdnQ0lqbmc1bWNWSzdWX3NKd0lTSTlaNDFWYlh2RUE?oc=5",
-      "published": "2026-12-04T13:08+09:00",
-      "place": "大宮",
-      "placeKind": "area",
-      "matched": "大宮",
-      "ward": "",
-      "lat": 35.907496,
-      "lng": 139.626053
+      "lat": 35.905497,
+      "lng": 139.626353
     },
     {
       "id": "news-66c593f0fc",
@@ -2689,8 +2920,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.859174,
-      "lng": 139.65451
+      "lat": 35.859796,
+      "lng": 139.659453
     },
     {
       "id": "news-32ae1a9e08",
@@ -2707,8 +2938,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.861713,
-      "lng": 139.642179
+      "lat": 35.863938,
+      "lng": 139.64341
     },
     {
       "id": "news-222c469d17",
@@ -2725,8 +2956,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.859796,
-      "lng": 139.659453
+      "lat": 35.856556,
+      "lng": 139.656259
     },
     {
       "id": "news-f06cc4dad0",
@@ -2743,8 +2974,8 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.904256,
-      "lng": 139.622859
+      "lat": 35.905594,
+      "lng": 139.620944
     },
     {
       "id": "news-1c83d52ae1",
@@ -2779,8 +3010,8 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.908483,
-      "lng": 139.622516
+      "lat": 35.908545,
+      "lng": 139.625086
     },
     {
       "id": "news-c9e4d584fe",
@@ -2797,8 +3028,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.856556,
-      "lng": 139.656259
+      "lat": 35.860783,
+      "lng": 139.655916
     },
     {
       "id": "news-a28eb63e32",
@@ -2815,8 +3046,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.863539,
-      "lng": 139.647993
+      "lat": 35.861191,
+      "lng": 139.648944
     },
     {
       "id": "news-75afcdd8b0",
@@ -2833,8 +3064,26 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.905497,
-      "lng": 139.626353
+      "lat": 35.904017,
+      "lng": 139.624473
+    },
+    {
+      "id": "news-b492d5ad52",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "At #Kongoin temple in #Kita ward",
+      "summary": "At #Kongoin temple in #Kita ward #Saitama #Japan #日本 #埼玉県 #さいたま市 #北区 #金剛院",
+      "source": "Mastodon #さいたま市（mastodon.social）",
+      "url": "https://pixelfed.social/p/Kantoman/1033251360614487557",
+      "published": "2026-12-01T14:32+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 35.860165,
+      "lng": 139.642501
     },
     {
       "id": "news-4b1075b789",
@@ -2851,8 +3100,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.858938,
-      "lng": 139.645186
+      "lat": 35.864513,
+      "lng": 139.646448
     },
     {
       "id": "news-d450862a01",
@@ -2869,8 +3118,8 @@
       "placeKind": "area",
       "matched": "浦和",
       "ward": "",
-      "lat": 35.860783,
-      "lng": 139.655916
+      "lat": 35.857797,
+      "lng": 139.659753
     },
     {
       "id": "news-745176b773",
@@ -2887,8 +3136,8 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.905594,
-      "lng": 139.620944
+      "lat": 35.907755,
+      "lng": 139.621108
     },
     {
       "id": "news-6fd7bd2aa7",
@@ -2905,8 +3154,8 @@
       "placeKind": "station",
       "matched": "大宮駅",
       "ward": "",
-      "lat": 35.908545,
-      "lng": 139.625086
+      "lat": 35.906831,
+      "lng": 139.626786
     },
     {
       "id": "news-bf270e7dc3",
@@ -2923,8 +3172,8 @@
       "placeKind": "station",
       "matched": "東浦和",
       "ward": "",
-      "lat": 35.8642,
-      "lng": 139.6839
+      "lat": 35.864256,
+      "lng": 139.68312
     },
     {
       "id": "news-d67f45fa81",
@@ -2963,22 +3212,22 @@
       "lng": 139.62722
     },
     {
-      "id": "news-4bfeca96b6",
+      "id": "news-8147d8278c",
       "category": "reviews",
       "type": "other",
       "typeLabel": "つぶやき",
       "typeIcon": "💬",
       "title": "Interesting group of signs in #Kita ward",
       "summary": "Interesting group of signs in #Kita ward #Saitama #Japan #日本 #埼玉県 #さいたま市 #北区",
-      "source": "Mastodon #さいたま市（mastodon.social）",
-      "url": "https://pixelfed.social/p/Kantoman/1032173110867252937",
+      "source": "Misskey #さいたま市（misskey.io）",
+      "url": "https://misskey.io/notes/au3koiswrbps1vq2",
       "published": "2026-11-28T15:07+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.863938,
-      "lng": 139.64341
+      "lat": 35.859075,
+      "lng": 139.647158
     },
     {
       "id": "news-8c0326f340",
@@ -2995,8 +3244,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.861191,
-      "lng": 139.648944
+      "lat": 35.862737,
+      "lng": 139.642057
     },
     {
       "id": "news-3512a8914a",
@@ -3031,8 +3280,8 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.904017,
-      "lng": 139.624473
+      "lat": 35.904356,
+      "lng": 139.621753
     },
     {
       "id": "news-a6cbbb70d6",
@@ -3049,8 +3298,8 @@
       "placeKind": "station",
       "matched": "浦和駅",
       "ward": "",
-      "lat": 35.857797,
-      "lng": 139.659753
+      "lat": 35.857894,
+      "lng": 139.654344
     },
     {
       "id": "news-0115dcad6e",
@@ -3067,8 +3316,8 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.907755,
-      "lng": 139.621108
+      "lat": 35.909015,
+      "lng": 139.623433
     },
     {
       "id": "news-6ffd03a42f",
@@ -3085,8 +3334,8 @@
       "placeKind": "ward",
       "matched": "さいたま市北区",
       "ward": "北区",
-      "lat": 35.927056,
-      "lng": 139.62022
+      "lat": 35.927474,
+      "lng": 139.621761
     },
     {
       "id": "news-a85a7cc959",
@@ -3103,26 +3352,26 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.906831,
-      "lng": 139.626786
+      "lat": 35.904592,
+      "lng": 139.626104
     },
     {
-      "id": "news-b3424e9fe5",
+      "id": "news-79d1ba588a",
       "category": "gourmet",
       "type": "other",
       "typeLabel": "その他のグルメ",
       "typeIcon": "🍴",
-      "title": "茨城・常陸大宮市で飲食店や住宅など6軒が焼ける火事　1人搬送",
-      "summary": "茨城・常陸大宮市で飲食店や住宅など6軒が焼ける火事 1人搬送 ｄメニューニュース",
-      "source": "ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWNjVTRzZGdFU19qdlJwalZPOHNHaGozVG1saklmajFBYVlsUll3aGZocmhaUW5RSmp3VnZJS2lVTnAtSGRQM3paRGFBWmNVUF81TWp2Z01zZDJsYl80cC1Nai1ZamNTQ1EtUEx6VVdqaGpWQjRWY0ZmVDFPT09TT19hZDhDREHSAYwBQVVfeXFMTkdsTEpvVkczSGxOOWdRdXllb0I5M1hJaXBVdDlSYTE2ZTZuTGs0RktLdE9pdzNYRWtIbXh2M0VaTDJjemFhRUM2eGx1S2pMOXZheFpvQy1MVktHZ2pBYUZwOFB0aE13LUxYNHpPbjVOeVJnczc5LXFqd1kxQjBvUDVhVnRIaHJRVld3UWY?oc=5",
+      "title": "茨城・常陸大宮市で飲食店や住宅など6軒が焼ける火事 1人搬送",
+      "summary": "",
+      "source": "テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qdTJRamZQZjlNSjMwb3Z2Y29RXzNRWDJIb0J5VUROU1BDOHpfbW9jRnRfMzl1aEtzY3pBOXp3MXl4VlFYaHo2SFBCdlBtamw5TU95Qkt0NHFJSWVwbUxfekdRbXN0TzcxVFd1NVNydU1TQQ?oc=5",
       "published": "2026-11-25T17:00+09:00",
       "place": "大宮",
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.904356,
-      "lng": 139.621753
+      "lat": 35.906413,
+      "lng": 139.620379
     },
     {
       "id": "news-e4323f1625",
@@ -3139,8 +3388,8 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.909015,
-      "lng": 139.623433
+      "lat": 35.908239,
+      "lng": 139.626193
     },
     {
       "id": "news-00fbcd3e58",
@@ -3175,8 +3424,26 @@
       "placeKind": "area",
       "matched": "さいたま新都心",
       "ward": "中央区・大宮区",
-      "lat": 35.892114,
-      "lng": 139.634307
+      "lat": 35.893849,
+      "lng": 139.633836
+    },
+    {
+      "id": "news-929cc8f2f7",
+      "category": "gourmet",
+      "type": "cafe",
+      "typeLabel": "カフェ・スイーツ",
+      "typeIcon": "🍰",
+      "title": "浦和駅ナカ「コレもう食べた？」11月24日からはホリエモン発案のパン屋「小麦の奴隷」が登場",
+      "summary": "",
+      "source": "浦和シティネット",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE81bHprWk96dE55SkRmRjRmcDVrR0tpUVNRekZ6WmZGM0hWeTQ2eUd0TTM3Y1o3dS1HY1JkZ3VMNXg?oc=5",
+      "published": "2026-11-23T17:00+09:00",
+      "place": "浦和駅",
+      "placeKind": "station",
+      "matched": "浦和駅",
+      "ward": "",
+      "lat": 35.860845,
+      "lng": 139.658486
     },
     {
       "id": "news-6207795982",
@@ -3193,8 +3460,8 @@
       "placeKind": "facility",
       "matched": "調神社",
       "ward": "浦和区",
-      "lat": 35.853456,
-      "lng": 139.65572
+      "lat": 35.853874,
+      "lng": 139.657261
     },
     {
       "id": "news-9cd95058bf",
@@ -3211,8 +3478,8 @@
       "placeKind": "area",
       "matched": "さいたま新都心",
       "ward": "中央区・大宮区",
-      "lat": 35.893849,
-      "lng": 139.633836
+      "lat": 35.892714,
+      "lng": 139.635809
     },
     {
       "id": "news-83a2c29d8c",
@@ -3229,8 +3496,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.860165,
-      "lng": 139.642501
+      "lat": 35.862839,
+      "lng": 139.648939
     },
     {
       "id": "news-6aa9224861",
@@ -3247,8 +3514,26 @@
       "placeKind": "station",
       "matched": "南浦和",
       "ward": "",
-      "lat": 35.846614,
-      "lng": 139.668807
+      "lat": 35.848349,
+      "lng": 139.668336
+    },
+    {
+      "id": "news-10ade6e4d3",
+      "category": "gourmet",
+      "type": "chinese",
+      "typeLabel": "中華",
+      "typeIcon": "🥟",
+      "title": "メニューの一例",
+      "summary": "メニューの一例（餃子ダイニングTSUDOI提供） 浦和経済新聞",
+      "source": "浦和経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94dE1XcEF2VUYtNHVXV3A1SGx3TWpYOEtNaU9HYnBma19zYVgwR1hqR0xKV2tIVUNtY21FeXIwcm5RdkZqblUxYjMtYVkzeU5hQ3Rr?oc=5",
+      "published": "2026-11-21T17:00+09:00",
+      "place": "浦和",
+      "placeKind": "area",
+      "matched": "浦和",
+      "ward": "",
+      "lat": 35.856317,
+      "lng": 139.657873
     },
     {
       "id": "news-f1d0751f4b",
@@ -3265,8 +3550,8 @@
       "placeKind": "station",
       "matched": "南浦和",
       "ward": "",
-      "lat": 35.848349,
-      "lng": 139.668336
+      "lat": 35.847214,
+      "lng": 139.670309
     },
     {
       "id": "news-68c3b55c8e",
@@ -3283,8 +3568,8 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.904592,
-      "lng": 139.626104
+      "lat": 35.903638,
+      "lng": 139.623386
     },
     {
       "id": "news-f9c1b6b072",
@@ -3301,8 +3586,8 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.906413,
-      "lng": 139.620379
+      "lat": 35.908638,
+      "lng": 139.62161
     },
     {
       "id": "news-a738080629",
@@ -3319,8 +3604,8 @@
       "placeKind": "area",
       "matched": "大宮",
       "ward": "",
-      "lat": 35.908239,
-      "lng": 139.626193
+      "lat": 35.905891,
+      "lng": 139.627144
     },
     {
       "id": "news-74246bbfef",
@@ -3355,8 +3640,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.864513,
-      "lng": 139.646448
+      "lat": 35.858942,
+      "lng": 139.643893
     },
     {
       "id": "news-11b1a351de",
@@ -3377,24 +3662,6 @@
       "lng": 139.619874
     },
     {
-      "id": "news-c2a74e2fae",
-      "category": "gourmet",
-      "type": "cafe",
-      "typeLabel": "カフェ・スイーツ",
-      "typeIcon": "🍰",
-      "title": "公園から、街の日常へ 年間来店客数360万人のベーカリーグループが、 さいたま新都心駅直結の商業施設 コクーンシティに 新業態「PARC de VAGUE Petit」を11月27日オープン！",
-      "summary": "",
-      "source": "Newscast.jp",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6UllnYzlnQmpQdTZzOThmMmo4eXI1ZDlQTXlaWS1XcjcwYmRwX1Vza3gwZGh0eGNRRzdRSWFtT2ZBd25jS1hZ?oc=5",
-      "published": "2026-11-18T17:00+09:00",
-      "place": "さいたま新都心駅",
-      "placeKind": "station",
-      "matched": "さいたま新都心駅",
-      "ward": "",
-      "lat": 35.8936,
-      "lng": 139.6334
-    },
-    {
       "id": "news-dd2fc6da82",
       "category": "reviews",
       "type": "other",
@@ -3413,78 +3680,6 @@
       "lng": 139.700374
     },
     {
-      "id": "news-3bf5eb9c30",
-      "category": "gourmet",
-      "type": "buffet",
-      "typeLabel": "食べ放題",
-      "typeIcon": "🍽️",
-      "title": "【OPEN記念イベント】破格991円(税抜)「120分おでん食べ放題」個室居酒屋 凛和堂 大宮店にて12月10日(木)まで開催！",
-      "summary": "",
-      "source": "PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0dWFEaUN3b0l1MWxzZTZRSFFnZmM5MElua2xuT1M2eVdxcDFjOWJxelFsb3JJdmpKSTlqQTM4RWs1a1FQOHlfN0ZrM290M2J1SlVuTks0aVhoRnhhRlJRaEtORGxRa3lOaVE?oc=5",
-      "published": "2026-11-17T17:00+09:00",
-      "place": "大宮",
-      "placeKind": "area",
-      "matched": "大宮",
-      "ward": "",
-      "lat": 35.903638,
-      "lng": 139.623386
-    },
-    {
-      "id": "news-98d02e1df3",
-      "category": "gourmet",
-      "type": "cafe",
-      "typeLabel": "カフェ・スイーツ",
-      "typeIcon": "🍰",
-      "title": "【さいたま市見沼区】人と街をつなぐ居場所へ。リニューアル2周年を迎えた東大宮の隠れ家カフェ「cafe MICHIKUSA（ミチクサ）」をレポート！",
-      "summary": "",
-      "source": "地域ニュースサイト号外NET",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU2pzcDRkVjlWNjUxd29WZE5RN3VNV3BaUGZpcVhvdWppVVl4NllvUjFuTEF0MVhvaXBYbTV4R1gyN3VOblIwaTRDRThlaGJTc0EtcWVwUFlLZzl6c2xPUk84ZnAyQXBpOGRzb0JPZXJjTE05WU9mNVRDYUpJTVhuQUdoSWtaVHI5?oc=5",
-      "published": "2026-11-17T17:00+09:00",
-      "place": "東大宮駅",
-      "placeKind": "station",
-      "matched": "東大宮",
-      "ward": "",
-      "lat": 35.9447,
-      "lng": 139.6385
-    },
-    {
-      "id": "news-c87278e7f2",
-      "category": "gourmet",
-      "type": "other",
-      "typeLabel": "その他のグルメ",
-      "typeIcon": "🍴",
-      "title": "【イイニク月間！】厳選和牛希少部位が気軽に体験できる【得】満腹ランチ￥1,580(税込￥1,738)登場！炭火で炙る贅沢な時間が活力に！朱苑（浦和高砂店／新座店）七輪房",
-      "summary": "【イイニク月間！】厳選和牛希少部位が気軽に体験できる【得】満腹ランチ￥1,580(税込￥1,738)登場！炭火で炙る贅沢な時間が活力に！朱苑（浦和高砂店／新座店）七輪房（大和田店／川越店／ 蓮田店） | 株式会社サリックストラベルのプレスリリース PR TIMES",
-      "source": "PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qUnRsT3BKOS01enVYRUpDODZHQWZrVWNqcWE1dmZhUmpRT1VlZkdtY0FSZFlKbDhaM1NCaTJjYVducmswWS0tUElLVUdzUkNvWWVoNjUyb1ZycmlPRHNxNzVWYTlxTVV3QkE?oc=5",
-      "published": "2026-11-17T17:00+09:00",
-      "place": "浦和",
-      "placeKind": "area",
-      "matched": "浦和",
-      "ward": "",
-      "lat": 35.857894,
-      "lng": 139.654344
-    },
-    {
-      "id": "news-67f4b994d3",
-      "category": "gourmet",
-      "type": "izakaya",
-      "typeLabel": "居酒屋",
-      "typeIcon": "🏮",
-      "title": "食べログ「居酒屋 百名店 2026」に浦和から1店舗が選出！",
-      "summary": "",
-      "source": "浦和シティネット",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA3UFgtM3ZWdXBNWVljZmp2UW5PakdKZVAxZkdYb3RuYlp4cDlCazhPbGR0ZFUzaDRlMzdUTWhpM2g?oc=5",
-      "published": "2026-11-17T17:00+09:00",
-      "place": "浦和",
-      "placeKind": "area",
-      "matched": "浦和",
-      "ward": "",
-      "lat": 35.860845,
-      "lng": 139.658486
-    },
-    {
       "id": "news-d4a93665ee",
       "category": "reviews",
       "type": "other",
@@ -3499,8 +3694,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.859075,
-      "lng": 139.647158
+      "lat": 35.864648,
+      "lng": 139.644381
     },
     {
       "id": "news-185e3ff439",
@@ -3535,26 +3730,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 35.862737,
-      "lng": 139.642057
-    },
-    {
-      "id": "news-d0d7c37f3b",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "Clear traffic instructions with the #Niōmon gate in the bac…",
-      "summary": "Clear traffic instructions with the #Niōmon gate in the background. Near #JigenTemple in #Nishi ward #Saitama #Japan #日本 #埼玉県 #さいたま市 #西区 #慈眼寺 #仁王門",
-      "source": "Misskey #さいたま市（misskey.io）",
-      "url": "https://misskey.io/notes/atibg5ag4qid03mr",
-      "published": "2026-11-13T18:05+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 35.862839,
-      "lng": 139.648939
+      "lat": 35.860124,
+      "lng": 139.648809
     }
   ]
 }
