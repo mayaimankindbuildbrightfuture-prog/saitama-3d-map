@@ -1,6 +1,6 @@
 {
   "_comment": "東京23区内のライブカメラ。type: youtube（YouTubeのライブを埋め込む）・links（配信元のページへのリンクの一覧）。lat/lng はおおよその位置（ウェザーニュースは区役所の位置）。youtube は scripts/fetch_livecams.py --city tokyo が配信中の動画（videoId・live・embeddable）を調べて書き込む。titleKeywords を書くと、その語を含むタイトルの配信だけを使う。",
-  "checkedAt": "2026-12-16T00:37+09:00",
+  "checkedAt": "2026-12-16T17:50+09:00",
   "cameras": [
     {
       "id": "kasumigaseki-cam",
@@ -51,7 +51,7 @@
       "siteUrl": "https://www.youtube.com/watch?v=pm65bK0rw4M",
       "youtube": {
         "channelId": "UCQZvctelm9hPKKkP0RpvFyQ",
-        "videoId": "-w1BQwBymvU",
+        "videoId": "jMnExWy0z30",
         "live": true,
         "embeddable": true
       }
@@ -68,9 +68,9 @@
       "siteUrl": "https://www.youtube.com/watch?v=Y8ED9VzwfLY",
       "youtube": {
         "channelId": "UC6Ljvl0Kghy9Fhe6SXViTPw",
-        "videoId": "6ue9UbNeA2c",
-        "live": true,
-        "embeddable": true
+        "videoId": null,
+        "live": false,
+        "embeddable": null
       }
     },
     {
@@ -216,7 +216,7 @@
       "siteUrl": "https://www.youtube.com/watch?v=nZxeiBxcnx0",
       "youtube": {
         "channelId": "UChKERpE7Um0Uq1btm_a9g5A",
-        "videoId": "2eFm5rgTVHk",
+        "videoId": "ljHZkOGdTeI",
         "live": true,
         "embeddable": true,
         "titleKeywords": [
@@ -313,7 +313,7 @@
       "siteUrl": "https://www.youtube.com/watch?v=MwcMURMzJ7A",
       "youtube": {
         "channelId": "UCuS18SHV5Nhqi9OtreOBmnA",
-        "videoId": "igtWsvVa1Ko",
+        "videoId": "8v5simZH388",
         "live": true,
         "embeddable": true,
         "titleKeywords": [
@@ -407,7 +407,7 @@
       "siteUrl": "https://www.youtube.com/watch?v=4ZiucC7cvw8",
       "youtube": {
         "channelId": "UC8W6RWFeN4cmx6C3tPNEdaQ",
-        "videoId": "NqQB5EMk-wo",
+        "videoId": "cSLkU9iKnaE",
         "live": true,
         "embeddable": true
       }
@@ -555,7 +555,7 @@
       "siteUrl": "https://www.youtube.com/watch?v=d7VthBGkPvw",
       "youtube": {
         "channelId": "UCE5uxiZBrhwFPwzlSfmdWQA",
-        "videoId": "BMdv-xZ90yk",
+        "videoId": "42hwdsBiCgE",
         "live": true,
         "embeddable": true
       }
@@ -572,7 +572,7 @@
       "siteUrl": "https://www.youtube.com/watch?v=pOhgG8bTIkc",
       "youtube": {
         "channelId": "UCDyC7xeQxsihyZj8SoICLEw",
-        "videoId": "itR8FyQmpo0",
+        "videoId": "OSaEpugqFHY",
         "live": true,
         "embeddable": true,
         "titleKeywords": [
@@ -592,9 +592,9 @@
       "siteUrl": "https://www.youtube.com/watch?v=qB2u0egPILQ",
       "youtube": {
         "channelId": "UCQejnkADwqjZcWHO6s53TyQ",
-        "videoId": "YUv8-fnTtXY",
-        "live": true,
-        "embeddable": true
+        "videoId": null,
+        "live": false,
+        "embeddable": null
       }
     },
     {
@@ -629,7 +629,7 @@
       "siteUrl": "https://www.youtube.com/watch?v=6ZBrisjGTro",
       "youtube": {
         "channelId": "UC9fzK_WLWg0U6Y3EON9-nKw",
-        "videoId": "vYk4iGVPDRA",
+        "videoId": "6yyvOFLXHIU",
         "live": true,
         "embeddable": false
       }
