@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:02+09:00",
+  "generatedAt": "2026-12-18T07:20+09:00",
   "sources": [
     {
       "name": "Googleニュース「千代田区・中央区・港区・新宿区」",
@@ -77,19 +77,9 @@
       "url": "https://news.google.com/rss/search?q=%E6%9D%B1%E4%BA%AC+%E5%8C%BA+%28%E9%A3%9F%E3%81%B9%E6%94%BE%E9%A1%8C+OR+%E3%83%93%E3%83%A5%E3%83%83%E3%83%95%E3%82%A7%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
     },
     {
-      "name": "Googleニュース「東京23区 カフェ・焼肉・洋食」",
-      "category": "gourmet",
-      "url": "https://news.google.com/rss/search?q=%E6%9D%B1%E4%BA%AC+%E5%8C%BA+%28%E3%82%AB%E3%83%95%E3%82%A7+OR+%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%84+OR+%E7%84%BC%E8%82%89+OR+%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E3%83%B3%29+%28%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3+OR+%E6%96%B0%E5%BA%97%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
-    },
-    {
       "name": "Googleニュース「赤羽・新橋・上野 居酒屋」",
       "category": "gourmet",
       "url": "https://news.google.com/rss/search?q=%28%E8%B5%A4%E7%BE%BD+OR+%E6%96%B0%E6%A9%8B+OR+%E4%B8%8A%E9%87%8E+OR+%E5%8C%97%E5%8D%83%E4%BD%8F+OR+%E7%A5%9E%E7%94%B0%29+%28%E5%B1%85%E9%85%92%E5%B1%8B+OR+%E7%AB%8B%E3%81%A1%E9%A3%B2%E3%81%BF+OR+%E3%81%9B%E3%82%93%E3%81%B9%E3%82%8D+OR+%E5%A4%A7%E8%A1%86%E9%85%92%E5%A0%B4%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
-    },
-    {
-      "name": "Googleニュース「東京23区 スーパー」",
-      "category": "supermarket",
-      "url": "https://news.google.com/rss/search?q=%E6%9D%B1%E4%BA%AC+%E5%8C%BA+%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC+%28%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3+OR+%E3%83%AA%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A2%E3%83%AB+OR+%E9%96%89%E5%BA%97+OR+%E7%89%B9%E5%A3%B2+OR+%E3%82%BB%E3%83%BC%E3%83%AB%29+when%3A14d&hl=ja&gl=JP&ceid=JP%3Aja"
     },
     {
       "name": "Googleニュース「東京23区 スーパー各社」",
@@ -337,22 +327,12 @@
       "url": ""
     },
     {
-      "name": "Bluesky「高円寺」",
-      "category": "reviews",
-      "url": ""
-    },
-    {
       "name": "Bluesky「中目黒」",
       "category": "reviews",
       "url": ""
     },
     {
       "name": "Bluesky「北千住」",
-      "category": "reviews",
-      "url": ""
-    },
-    {
-      "name": "Bluesky「赤羽」",
       "category": "reviews",
       "url": ""
     },
@@ -379,7 +359,241 @@
   ],
   "items": [
     {
-      "id": "news-63ef0e5fd3",
+      "id": "news-b231aabc72",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "「お兄さん秋葉原着きましたよー」に代わるノリで「お姉さん池袋着きましたよー(強制降車)」してくれ。今から気絶するので。",
+      "summary": "「お兄さん秋葉原着きましたよー」に代わるノリで「お姉さん池袋着きましたよー(強制降車)」してくれ。今から気絶するので。",
+      "source": "Bluesky「秋葉原」",
+      "url": "https://bsky.app/profile/hanihasamattane.bsky.social/post/3n4vj3z6ovk2d",
+      "published": "2026-12-18T07:18+09:00",
+      "place": "秋葉原",
+      "placeKind": "facility",
+      "matched": "秋葉原",
+      "ward": "千代田区",
+      "lat": 35.69889,
+      "lng": 139.77404
+    },
+    {
+      "id": "news-e2b20ffd50",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "にとう泰明【新宿区・交通】12月19日から新宿駅西口の地下通路が変更！丸ノ内線・大江戸線利用者は注意",
+      "summary": "",
+      "source": "選挙ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCOFluWnYyMEJmMmhvS1RUV3E5M3dGSDVIclBFenh6LW9UZDB5MWRuYmpRUHRyM3lWQ2lOSEttdlhKbW5SVEFYZ2lHbENhbVNqaGtERnMwM1RvUVI0UTkw?oc=5",
+      "published": "2026-12-18T07:02+09:00",
+      "place": "新宿駅",
+      "placeKind": "station",
+      "matched": "新宿駅",
+      "ward": "新宿区",
+      "lat": 35.69218,
+      "lng": 139.6997
+    },
+    {
+      "id": "news-d5a3ea4971",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "退勤しました💕 今日来てくれたお兄様方ありがとうございます(⑅˘꒳˘) 最近は年近いお兄様方が多くて話がはずんですごく…",
+      "summary": "退勤しました💕 今日来てくれたお兄様方ありがとうございます(⑅˘꒳˘) 最近は年近いお兄様方が多くて話がはずんですごく楽しいです🥺✨ また出勤の時いらしてください♡ #下北沢 #メンエス",
+      "source": "Bluesky「下北沢」",
+      "url": "https://bsky.app/profile/sei-ra1.bsky.social/post/3n4vgvlntl22b",
+      "published": "2026-12-18T06:38+09:00",
+      "place": "下北沢駅",
+      "placeKind": "station",
+      "matched": "下北沢",
+      "ward": "世田谷区",
+      "lat": 35.66127,
+      "lng": 139.66692
+    },
+    {
+      "id": "news-4a7fdaf693",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "29階建てタワマンからゴンドラ落下3人死亡 業務上過失致死も視野に捜査 東京・江戸川区",
+      "summary": "",
+      "source": "FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nclVrekV1SWIzRmlwTjc0R2dqV1dZQjU1X3Y0QU5zUEowOG85MFl0WndodnowVUdwblIwVWtzOWEwcFl6M2ZtYm1lemQzQQ?oc=5",
+      "published": "2026-12-18T06:30+09:00",
+      "place": "江戸川区",
+      "placeKind": "ward",
+      "matched": "江戸川区",
+      "ward": "江戸川区",
+      "lat": 35.70685,
+      "lng": 139.86844
+    },
+    {
+      "id": "news-2b2bea6083",
+      "category": "reviews",
+      "type": "transport",
+      "typeLabel": "交通・道路",
+      "typeIcon": "🚃",
+      "title": "むくり 渋谷駅火事ってことは仕事やすんでいいですか",
+      "summary": "むくり 渋谷駅火事ってことは仕事やすんでいいですか",
+      "source": "Bluesky「渋谷駅」",
+      "url": "https://bsky.app/profile/mkmk-kaeru.bsky.social/post/3n4vgftcqfk2g",
+      "published": "2026-12-18T06:29+09:00",
+      "place": "渋谷駅",
+      "placeKind": "station",
+      "matched": "渋谷駅",
+      "ward": "渋谷区",
+      "lat": 35.65995,
+      "lng": 139.70246
+    },
+    {
+      "id": "news-875b648d8c",
+      "category": "reviews",
+      "type": "food",
+      "typeLabel": "グルメ・お店",
+      "typeIcon": "🍴",
+      "title": "浅草橋だと・・もうなくなった三ツ星商会・・？でも古いお店じゃないので知らないとことかなあ。",
+      "summary": "浅草橋だと・・もうなくなった三ツ星商会・・？でも古いお店じゃないので知らないとことかなあ。",
+      "source": "Bluesky「浅草」",
+      "url": "https://bsky.app/profile/kneji1985.bsky.social/post/3n4vfnn4vpc2g",
+      "published": "2026-12-18T06:16+09:00",
+      "place": "浅草駅",
+      "placeKind": "station",
+      "matched": "浅草",
+      "ward": "台東区",
+      "lat": 35.71135,
+      "lng": 139.79833
+    },
+    {
+      "id": "news-3cb5308848",
+      "category": "reviews",
+      "type": "transport",
+      "typeLabel": "交通・道路",
+      "typeIcon": "🚃",
+      "title": "おはようございます！(:D)┓ 中央・総武線、光の矢の様なヘッドライトの日没ころ 【信濃町駅】E353系 特急[かいじ…",
+      "summary": "おはようございます！(:D)┓ 中央・総武線、光の矢の様なヘッドライトの日没ころ 【信濃町駅】E353系 特急[かいじ]東京-甲府 【錦糸町駅】E257系 特急[新宿わかしお]安房鴨川-新宿 【秋葉原駅】E235系「茶色い山手線」明治ミルクチョコレート発売100周年 【西今川橋架道橋/神田駅 付近】新幹線E5系[はやぶさ]新青森→東京、雨 #鉄道 #railway #カメラ",
+      "source": "Bluesky「新宿駅」",
+      "url": "https://bsky.app/profile/dieselloco.bsky.social/post/3n4vdwcn2fk2f",
+      "published": "2026-12-18T05:45+09:00",
+      "place": "秋葉原",
+      "placeKind": "facility",
+      "matched": "秋葉原",
+      "ward": "千代田区",
+      "lat": 35.698558,
+      "lng": 139.774414
+    },
+    {
+      "id": "news-a0a68c71b5",
+      "category": "reviews",
+      "type": "nature",
+      "typeLabel": "公園・自然・季節",
+      "typeIcon": "🌳",
+      "title": "「歌舞伎家話 第50回」中村橋之助・中村莟玉・市川染五郎・尾上辰之助・市川團子が生出演",
+      "summary": "「歌舞伎家話 第50回」中村橋之助・中村莟玉・市川染五郎・尾上辰之助・市川團子が生出演 #新春浅草歌舞伎",
+      "source": "Bluesky「浅草」",
+      "url": "https://bsky.app/profile/stage.natalie.mu/post/3n4vbfraber2h",
+      "published": "2026-12-18T05:00+09:00",
+      "place": "浅草駅",
+      "placeKind": "station",
+      "matched": "浅草",
+      "ward": "台東区",
+      "lat": 35.711018,
+      "lng": 139.798704
+    },
+    {
+      "id": "news-fe207786b2",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "トップは40万円超！｢ふるさと納税の1人当たり寄附額｣市区町村ランキング…3位は長野県軽井沢町､2位は東京都渋谷区､1位は？",
+      "summary": "",
+      "source": "東洋経済オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoUklDYV9UR3NFU3p0T1doUmh3aks2bDZpcmEzdnJPUzZzbkJFNnFKaUxMQTRJVVN4YkkzcVRnb3A3dWVfVmVBRkNZX0J1X1k0NV9iOUp0WE8taVE?oc=5",
+      "published": "2026-12-18T05:00+09:00",
+      "place": "渋谷駅",
+      "placeKind": "station",
+      "matched": "渋谷",
+      "ward": "渋谷区",
+      "lat": 35.659618,
+      "lng": 139.702834
+    },
+    {
+      "id": "news-23da83edc0",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "【新宿区・医療的ケア児】在宅レスパイト年288時間と短期入所の課題",
+      "summary": "",
+      "source": "選挙ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qbnFMZ2ZPaWthOHNZUUh5Q2Nkc2d2QjZKZGdmSmJnLTNkckpqTjRjSnh4bkJCMkVpY2RNQ282a2xnS3lwQ0d6V2szcGV5cWI4RmtvaFlPU2l1b0d2eGc?oc=5",
+      "published": "2026-12-18T04:47+09:00",
+      "place": "新宿駅",
+      "placeKind": "station",
+      "matched": "新宿",
+      "ward": "新宿区",
+      "lat": 35.691848,
+      "lng": 139.700074
+    },
+    {
+      "id": "news-f2cb1205a0",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "大田区でスタートアップと連携できている町工場はわずか3.3%「優工場」認定のムソー工業が、町工場とチームを組む製品開発",
+      "summary": "",
+      "source": "ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1MjhjTkRVaFN5V0JzRWVTX1g0TC1PbzJBVzMyT0k3VUNWdTIyQ3RkWUVLNkxOUjBRN1NPaVJCSmxEWjNqUWZlRlV5Y1dvaHRLUUZ0eg?oc=5",
+      "published": "2026-12-18T04:00+09:00",
+      "place": "大田区",
+      "placeKind": "ward",
+      "matched": "大田区",
+      "ward": "大田区",
+      "lat": 35.56139,
+      "lng": 139.71608
+    },
+    {
+      "id": "news-35fbc03c15",
+      "category": "reviews",
+      "type": "transport",
+      "typeLabel": "交通・道路",
+      "typeIcon": "🚃",
+      "title": "JR山手線の内・外回りと埼京線（大宮～大崎駅間）が運転再開 渋谷駅での安全確認で一時運転見合わせ(日テレNEWS NN…",
+      "summary": "JR山手線の内・外回りと埼京線（大宮～大崎駅間）が運転再開 渋谷駅での安全確認で一時運転見合わせ(日テレNEWS NNN) #Yahooニュース",
+      "source": "Bluesky「渋谷駅」",
+      "url": "https://bsky.app/profile/tafrontsuper11.bsky.social/post/3n4v552h3dk2z",
+      "published": "2026-12-18T03:43+09:00",
+      "place": "渋谷駅",
+      "placeKind": "station",
+      "matched": "渋谷駅",
+      "ward": "渋谷区",
+      "lat": 35.660006,
+      "lng": 139.70168
+    },
+    {
+      "id": "news-0fd5bc1dd6",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "夜に下北沢に来たら、霧がすごい感じやなー",
+      "summary": "夜に下北沢に来たら、霧がすごい感じやなー",
+      "source": "Bluesky「下北沢」",
+      "url": "https://bsky.app/profile/kawamike.bsky.social/post/3n4v4nnhwnk27",
+      "published": "2026-12-18T03:35+09:00",
+      "place": "下北沢駅",
+      "placeKind": "station",
+      "matched": "下北沢",
+      "ward": "世田谷区",
+      "lat": 35.660938,
+      "lng": 139.667294
+    },
+    {
+      "id": "news-80375a97cc",
       "category": "news",
       "type": "",
       "typeLabel": "",
@@ -387,7 +601,7 @@
       "title": "事業用地取得に関するお知らせ",
       "summary": "事業用地取得に関するお知らせ（荒川区東尾久） ニコニコニュース",
       "source": "ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PcFBaczlTbDFkbmFXdEZoYnFwMDlJN3M1RllFbWM2RjFGWjZHbjl5MG8zcExEY25Wb1UyZ3JROFhkMkFOUzk4c2VVcTlWT1QzMHJSTUp6VDh1Sm9uQV9wM0VkaVFZVUVRRUM5T1FIMUhJYkFlejl2eHJuMA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tYURWRFJRWGxBVGRZWlhTbWpnaVdZVERNeHNMNmVacVBicUcxTmJMUzd3YkNjbFMwSFpWa0tXZ0NfVWlTVlVNdUNjeVM4LWI0NkVZQjVfMEdCeXlDRHA4MXcyUmRfbl93YUt5V2xfNTEyTzQ1S3c?oc=5",
       "published": "2026-12-18T02:51+09:00",
       "place": "荒川区",
       "placeKind": "ward",
@@ -429,8 +643,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.69218,
-      "lng": 139.6997
+      "lat": 35.692236,
+      "lng": 139.69892
     },
     {
       "id": "news-1005aa2d39",
@@ -447,8 +661,8 @@
       "placeKind": "station",
       "matched": "渋谷駅",
       "ward": "渋谷区",
-      "lat": 35.65995,
-      "lng": 139.70246
+      "lat": 35.660424,
+      "lng": 139.703221
     },
     {
       "id": "news-e31326bbcc",
@@ -465,8 +679,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.659618,
-      "lng": 139.702834
+      "lat": 35.659064,
+      "lng": 139.702267
     },
     {
       "id": "news-a9e91a069d",
@@ -483,8 +697,8 @@
       "placeKind": "station",
       "matched": "渋谷駅",
       "ward": "渋谷区",
-      "lat": 35.660006,
-      "lng": 139.70168
+      "lat": 35.660799,
+      "lng": 139.701796
     },
     {
       "id": "news-62f247e36d",
@@ -505,24 +719,6 @@
       "lng": 139.718224
     },
     {
-      "id": "news-7f8c02a6e6",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "動物ガチつええ！！赤羽メガニウス本当にありがとう ピンポンはアレだよ、蒼炎の配信でピンポンきつい！ってのが由来だよ🏓",
-      "summary": "動物ガチつええ！！赤羽メガニウス本当にありがとう ピンポンはアレだよ、蒼炎の配信でピンポンきつい！ってのが由来だよ🏓",
-      "source": "Bluesky「赤羽」",
-      "url": "https://bsky.app/profile/illdog599.bsky.social/post/3n4uudj4hoc23",
-      "published": "2026-12-18T01:06+09:00",
-      "place": "赤羽",
-      "placeKind": "facility",
-      "matched": "赤羽",
-      "ward": "北区",
-      "lat": 35.78146,
-      "lng": 139.72007
-    },
-    {
       "id": "news-e07a321589",
       "category": "reviews",
       "type": "other",
@@ -537,8 +733,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.69889,
-      "lng": 139.77404
+      "lat": 35.698946,
+      "lng": 139.77326
     },
     {
       "id": "news-0dbda7f000",
@@ -555,8 +751,26 @@
       "placeKind": "station",
       "matched": "渋谷駅",
       "ward": "渋谷区",
-      "lat": 35.660424,
-      "lng": 139.703221
+      "lat": 35.659664,
+      "lng": 139.703769
+    },
+    {
+      "id": "news-0fca99ae17",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "《文京区 困ったとき、今の自分のままで頼れる場所はありますか？》子どもが不登校になった。",
+      "summary": "",
+      "source": "選挙ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vYlFMWkI4VGtvVnpLZm1XXzN3a0hPVjB3Y1BlZmhVYjQxR0FvLXFUbG9yNFAyQndldWpIamtvWC1wYVlCcUl6bkVJN1VWcVFrRGQ0R0hlMHVqa0d5NVE?oc=5",
+      "published": "2026-12-18T00:55+09:00",
+      "place": "文京区",
+      "placeKind": "ward",
+      "matched": "文京区",
+      "ward": "文京区",
+      "lat": 35.70796,
+      "lng": 139.75227
     },
     {
       "id": "news-b0d71fbafa",
@@ -573,8 +787,26 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.698558,
-      "lng": 139.774414
+      "lat": 35.699364,
+      "lng": 139.774801
+    },
+    {
+      "id": "news-5d085f23f6",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "【板橋区】子ども食堂",
+      "summary": "",
+      "source": "選挙ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YTFdfWE1BRDdLOVMwVnJfdmxWOTYxbGI4S2Vta1RFOEpadlNZZG5JUTNPaEplR1lPTUltWGlhSEE2d3l0Vm5hQ2VsRkM5OWlLeGwtWHBTWG5FcFJVUUxB?oc=5",
+      "published": "2026-12-18T00:32+09:00",
+      "place": "板橋区",
+      "placeKind": "ward",
+      "matched": "板橋区",
+      "ward": "板橋区",
+      "lat": 35.75098,
+      "lng": 139.7093
     },
     {
       "id": "news-5d33810f6d",
@@ -591,8 +823,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.71135,
-      "lng": 139.79833
+      "lat": 35.711406,
+      "lng": 139.79755
     },
     {
       "id": "news-ea3028c350",
@@ -627,8 +859,8 @@
       "placeKind": "station",
       "matched": "下北沢",
       "ward": "世田谷区",
-      "lat": 35.66127,
-      "lng": 139.66692
+      "lat": 35.661326,
+      "lng": 139.66614
     },
     {
       "id": "news-57bde70278",
@@ -681,26 +913,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.691848,
-      "lng": 139.700074
-    },
-    {
-      "id": "news-5d085f23f6",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "【板橋区】子ども食堂",
-      "summary": "",
-      "source": "選挙ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YTFdfWE1BRDdLOVMwVnJfdmxWOTYxbGI4S2Vta1RFOEpadlNZZG5JUTNPaEplR1lPTUltWGlhSEE2d3l0Vm5hQ2VsRkM5OWlLeGwtWHBTWG5FcFJVUUxB?oc=5",
-      "published": "2026-12-18T00:13+09:00",
-      "place": "板橋区",
-      "placeKind": "ward",
-      "matched": "板橋区",
-      "ward": "板橋区",
-      "lat": 35.75098,
-      "lng": 139.7093
+      "lat": 35.692654,
+      "lng": 139.700461
     },
     {
       "id": "news-3a864e9a68",
@@ -717,8 +931,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.692236,
-      "lng": 139.69892
+      "lat": 35.691294,
+      "lng": 139.699507
     },
     {
       "id": "news-2d5b21cb03",
@@ -753,8 +967,8 @@
       "placeKind": "station",
       "matched": "渋谷駅",
       "ward": "渋谷区",
-      "lat": 35.659064,
-      "lng": 139.702267
+      "lat": 35.659401,
+      "lng": 139.70116
     },
     {
       "id": "news-2bf3b58c97",
@@ -771,8 +985,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.711018,
-      "lng": 139.798704
+      "lat": 35.711824,
+      "lng": 139.799091
     },
     {
       "id": "news-4c7c718ff3",
@@ -789,8 +1003,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.711406,
-      "lng": 139.79755
+      "lat": 35.710464,
+      "lng": 139.798137
     },
     {
       "id": "news-bf5c1dcff6",
@@ -807,8 +1021,8 @@
       "placeKind": "ward",
       "matched": "江戸川区",
       "ward": "江戸川区",
-      "lat": 35.70685,
-      "lng": 139.86844
+      "lat": 35.706518,
+      "lng": 139.868814
     },
     {
       "id": "news-9117ea8482",
@@ -879,8 +1093,8 @@
       "placeKind": "station",
       "matched": "渋谷駅",
       "ward": "渋谷区",
-      "lat": 35.660799,
-      "lng": 139.701796
+      "lat": 35.661146,
+      "lng": 139.702997
     },
     {
       "id": "news-f161009385",
@@ -897,8 +1111,8 @@
       "placeKind": "station",
       "matched": "渋谷駅",
       "ward": "渋谷区",
-      "lat": 35.659664,
-      "lng": 139.703769
+      "lat": 35.658702,
+      "lng": 139.703094
     },
     {
       "id": "news-1b65229040",
@@ -915,8 +1129,8 @@
       "placeKind": "station",
       "matched": "渋谷駅",
       "ward": "渋谷区",
-      "lat": 35.659401,
-      "lng": 139.70116
+      "lat": 35.660553,
+      "lng": 139.700875
     },
     {
       "id": "news-813d632fec",
@@ -933,44 +1147,8 @@
       "placeKind": "station",
       "matched": "渋谷駅",
       "ward": "渋谷区",
-      "lat": 35.661146,
-      "lng": 139.702997
-    },
-    {
-      "id": "news-6e4b360393",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "民泊トラブル対策でコールセンター開設 新宿区・京都市と並び「墨田区」が選ばれた理由とは",
-      "summary": "",
-      "source": "ライブドアニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xRzhKdHBLWTFubXBIaE93UWFmYW5uaUNpcE1FZ1lnT2tKaWF1bDdiNkhQcmVQVVdLWE51VkFJd2p3MlNKeFl2amRLTEdUaG9QQ2V0M3ZPSGtONUJpSWVJ?oc=5",
-      "published": "2026-12-17T23:30+09:00",
-      "place": "新宿駅",
-      "placeKind": "station",
-      "matched": "新宿",
-      "ward": "新宿区",
-      "lat": 35.692654,
-      "lng": 139.700461
-    },
-    {
-      "id": "news-aa71c5d740",
-      "category": "reviews",
-      "type": "food",
-      "typeLabel": "グルメ・お店",
-      "typeIcon": "🍴",
-      "title": "ストリートとアウトドアに特化した4号店にはパタゴニアとステューシーが大充実。アウトドアミリタリーの希少なアイテムもここ…",
-      "summary": "ストリートとアウトドアに特化した4号店にはパタゴニアとステューシーが大充実。アウトドアミリタリーの希少なアイテムもここならある！【プロが推す東京の古着屋㊻高円寺 SAFARI 4号店（サファリ4号店）】 メンズノンノウェブ | MEN’S NON-NO WEB ▼ 広告枠 : singular : article-top ▼ ▼ WPの本文 ▼ おしゃれプロが推しの古着屋を紹介する連載。今回はストリートカルチャーに造詣 [...]",
-      "source": "Bluesky「高円寺」",
-      "url": "https://bsky.app/profile/magmoe.bsky.social/post/3n4uoxd4ynd2n",
-      "published": "2026-12-17T23:30+09:00",
-      "place": "高円寺",
-      "placeKind": "facility",
-      "matched": "高円寺",
-      "ward": "杉並区",
-      "lat": 35.70534,
-      "lng": 139.65
+      "lat": 35.660397,
+      "lng": 139.704212
     },
     {
       "id": "news-e5e132792f",
@@ -987,26 +1165,26 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.698946,
-      "lng": 139.77326
+      "lat": 35.698004,
+      "lng": 139.773847
     },
     {
-      "id": "news-bc8ac4090b",
-      "category": "reviews",
-      "type": "nature",
-      "typeLabel": "公園・自然・季節",
-      "typeIcon": "🌳",
-      "title": "中野に住むと三角初音概念が得られるし、赤羽に住むと豊川祥子概念が得られるし、西武池袋線はアニメ🤓",
-      "summary": "中野に住むと三角初音概念が得られるし、赤羽に住むと豊川祥子概念が得られるし、西武池袋線はアニメ🤓",
-      "source": "Bluesky「赤羽」",
-      "url": "https://bsky.app/profile/fujishimamegumi.bsky.social/post/3n4uoirnaxc2y",
-      "published": "2026-12-17T23:22+09:00",
-      "place": "赤羽",
+      "id": "news-373dd5dde0",
+      "category": "otaku",
+      "type": "vtuber",
+      "typeLabel": "VTuber・声優・アイドル",
+      "typeIcon": "",
+      "title": "＜画像10 / 20＞将来は有名な声優!?秋葉原の癒し系カフェ＆バー「声優のたまご」に潜入！",
+      "summary": "",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBheXlLa0ZNbjF3M3JnVVdkdmEyYUFFNWl2YTB1V1RvMWJXNnFFWnd0NmJpNEZvYlJSTE92Slg4blRob2hMa1VWVW4yZ1JyZkhmalYybGNSUmlQenF6OU5ydlFIYU5XNG8?oc=5",
+      "published": "2026-12-17T23:24+09:00",
+      "place": "秋葉原",
       "placeKind": "facility",
-      "matched": "赤羽",
-      "ward": "北区",
-      "lat": 35.781128,
-      "lng": 139.720444
+      "matched": "秋葉原",
+      "ward": "千代田区",
+      "lat": 35.699739,
+      "lng": 139.773376
     },
     {
       "id": "news-89710abc36",
@@ -1023,8 +1201,8 @@
       "placeKind": "station",
       "matched": "渋谷駅",
       "ward": "渋谷区",
-      "lat": 35.658702,
-      "lng": 139.703094
+      "lat": 35.658601,
+      "lng": 139.701499
     },
     {
       "id": "news-c0eae4109b",
@@ -1041,8 +1219,8 @@
       "placeKind": "station",
       "matched": "渋谷駅",
       "ward": "渋谷区",
-      "lat": 35.660553,
-      "lng": 139.700875
+      "lat": 35.661535,
+      "lng": 139.702031
     },
     {
       "id": "news-cdfde6cf52",
@@ -1059,8 +1237,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.711824,
-      "lng": 139.799091
+      "lat": 35.712199,
+      "lng": 139.797666
     },
     {
       "id": "news-2a6b30635e",
@@ -1081,24 +1259,6 @@
       "lng": 139.700274
     },
     {
-      "id": "news-4a67f665bf",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "省エネ補助金(SII)5次の締切は、12/25(金)17:00必着です。消印ではなく到着の期限で、申請書類は簡易書留な…",
-      "summary": "省エネ補助金(SII)5次の締切は、12/25(金)17:00必着です。消印ではなく到着の期限で、申請書類は簡易書留など配送状況を確認できる方法での郵送のみ(持参不可)。補助事業ポータルへの入力だけでは申請と認められません。宛先の私書箱は、工場・事業場型が赤羽郵便局私書箱43号、設備単位型が同15号です。5次は複数年度事業のみが対象で、公募要領は、令和7年度補正予算のこの補助金の公募は5次で終了し、6次公募の予定はないとしています。 受付中の一覧↓ 補助金期限ナビ",
-      "source": "Bluesky「赤羽」",
-      "url": "https://bsky.app/profile/shimekiri-yoho.bsky.social/post/3n4unny5om32f",
-      "published": "2026-12-17T23:07+09:00",
-      "place": "赤羽",
-      "placeKind": "facility",
-      "matched": "赤羽",
-      "ward": "北区",
-      "lat": 35.781516,
-      "lng": 139.71929
-    },
-    {
       "id": "news-aa53680dc0",
       "category": "reviews",
       "type": "transport",
@@ -1113,8 +1273,8 @@
       "placeKind": "station",
       "matched": "渋谷駅",
       "ward": "渋谷区",
-      "lat": 35.660397,
-      "lng": 139.704212
+      "lat": 35.658982,
+      "lng": 139.704154
     },
     {
       "id": "news-f879acd9ea",
@@ -1149,8 +1309,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.699364,
-      "lng": 139.774801
+      "lat": 35.698604,
+      "lng": 139.775349
     },
     {
       "id": "news-32dc8406c5",
@@ -1167,8 +1327,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.698004,
-      "lng": 139.773847
+      "lat": 35.698341,
+      "lng": 139.77274
     },
     {
       "id": "news-93dd9a63ec",
@@ -1185,8 +1345,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.699739,
-      "lng": 139.773376
+      "lat": 35.700086,
+      "lng": 139.774577
     },
     {
       "id": "news-d53f3506e3",
@@ -1203,8 +1363,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.698604,
-      "lng": 139.775349
+      "lat": 35.697642,
+      "lng": 139.774674
     },
     {
       "id": "news-10a1c889c9",
@@ -1243,24 +1403,6 @@
       "lng": 139.65184
     },
     {
-      "id": "news-02106f4588",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "今日友達からチケ代として約18000円渡された時にえ、間違ってない？と言ったのだが、よくよく見ると普通に真剣乱舞祭のチ…",
-      "summary": "今日友達からチケ代として約18000円渡された時にえ、間違ってない？と言ったのだが、よくよく見ると普通に真剣乱舞祭のチケットはそれくらいしたのでかなりびびったし、満足感的に赤羽増田トークショーはすごい安かったな…",
-      "source": "Bluesky「赤羽」",
-      "url": "https://bsky.app/profile/ran-f-mhyk.bsky.social/post/3n4umb6ca222j",
-      "published": "2026-12-17T22:41+09:00",
-      "place": "赤羽",
-      "placeKind": "facility",
-      "matched": "赤羽",
-      "ward": "北区",
-      "lat": 35.781934,
-      "lng": 139.720831
-    },
-    {
       "id": "news-b0887f1b66",
       "category": "news",
       "type": "",
@@ -1293,8 +1435,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.710464,
-      "lng": 139.798137
+      "lat": 35.711064,
+      "lng": 139.799639
     },
     {
       "id": "news-5a35dba93e",
@@ -1315,6 +1457,24 @@
       "lng": 139.69912
     },
     {
+      "id": "news-f43a74f781",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "にとう泰明【新宿区・新宿三丁目】旧IKEA跡地にアルペンが進出！12月18日オープン",
+      "summary": "",
+      "source": "選挙ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yNXNhWnhyZU9Fd0Z6SHlpN1dKY3hTbWo5c28ySXgtVUhtYzNtR29VTTF4eXBjVzdNaFhuWEFQNnZ6SUI0Z3NvODZIbjFpVmc1TldUNThpUENudUM4SFhr?oc=5",
+      "published": "2026-12-17T22:32+09:00",
+      "place": "新宿駅",
+      "placeKind": "station",
+      "matched": "新宿",
+      "ward": "新宿区",
+      "lat": 35.693029,
+      "lng": 139.699036
+    },
+    {
       "id": "news-4a482fc473",
       "category": "reviews",
       "type": "transport",
@@ -1329,26 +1489,8 @@
       "placeKind": "station",
       "matched": "渋谷駅",
       "ward": "渋谷区",
-      "lat": 35.658601,
-      "lng": 139.701499
-    },
-    {
-      "id": "news-af34138d1d",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "先述の通り赤羽の顔が良いことで普通に困っているが、でもそのー なんだ お父さんは お父さんは普通に、ルッキズムだから …",
-      "summary": "先述の通り赤羽の顔が良いことで普通に困っているが、でもそのー なんだ お父さんは お父さんは普通に、ルッキズムだから 美形が好きだから だから なんだ 顔が良いのも あー 嬉しいんだ 本当は。すまん。",
-      "source": "Bluesky「赤羽」",
-      "url": "https://bsky.app/profile/superhotdogness.bsky.social/post/3n4ulic2qc22f",
-      "published": "2026-12-17T22:28+09:00",
-      "place": "赤羽",
-      "placeKind": "facility",
-      "matched": "赤羽",
-      "ward": "北区",
-      "lat": 35.780574,
-      "lng": 139.719877
+      "lat": 35.659726,
+      "lng": 139.700334
     },
     {
       "id": "news-9b0df0ccce",
@@ -1365,44 +1507,8 @@
       "placeKind": "station",
       "matched": "下北沢",
       "ward": "世田谷区",
-      "lat": 35.660938,
-      "lng": 139.667294
-    },
-    {
-      "id": "news-c78739bde5",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "現物の写真をお見せできないのだが、増田選手のユニフォームを持っていたので、赤羽選手が「ツーショの方がいい？」って感じに…",
-      "summary": "現物の写真をお見せできないのだが、増田選手のユニフォームを持っていたので、赤羽選手が「ツーショの方がいい？」って感じになったので「3人一緒で！」と言ったんだけど、なんか撮った写真見たら増田選手とワシを傍観するような赤羽選手という面白写真になってしまった。",
-      "source": "Bluesky「赤羽」",
-      "url": "https://bsky.app/profile/ran-f-mhyk.bsky.social/post/3n4ulf3ykpk2j",
-      "published": "2026-12-17T22:26+09:00",
-      "place": "赤羽",
-      "placeKind": "facility",
-      "matched": "赤羽",
-      "ward": "北区",
-      "lat": 35.782309,
-      "lng": 139.719406
-    },
-    {
-      "id": "news-0ca6b8c299",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "出勤しましたあ！本日赤羽ルームです🎀 スマホの充電器のコード使えなくて電源切れちゃって急いでコンビニ走った🙀赤羽くると…",
-      "summary": "出勤しましたあ！本日赤羽ルームです🎀 スマホの充電器のコード使えなくて電源切れちゃって急いでコンビニ走った🙀赤羽くるとトラブル起きがち笑 朝5時までいます🎶",
-      "source": "Bluesky「赤羽」",
-      "url": "https://bsky.app/profile/sumirejw.bsky.social/post/3n4ulenrfbs2i",
-      "published": "2026-12-17T22:26+09:00",
-      "place": "赤羽",
-      "placeKind": "facility",
-      "matched": "赤羽",
-      "ward": "北区",
-      "lat": 35.781174,
-      "lng": 139.721379
+      "lat": 35.661744,
+      "lng": 139.667681
     },
     {
       "id": "news-1445c3aaf8",
@@ -1437,26 +1543,8 @@
       "placeKind": "station",
       "matched": "下北沢",
       "ward": "世田谷区",
-      "lat": 35.661326,
-      "lng": 139.66614
-    },
-    {
-      "id": "news-f43a74f781",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "にとう泰明【新宿区・新宿三丁目】旧IKEA跡地にアルペンが進出！12月18日オープン",
-      "summary": "",
-      "source": "選挙ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yNXNhWnhyZU9Fd0Z6SHlpN1dKY3hTbWo5c28ySXgtVUhtYzNtR29VTTF4eXBjVzdNaFhuWEFQNnZ6SUI0Z3NvODZIbjFpVmc1TldUNThpUENudUM4SFhr?oc=5",
-      "published": "2026-12-17T22:21+09:00",
-      "place": "新宿駅",
-      "placeKind": "station",
-      "matched": "新宿",
-      "ward": "新宿区",
-      "lat": 35.691294,
-      "lng": 139.699507
+      "lat": 35.660384,
+      "lng": 139.666727
     },
     {
       "id": "news-1281b93959",
@@ -1473,26 +1561,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.698341,
-      "lng": 139.77274
-    },
-    {
-      "id": "news-6733859fdb",
-      "category": "reviews",
-      "type": "nature",
-      "typeLabel": "公園・自然・季節",
-      "typeIcon": "🌳",
-      "title": "CHAiroiPLIN、次回作は谷川俊太郎さんの『二十億光年の孤独』が原作なのか！ 流山児祥さんと外波山文明さんという…",
-      "summary": "CHAiroiPLIN、次回作は谷川俊太郎さんの『二十億光年の孤独』が原作なのか！ 流山児祥さんと外波山文明さんという御大2人のご出演とくれば見逃すわけにはいきますまい。 - CHAiroiPLIN-20周年記念公演- おどる詩集『クシャミ!!!!!!!!!!』 | 座・高円寺｜杉並区立杉並芸術会館 share.google/DRNl7jpMpFeQ...",
-      "source": "Bluesky「高円寺」",
-      "url": "https://bsky.app/profile/norimizu.bsky.social/post/3n4uky6syuk2i",
-      "published": "2026-12-17T22:19+09:00",
-      "place": "高円寺",
-      "placeKind": "facility",
-      "matched": "高円寺",
-      "ward": "杉並区",
-      "lat": 35.705008,
-      "lng": 139.650374
+      "lat": 35.699493,
+      "lng": 139.772455
     },
     {
       "id": "news-3d23ae758c",
@@ -1527,26 +1597,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.693029,
-      "lng": 139.699036
-    },
-    {
-      "id": "news-cefab0ad99",
-      "category": "reviews",
-      "type": "food",
-      "typeLabel": "グルメ・お店",
-      "typeIcon": "🍴",
-      "title": "イベントで東京行くと友人と高円寺のエリックサウスに行きがちなんですが、スペシャルビリヤニ？(画像のやつ)は一人前ずつ炊…",
-      "summary": "イベントで東京行くと友人と高円寺のエリックサウスに行きがちなんですが、スペシャルビリヤニ？(画像のやつ)は一人前ずつ炊き上げてくれてホカホカで来るので良かったら食べてみて欲しいです👍",
-      "source": "Bluesky「高円寺」",
-      "url": "https://bsky.app/profile/isana3x.bsky.social/post/3n4uklfxsr22g",
-      "published": "2026-12-17T22:11+09:00",
-      "place": "高円寺",
-      "placeKind": "facility",
-      "matched": "高円寺",
-      "ward": "杉並区",
-      "lat": 35.705396,
-      "lng": 139.64922
+      "lat": 35.691894,
+      "lng": 139.701009
     },
     {
       "id": "news-dde7e644e5",
@@ -1563,8 +1615,8 @@
       "placeKind": "station",
       "matched": "下北沢",
       "ward": "世田谷区",
-      "lat": 35.661744,
-      "lng": 139.667681
+      "lat": 35.662119,
+      "lng": 139.666256
     },
     {
       "id": "news-237a60ccf3",
@@ -1581,8 +1633,8 @@
       "placeKind": "ward",
       "matched": "大田区",
       "ward": "大田区",
-      "lat": 35.56139,
-      "lng": 139.71608
+      "lat": 35.561058,
+      "lng": 139.716454
     },
     {
       "id": "news-9a63aa10d8",
@@ -1599,8 +1651,26 @@
       "placeKind": "station",
       "matched": "下北沢",
       "ward": "世田谷区",
-      "lat": 35.660384,
-      "lng": 139.666727
+      "lat": 35.660984,
+      "lng": 139.668229
+    },
+    {
+      "id": "news-6cb9aafba9",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "民泊トラブル対策でコールセンター開設　新宿区・京都市と並び「墨田区」が選ばれた理由とは",
+      "summary": "民泊トラブル対策でコールセンター開設 新宿区・京都市と並び「墨田区」が選ばれた理由とは ｄメニューニュース",
+      "source": "ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TNm1wTnV0RGxXZEJkdFY4MjJCaFpZaHZpT1EzY2pTVS1rd3h0b3hCX3hIVXBBbTFKVENSMm9pYXgzQ3F6ZFp6ck1TU1k3N2VoYzctRUpGdFJHOEhSWUdEOFJQNDBvaC1DTU9RVkt5RmJQUdIBd0FVX3lxTFBuMnZNbXIyMVRmS1hfQUduN05qSks4X0RwalZuczR1TjBnejdGX3hRYU9iMVdFX3ExMWY2NHNZZDRuNGx6UFZmT0ZWby1mQVVqamhtQUtwVXItOWlHdlhBaWxIb21tZi1qcmlMREJoelFpZEdCaDhJ?oc=5",
+      "published": "2026-12-17T22:01+09:00",
+      "place": "新宿駅",
+      "placeKind": "station",
+      "matched": "新宿",
+      "ward": "新宿区",
+      "lat": 35.691631,
+      "lng": 139.6984
     },
     {
       "id": "news-b55a5b0ef3",
@@ -1653,8 +1723,8 @@
       "placeKind": "station",
       "matched": "下北沢",
       "ward": "世田谷区",
-      "lat": 35.662119,
-      "lng": 139.666256
+      "lat": 35.660721,
+      "lng": 139.66562
     },
     {
       "id": "news-a94073f6dc",
@@ -1707,8 +1777,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.700086,
-      "lng": 139.774577
+      "lat": 35.699337,
+      "lng": 139.775792
     },
     {
       "id": "news-0b752a3495",
@@ -1725,8 +1795,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.712199,
-      "lng": 139.797666
+      "lat": 35.710801,
+      "lng": 139.79703
     },
     {
       "id": "news-721b24cb00",
@@ -1743,26 +1813,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.691894,
-      "lng": 139.701009
-    },
-    {
-      "id": "news-53c513c59f",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "高円寺 自由帳ギャラリー 『人鳥兄弟➕』行きましたよ。instagramで流れてきたかわいすぎるお皿が欲しくて行って来…",
-      "summary": "高円寺 自由帳ギャラリー 『人鳥兄弟➕』行きましたよ。instagramで流れてきたかわいすぎるお皿が欲しくて行って来ました。12月20日まで。",
-      "source": "Bluesky「高円寺」",
-      "url": "https://bsky.app/profile/yukkicom.bsky.social/post/3n4uh7eqimc2w",
-      "published": "2026-12-17T21:11+09:00",
-      "place": "高円寺",
-      "placeKind": "facility",
-      "matched": "高円寺",
-      "ward": "杉並区",
-      "lat": 35.705814,
-      "lng": 139.650761
+      "lat": 35.693376,
+      "lng": 139.700237
     },
     {
       "id": "news-97d4d4185b",
@@ -1779,8 +1831,62 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.697642,
-      "lng": 139.774674
+      "lat": 35.697541,
+      "lng": 139.773079
+    },
+    {
+      "id": "news-f12e50e971",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "「身バレが怖くて始められない」その心配、生成AIの顔変更でかなり減らせます。理想の自分の姿で配信できる時代です。配信ル…",
+      "summary": "「身バレが怖くて始められない」その心配、生成AIの顔変更でかなり減らせます。理想の自分の姿で配信できる時代です。配信ルームは新大久保・東新宿・秋葉原、完全在宅もOK。興味のある方はDMください。",
+      "source": "Bluesky「秋葉原」",
+      "url": "https://bsky.app/profile/stripchat-japan.bsky.social/post/3n4ugxpmayc2k",
+      "published": "2026-12-17T21:07+09:00",
+      "place": "秋葉原",
+      "placeKind": "facility",
+      "matched": "秋葉原",
+      "ward": "千代田区",
+      "lat": 35.700475,
+      "lng": 139.773611
+    },
+    {
+      "id": "news-1908fec3d1",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "神田秋葉原御徒町周辺って屈強な女が夜間に一人で歩くのは大丈夫？",
+      "summary": "神田秋葉原御徒町周辺って屈強な女が夜間に一人で歩くのは大丈夫？",
+      "source": "Bluesky「秋葉原」",
+      "url": "https://bsky.app/profile/susmmr.bsky.social/post/3n4ugtlvc3c2y",
+      "published": "2026-12-17T21:04+09:00",
+      "place": "秋葉原",
+      "placeKind": "facility",
+      "matched": "秋葉原",
+      "ward": "千代田区",
+      "lat": 35.697922,
+      "lng": 139.775734
+    },
+    {
+      "id": "news-74120537cd",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "皆さま、今日も一日お疲れさまでした…。今日から浅草寺では羽子板市が始まるそうで、年の瀬の気配が少しずつ近づいてきました…",
+      "summary": "皆さま、今日も一日お疲れさまでした…。今日から浅草寺では羽子板市が始まるそうで、年の瀬の気配が少しずつ近づいてきましたね。寒い夜ですので、温かいお茶でほっと温まってくださいね。また明日、お会いできますように…💕",
+      "source": "Bluesky「浅草」",
+      "url": "https://bsky.app/profile/meipapalovelove.bsky.social/post/3n4ugnocl2j2j",
+      "published": "2026-12-17T21:01+09:00",
+      "place": "浅草寺",
+      "placeKind": "facility",
+      "matched": "浅草寺",
+      "ward": "台東区",
+      "lat": 35.7134,
+      "lng": 139.79553
     },
     {
       "id": "news-43024977b8",
@@ -1801,6 +1907,24 @@
       "lng": 139.780144
     },
     {
+      "id": "news-cb5d31baf0",
+      "category": "crime",
+      "type": "suspicious",
+      "typeLabel": "不審者・声かけ",
+      "typeIcon": "",
+      "title": "東京・晴海の複合施設で不審者対応訓練 警備員がさすまたで制圧 警視庁月島署員が伝授",
+      "summary": "東京・晴海の複合施設で不審者対応訓練 警備員がさすまたで制圧 警視庁月島署員が伝授 (産経新聞) Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRXlUZGdmSUVQYXBwa2tVMjlyOFhEc3dCVGYwVzJxYy1adUxKcl9NOWZ6M3JpeVhIc0szRVN1bVZ0ME0yT3dLYVdsVFVBN3lvdUlMOG5DbnZJd2hYM0NLX1ZNUkNHY3V3cGhwMEtkNWw4QmJEZTVzM1NTZERpaGFsOTk1Wi1ZTk95T0xTLS1B?oc=5",
+      "published": "2026-12-17T20:43+09:00",
+      "place": "月島",
+      "placeKind": "facility",
+      "matched": "月島",
+      "ward": "中央区",
+      "lat": 35.66428,
+      "lng": 139.78246
+    },
+    {
       "id": "news-8652a6e571",
       "category": "news",
       "type": "",
@@ -1819,60 +1943,6 @@
       "lng": 139.8173
     },
     {
-      "id": "news-d785f5c05a",
-      "category": "crime",
-      "type": "suspicious",
-      "typeLabel": "不審者・声かけ",
-      "typeIcon": "",
-      "title": "東京・晴海の複合施設で不審者対応訓練 警備員がさすまたで制圧 警視庁月島署員が伝授",
-      "summary": "",
-      "source": "産経ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0ZidHB6SEMyY2FSX3FQM2tRWXJ5eHdaSGVmRTFoSTRINzY3bzZPQzJJc0FXSTRhMk9GYWpiSGFVcHZVN1F0U0hqdXdTSG1GRF9UQldlRDFhVjh3ZU54WndyMDFIVWs0dzF1djFMX3E3WU8wYU9WMExmOFRmbExNODE5RkZNOEF4ZlRiXw?oc=5",
-      "published": "2026-12-17T20:42+09:00",
-      "place": "月島",
-      "placeKind": "facility",
-      "matched": "月島",
-      "ward": "中央区",
-      "lat": 35.66428,
-      "lng": 139.78246
-    },
-    {
-      "id": "news-3f3a1b5e01",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "【売買】台東区と足立区で新築マンション2棟を取得、大成有楽不動産",
-      "summary": "",
-      "source": "日経不動産マーケット情報",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41cjhSeTVRdmdkbHNLN205ODJtMzhIalBnWkpHNnVXa2NBdTV4SDZCN0RuejMtc2xJVEEyRjZXclNvY0FVQ2wyYURVUUdlSUozZkx3TXVpc0p6RExTZ1psTzVB?oc=5",
-      "published": "2026-12-17T20:24+09:00",
-      "place": "台東区",
-      "placeKind": "ward",
-      "matched": "台東区",
-      "ward": "台東区",
-      "lat": 35.712686,
-      "lng": 139.77899
-    },
-    {
-      "id": "news-e895e91a75",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "【売買】大田区のマンションを31億円で取得、三井不動産アコモデーションファンド",
-      "summary": "",
-      "source": "日経不動産マーケット情報",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ibkJEYk55VkRiOUtpbzZ6OS1hd2stWkFQb09jeW04dWFLUldJTHREbnRqZkcxQjVUOE01U2tmRnhzRkwtcEdBdU40bk11LTdQU0VwYVdhWk9MS2FGbjh6eU93?oc=5",
-      "published": "2026-12-17T20:23+09:00",
-      "place": "大田区",
-      "placeKind": "ward",
-      "matched": "大田区",
-      "ward": "大田区",
-      "lat": 35.561058,
-      "lng": 139.716454
-    },
-    {
       "id": "news-70973351dc",
       "category": "news",
       "type": "",
@@ -1887,8 +1957,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.711064,
-      "lng": 139.799639
+      "lat": 35.712546,
+      "lng": 139.798867
     },
     {
       "id": "news-e1a5e03bb0",
@@ -1963,6 +2033,24 @@
       "lng": 139.63635
     },
     {
+      "id": "news-8d852898a9",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "【葛飾区】オープン日出ました！ 新小岩・韓国発のヨーグルトアイス専門店「YOGURT WORLD」まもなくオープンです",
+      "summary": "",
+      "source": "号外NET 葛飾区",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUQ2lSTWQ1anJzb0JYZDNzWWtGTHFWSVV3MF9WYzItM0lxczVQYU5kcDVNSVZJMlVGZGJwQ2FNZG5kVnpMZGdjN0tjQmdER3FEUmU1cXYwbG5yODlmSmd3Q09IczhSckFlampCQ0I5MWJBdGJ3SjBz?oc=5",
+      "published": "2026-12-17T19:18+09:00",
+      "place": "小岩駅",
+      "placeKind": "station",
+      "matched": "小岩",
+      "ward": "江戸川区",
+      "lat": 35.73268,
+      "lng": 139.88217
+    },
+    {
       "id": "news-98ec4737d2",
       "category": "otaku",
       "type": "anime",
@@ -1977,8 +2065,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.661535,
-      "lng": 139.702031
+      "lat": 35.661326,
+      "lng": 139.703887
     },
     {
       "id": "news-f683222f0d",
@@ -2085,8 +2173,8 @@
       "placeKind": "ward",
       "matched": "江戸川区",
       "ward": "江戸川区",
-      "lat": 35.706518,
-      "lng": 139.868814
+      "lat": 35.706906,
+      "lng": 139.86766
     },
     {
       "id": "news-f3e6240bcf",
@@ -2103,8 +2191,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.699493,
-      "lng": 139.772455
+      "lat": 35.698666,
+      "lng": 139.771914
     },
     {
       "id": "news-2bd71b57e2",
@@ -2139,8 +2227,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.691631,
-      "lng": 139.6984
+      "lat": 35.690932,
+      "lng": 139.700334
     },
     {
       "id": "news-ee31bd986f",
@@ -2211,8 +2299,8 @@
       "placeKind": "ward",
       "matched": "台東区",
       "ward": "台東区",
-      "lat": 35.713104,
-      "lng": 139.780531
+      "lat": 35.712686,
+      "lng": 139.77899
     },
     {
       "id": "news-bba2b6439f",
@@ -2247,8 +2335,8 @@
       "placeKind": "ward",
       "matched": "東京都文京区",
       "ward": "文京区",
-      "lat": 35.70796,
-      "lng": 139.75227
+      "lat": 35.707628,
+      "lng": 139.752644
     },
     {
       "id": "news-6a744ae12e",
@@ -2269,42 +2357,6 @@
       "lng": 139.651647
     },
     {
-      "id": "news-7b8a4eabf5",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "西池袋公園にてプレーパークを開催～「豊島区×立教大学 地域課題提言ワークショップ2025」から実現",
-      "summary": "",
-      "source": "立教大学",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQk51Qnh0RE4xRXUzaFUxb01UUl9JTUIxNzVfMXRTNWxKR293QXg4bjNuNGN0ZGk3bmFRZkIwemNuTUR4SHdFcUNHaXFXc29XZjhiYmlwTHpWWHNhRE5JV0dPV0hpaXFVXzdrcDJxU3M3eWpEYWVRbkJ4NHg5UU1Uby0zQkNHd1lNdmtMenQ1OEZobi00bEE?oc=5",
-      "published": "2026-12-17T17:28+09:00",
-      "place": "池袋駅",
-      "placeKind": "station",
-      "matched": "池袋",
-      "ward": "豊島区",
-      "lat": 35.729314,
-      "lng": 139.712777
-    },
-    {
-      "id": "news-0350b2cd0e",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "東京都荒川区、「民泊」規制強化へ 延べ床面積・客室数に基準",
-      "summary": "",
-      "source": "日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mTkw4bEhlOGhzd3Njbjk4R2tJdjJHQ2gyd0lZOGxwVl9zSnZlRGxtZm1qVXpCQWNWTy1fc0c2LUJ5a2ExR29kdHQySXBrV2ZreTE2SEpFRHA2M29zS3AyT2d1d2k5ejlCVUo4ZQ?oc=5",
-      "published": "2026-12-17T17:20+09:00",
-      "place": "荒川区",
-      "placeKind": "ward",
-      "matched": "東京都荒川区",
-      "ward": "荒川区",
-      "lat": 35.736708,
-      "lng": 139.783784
-    },
-    {
       "id": "news-4b8ec3a3a1",
       "category": "otaku",
       "type": "anime",
@@ -2319,62 +2371,8 @@
       "placeKind": "station",
       "matched": "池袋",
       "ward": "豊島区",
-      "lat": 35.731049,
-      "lng": 139.712306
-    },
-    {
-      "id": "news-3855f827e7",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "大田区でスタートアップと連携できている町工場はわずか3.3%「優工場」認定のムソー工業が、町工場とチームを組む製品開発の窓口「MANUA」を始動",
-      "summary": "",
-      "source": "PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxYnZQeEw3UEwzOHp1djcxQ2UwX09ZeHI0c0tyS0FPR1k4QkVyLWlNLWtkMVBQS1FCTnJ1akxWNExmRFZmQjlJTjBBazYyd3Y2ZjFLaElDb0RmWjF0WHFjTW9GTDU5QzByUWc?oc=5",
-      "published": "2026-12-17T16:57+09:00",
-      "place": "大田区",
-      "placeKind": "ward",
-      "matched": "大田区",
-      "ward": "大田区",
-      "lat": 35.561864,
-      "lng": 139.716841
-    },
-    {
-      "id": "news-960acd62ec",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "『動くから、変わる』地域への御用聞きへ！大田区で進めている避難所ＤＸについても紹介",
-      "summary": "",
-      "source": "選挙ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fNnlZTndqeEx2Q2NiVmJGMDE5cmowajUwSmdhR050RDhhdHBxczMxcDh3ZVpRdm95dGZqczVKbVRvNnBSZGJ6MkxDYlRjd2JkQXZFSWZqT1J2R2VhUFdR?oc=5",
-      "published": "2026-12-17T16:52+09:00",
-      "place": "大田区",
-      "placeKind": "ward",
-      "matched": "大田区",
-      "ward": "大田区",
-      "lat": 35.560504,
-      "lng": 139.715887
-    },
-    {
-      "id": "news-34b8a4756d",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "【待機児童ゼロから48人へ】～預け先が見つからないご家庭からの相談が続いています～大田区の待機...",
-      "summary": "",
-      "source": "選挙ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hNUJpb3ZWU2pKbEptd19wYllXZzVUNl81bXhjTkh2SnBPMlhCM1dRZ1JVakpoY1dLLWJpUzB5dEFUTW9ibEJmaVdOWjROMXgyeTVlMlMwRktDc3c5WENJ?oc=5",
-      "published": "2026-12-17T16:52+09:00",
-      "place": "大田区",
-      "placeKind": "ward",
-      "matched": "大田区",
-      "ward": "大田区",
-      "lat": 35.562239,
-      "lng": 139.715416
+      "lat": 35.729314,
+      "lng": 139.712777
     },
     {
       "id": "news-6aff418f60",
@@ -2391,8 +2389,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.710801,
-      "lng": 139.79703
+      "lat": 35.710102,
+      "lng": 139.798964
     },
     {
       "id": "news-4daa71aa95",
@@ -2409,26 +2407,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.699337,
-      "lng": 139.775792
-    },
-    {
-      "id": "news-634a6ea41d",
-      "category": "otaku",
-      "type": "cosplay",
-      "typeLabel": "コスプレ・同人",
-      "typeIcon": "",
-      "title": "＜画像4 / 5＞ハロウィンは“のび太コスプレ”！ドラえもん探して渋谷ウォーク",
-      "summary": "",
-      "source": "ウォーカープラス",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WbXV3TU5DaTRqOEd1MTVYNUg2S0ZwU2pmSTRGM0pJSUlwOTFnSDh3bmFHcUxscUotLUZEMzBOM3RibGdManhkemRFMHNZVWFjeDRtLTJyTDdTNkhTZlZVTVNiMHUyLWpi?oc=5",
-      "published": "2026-12-17T14:55+09:00",
-      "place": "渋谷駅",
-      "placeKind": "station",
-      "matched": "渋谷",
-      "ward": "渋谷区",
-      "lat": 35.658982,
-      "lng": 139.704154
+      "lat": 35.700266,
+      "lng": 139.775467
     },
     {
       "id": "news-9b3509dccc",
@@ -2445,8 +2425,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.697541,
-      "lng": 139.773079
+      "lat": 35.697036,
+      "lng": 139.774134
     },
     {
       "id": "news-035355648d",
@@ -2463,8 +2443,8 @@
       "placeKind": "ward",
       "matched": "江戸川区",
       "ward": "江戸川区",
-      "lat": 35.706906,
-      "lng": 139.86766
+      "lat": 35.707324,
+      "lng": 139.869201
     },
     {
       "id": "news-9b330064e2",
@@ -2481,8 +2461,8 @@
       "placeKind": "facility",
       "matched": "赤羽",
       "ward": "北区",
-      "lat": 35.780911,
-      "lng": 139.71877
+      "lat": 35.78146,
+      "lng": 139.72007
     },
     {
       "id": "news-547244fcc6",
@@ -2499,8 +2479,8 @@
       "placeKind": "station",
       "matched": "池袋",
       "ward": "豊島区",
-      "lat": 35.729914,
-      "lng": 139.714279
+      "lat": 35.731049,
+      "lng": 139.712306
     },
     {
       "id": "news-093d028bad",
@@ -2517,8 +2497,8 @@
       "placeKind": "ward",
       "matched": "台東区",
       "ward": "台東区",
-      "lat": 35.711744,
-      "lng": 139.779577
+      "lat": 35.713104,
+      "lng": 139.780531
     },
     {
       "id": "news-be30711d35",
@@ -2535,8 +2515,8 @@
       "placeKind": "ward",
       "matched": "江戸川区",
       "ward": "江戸川区",
-      "lat": 35.707324,
-      "lng": 139.869201
+      "lat": 35.705964,
+      "lng": 139.868247
     },
     {
       "id": "news-f178cd38e6",
@@ -2611,6 +2591,24 @@
       "lng": 139.70271
     },
     {
+      "id": "news-8b70401cdd",
+      "category": "otaku",
+      "type": "cosplay",
+      "typeLabel": "コスプレ・同人",
+      "typeIcon": "",
+      "title": "＜画像4 / 20＞東京ビッグサイトで冬コミケが開幕！",
+      "summary": "",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnUk5GT2NQdkFlWFZMNDhIX1NnZHgzSU5EanRRQTRWdGpOcVhvaFYzbENURS1wT0hOWnhiQ3lYcmhzRDZEV0xvakJsZG9uMnV6VXhsRmM2ZXZtRi1hZ2hzdjI5ZDFVR3JX?oc=5",
+      "published": "2026-12-17T09:05+09:00",
+      "place": "東京ビッグサイト",
+      "placeKind": "facility",
+      "matched": "ビッグサイト",
+      "ward": "江東区",
+      "lat": 35.62976,
+      "lng": 139.79398
+    },
+    {
       "id": "news-cee39deb38",
       "category": "reviews",
       "type": "other",
@@ -2679,8 +2677,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.712546,
-      "lng": 139.798867
+      "lat": 35.711953,
+      "lng": 139.796745
     },
     {
       "id": "news-2896f8aa30",
@@ -2715,8 +2713,8 @@
       "placeKind": "station",
       "matched": "池袋",
       "ward": "豊島区",
-      "lat": 35.729651,
-      "lng": 139.71167
+      "lat": 35.729914,
+      "lng": 139.714279
     },
     {
       "id": "news-ac3fa2234d",
@@ -2751,8 +2749,8 @@
       "placeKind": "station",
       "matched": "池袋",
       "ward": "豊島区",
-      "lat": 35.731396,
-      "lng": 139.713507
+      "lat": 35.729651,
+      "lng": 139.71167
     },
     {
       "id": "news-ff42f0a463",
@@ -2769,8 +2767,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.659726,
-      "lng": 139.700334
+      "lat": 35.658096,
+      "lng": 139.702554
     },
     {
       "id": "news-68ecefbbef",
@@ -2787,8 +2785,8 @@
       "placeKind": "station",
       "matched": "渋谷駅",
       "ward": "渋谷区",
-      "lat": 35.661326,
-      "lng": 139.703887
+      "lat": 35.661303,
+      "lng": 139.700803
     },
     {
       "id": "news-80600bbd8a",
@@ -2809,24 +2807,6 @@
       "lng": 139.80145
     },
     {
-      "id": "news-968244cda2",
-      "category": "otaku",
-      "type": "anime",
-      "typeLabel": "アニメ・漫画",
-      "typeIcon": "",
-      "title": "「ウルトラマン」バルタン星人、ウルトラセブン＆エレキング、ピグモン…アーティストがコラージュで表現！ ハイセンスアパレルが原宿で販売",
-      "summary": "「ウルトラマン」バルタン星人、ウルトラセブン＆エレキング、ピグモン…アーティストがコラージュで表現！ ハイセンスアパレルが原宿で販売（アニメ！アニメ！） Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yNEVsSVZEU0FPWXhrN00tamdvb1pqaVRraDJrZnZhazlzdXo3M01KV0RpbXlCbmhUWkxzcXpGY3JIeDU1aVNqRWxsaXhvYjFhM2pEWXR3R2g2Vkp3Mnl6YjByS3dHb0xERzQxNHlZMXF6bWRIRzNQMThQbkpFalk?oc=5",
-      "published": "2026-12-16T19:30+09:00",
-      "place": "原宿",
-      "placeKind": "area",
-      "matched": "原宿",
-      "ward": "渋谷区",
-      "lat": 35.668368,
-      "lng": 139.705714
-    },
-    {
       "id": "news-6b498d48ce",
       "category": "gourmet",
       "type": "japanese",
@@ -2841,8 +2821,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.658096,
-      "lng": 139.702554
+      "lat": 35.65986,
+      "lng": 139.70487
     },
     {
       "id": "news-9ecda20abf",
@@ -2859,8 +2839,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.661303,
-      "lng": 139.700803
+      "lat": 35.65866,
+      "lng": 139.70056
     },
     {
       "id": "news-1760fc7fb0",
@@ -2877,8 +2857,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.65986,
-      "lng": 139.70487
+      "lat": 35.661994,
+      "lng": 139.702798
     },
     {
       "id": "news-df09b8cb90",
@@ -2913,8 +2893,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.700475,
-      "lng": 139.773611
+      "lat": 35.700243,
+      "lng": 139.772383
     },
     {
       "id": "news-b3a2681efa",
@@ -2967,8 +2947,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.693376,
-      "lng": 139.700237
+      "lat": 35.692783,
+      "lng": 139.698115
     },
     {
       "id": "news-6e17c52e82",
@@ -2985,8 +2965,8 @@
       "placeKind": "facility",
       "matched": "ビッグサイト",
       "ward": "江東区",
-      "lat": 35.62976,
-      "lng": 139.79398
+      "lat": 35.629428,
+      "lng": 139.794354
     },
     {
       "id": "news-edfde48d59",
@@ -3003,8 +2983,26 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.690932,
-      "lng": 139.700334
+      "lat": 35.692627,
+      "lng": 139.701452
+    },
+    {
+      "id": "news-2eb8395733",
+      "category": "gourmet",
+      "type": "izakaya",
+      "typeLabel": "居酒屋",
+      "typeIcon": "🏮",
+      "title": "赤羽で飲食店を出店するなら？飲み屋街の特徴と賃料相場、再開発の動き",
+      "summary": "",
+      "source": "飲食店ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OS1lLTWo2X3BUSzYxMDhFUTVmRlJOQ1FDWVpBMG9CTzlpaWp0dDlndkR2QTdFQ0R6X1FvMUhTZlhpVDlrOElVV3V5VkdCbnRIczY3MjhB?oc=5",
+      "published": "2026-12-16T17:00+09:00",
+      "place": "赤羽",
+      "placeKind": "facility",
+      "matched": "赤羽",
+      "ward": "北区",
+      "lat": 35.781128,
+      "lng": 139.720444
     },
     {
       "id": "news-486a9d58d8",
@@ -3021,8 +3019,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.697922,
-      "lng": 139.775734
+      "lat": 35.6988,
+      "lng": 139.77645
     },
     {
       "id": "news-0e7057a5ba",
@@ -3057,8 +3055,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.710102,
-      "lng": 139.798964
+      "lat": 35.711797,
+      "lng": 139.800082
     },
     {
       "id": "news-ba8b134ebd",
@@ -3111,26 +3109,8 @@
       "placeKind": "facility",
       "matched": "ビッグサイト",
       "ward": "江東区",
-      "lat": 35.629428,
-      "lng": 139.794354
-    },
-    {
-      "id": "news-138c40cc94",
-      "category": "gourmet",
-      "type": "meat",
-      "typeLabel": "焼肉・肉料理",
-      "typeIcon": "🥩",
-      "title": "【焼肉ホルモン 龍の巣】新宿三丁目店の“真向かい”に『シン新宿三丁目店』が12月25日(金)リニューアルオープン！",
-      "summary": "",
-      "source": "PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56UEFqanZHV0gwNm1hVWdRRk1OTE9lWUJyWlJrb3drMEtCUXpNZ0VhU2szd2s2ejhjQU9uUGs3aG1oYUppdDQyZ1NpTW1PU1JPV25LcGc2c01uemNleHl2UHgtSWFkWWF0R2c?oc=5",
-      "published": "2026-12-16T11:32+09:00",
-      "place": "新宿駅",
-      "placeKind": "station",
-      "matched": "新宿",
-      "ward": "新宿区",
-      "lat": 35.692783,
-      "lng": 139.698115
+      "lat": 35.629816,
+      "lng": 139.7932
     },
     {
       "id": "news-35674c947b",
@@ -3147,8 +3127,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.711953,
-      "lng": 139.796745
+      "lat": 35.710001,
+      "lng": 139.797369
     },
     {
       "id": "news-214697e265",
@@ -3165,8 +3145,8 @@
       "placeKind": "ward",
       "matched": "江戸川区",
       "ward": "江戸川区",
-      "lat": 35.705964,
-      "lng": 139.868247
+      "lat": 35.707699,
+      "lng": 139.867776
     },
     {
       "id": "news-00684b741b",
@@ -3201,8 +3181,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.65866,
-      "lng": 139.70056
+      "lat": 35.658218,
+      "lng": 139.703943
     },
     {
       "id": "news-9dd4b89223",
@@ -3219,8 +3199,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.711797,
-      "lng": 139.800082
+      "lat": 35.712935,
+      "lng": 139.797901
     },
     {
       "id": "news-be37df09e1",
@@ -3255,8 +3235,8 @@
       "placeKind": "facility",
       "matched": "浅草寺",
       "ward": "台東区",
-      "lat": 35.7134,
-      "lng": 139.79553
+      "lat": 35.713068,
+      "lng": 139.795904
     },
     {
       "id": "news-c4a9877be0",
@@ -3309,8 +3289,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.692627,
-      "lng": 139.701452
+      "lat": 35.690831,
+      "lng": 139.698739
     },
     {
       "id": "news-445b8c8246",
@@ -3327,8 +3307,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.698666,
-      "lng": 139.771914
+      "lat": 35.6976,
+      "lng": 139.77214
     },
     {
       "id": "news-13b8fbc8ae",
@@ -3345,8 +3325,8 @@
       "placeKind": "station",
       "matched": "池袋",
       "ward": "豊島区",
-      "lat": 35.728952,
-      "lng": 139.713604
+      "lat": 35.731396,
+      "lng": 139.713507
     },
     {
       "id": "news-44b77447d6",
@@ -3363,8 +3343,8 @@
       "placeKind": "station",
       "matched": "池袋",
       "ward": "豊島区",
-      "lat": 35.730803,
-      "lng": 139.711385
+      "lat": 35.728952,
+      "lng": 139.713604
     },
     {
       "id": "news-e5d51753cd",
@@ -3381,8 +3361,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.690831,
-      "lng": 139.698739
+      "lat": 35.693765,
+      "lng": 139.699271
     },
     {
       "id": "news-6ba2db464a",
@@ -3417,26 +3397,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.693765,
-      "lng": 139.699271
-    },
-    {
-      "id": "news-c49f065a4a",
-      "category": "otaku",
-      "type": "vtuber",
-      "typeLabel": "VTuber・声優・アイドル",
-      "typeIcon": "",
-      "title": "＜画像18 / 20＞将来は有名な声優!?秋葉原の癒し系カフェ＆バー「声優のたまご」に潜入！",
-      "summary": "",
-      "source": "ウォーカープラス",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00Q25mSFhyaHRHRGZPaUZhSHdUOU9PNllQd0Z3S0VDektvTWZ6aGtOLXRBcWFQSW9ycXRlVGJ3X1VXcnFEV01HUTdlaXhTQmlWOVR1aW9CYUxfY216ZXExMFoyTHBNNmM?oc=5",
-      "published": "2026-12-15T21:51+09:00",
-      "place": "秋葉原",
-      "placeKind": "facility",
-      "matched": "秋葉原",
-      "ward": "千代田区",
-      "lat": 35.700266,
-      "lng": 139.775467
+      "lat": 35.691212,
+      "lng": 139.701394
     },
     {
       "id": "news-c06ca8e93e",
@@ -3489,8 +3451,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.697036,
-      "lng": 139.774134
+      "lat": 35.700934,
+      "lng": 139.774378
     },
     {
       "id": "news-f5dd3a593d",
@@ -3507,8 +3469,8 @@
       "placeKind": "ward",
       "matched": "文京区",
       "ward": "文京区",
-      "lat": 35.707628,
-      "lng": 139.752644
+      "lat": 35.708016,
+      "lng": 139.75149
     },
     {
       "id": "news-7f5499af85",
@@ -3543,8 +3505,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.700243,
-      "lng": 139.772383
+      "lat": 35.697158,
+      "lng": 139.775523
     },
     {
       "id": "news-b836dee561",
@@ -3561,8 +3523,8 @@
       "placeKind": "station",
       "matched": "池袋",
       "ward": "豊島区",
-      "lat": 35.730647,
-      "lng": 139.714722
+      "lat": 35.730803,
+      "lng": 139.711385
     },
     {
       "id": "news-7d39afc747",
@@ -3579,8 +3541,8 @@
       "placeKind": "station",
       "matched": "池袋",
       "ward": "豊島区",
-      "lat": 35.728851,
-      "lng": 139.712009
+      "lat": 35.730647,
+      "lng": 139.714722
     },
     {
       "id": "news-33d48f6bff",
@@ -3615,8 +3577,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.691212,
-      "lng": 139.701394
+      "lat": 35.691956,
+      "lng": 139.697574
     },
     {
       "id": "news-fae3740827",
@@ -3633,8 +3595,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.691956,
-      "lng": 139.697574
+      "lat": 35.693556,
+      "lng": 139.701127
     },
     {
       "id": "news-435cfc0f3e",
@@ -3651,8 +3613,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.710001,
-      "lng": 139.797369
+      "lat": 35.710382,
+      "lng": 139.800024
     },
     {
       "id": "news-cf5ac1e76a",
@@ -3687,8 +3649,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.661994,
-      "lng": 139.702798
+      "lat": 35.660424,
+      "lng": 139.69987
     },
     {
       "id": "news-c27c5dc04b",
@@ -3723,8 +3685,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.658218,
-      "lng": 139.703943
+      "lat": 35.661046,
+      "lng": 139.704813
     },
     {
       "id": "news-7db39037d6",
@@ -3741,8 +3703,8 @@
       "placeKind": "facility",
       "matched": "浅草寺",
       "ward": "台東区",
-      "lat": 35.713068,
-      "lng": 139.795904
+      "lat": 35.713456,
+      "lng": 139.79475
     },
     {
       "id": "news-c59d2ee999",
@@ -3759,8 +3721,8 @@
       "placeKind": "facility",
       "matched": "高円寺",
       "ward": "杉並区",
-      "lat": 35.704454,
-      "lng": 139.649807
+      "lat": 35.70534,
+      "lng": 139.65
     },
     {
       "id": "news-9da4c458db",
@@ -3777,8 +3739,26 @@
       "placeKind": "station",
       "matched": "池袋",
       "ward": "豊島区",
-      "lat": 35.731785,
-      "lng": 139.712541
+      "lat": 35.728851,
+      "lng": 139.712009
+    },
+    {
+      "id": "news-634a6ea41d",
+      "category": "otaku",
+      "type": "cosplay",
+      "typeLabel": "コスプレ・同人",
+      "typeIcon": "",
+      "title": "＜画像4 / 5＞ハロウィンは“のび太コスプレ”！ドラえもん探して渋谷ウォーク",
+      "summary": "",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WbXV3TU5DaTRqOEd1MTVYNUg2S0ZwU2pmSTRGM0pJSUlwOTFnSDh3bmFHcUxscUotLUZEMzBOM3RibGdManhkemRFMHNZVWFjeDRtLTJyTDdTNkhTZlZVTVNiMHUyLWpi?oc=5",
+      "published": "2026-12-15T03:54+09:00",
+      "place": "渋谷駅",
+      "placeKind": "station",
+      "matched": "渋谷",
+      "ward": "渋谷区",
+      "lat": 35.657806,
+      "lng": 139.701619
     },
     {
       "id": "news-183a9522c5",
@@ -3795,8 +3775,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.660424,
-      "lng": 139.69987
+      "lat": 35.662033,
+      "lng": 139.701276
     },
     {
       "id": "news-83b819ba9a",
@@ -3813,8 +3793,8 @@
       "placeKind": "station",
       "matched": "池袋",
       "ward": "豊島区",
-      "lat": 35.729232,
-      "lng": 139.714664
+      "lat": 35.731785,
+      "lng": 139.712541
     },
     {
       "id": "news-953a8191ed",
@@ -3867,8 +3847,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.693556,
-      "lng": 139.701127
+      "lat": 35.690326,
+      "lng": 139.699794
     },
     {
       "id": "news-4ffcdceb7d",
@@ -3903,8 +3883,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.690326,
-      "lng": 139.699794
+      "lat": 35.693533,
+      "lng": 139.698043
     },
     {
       "id": "news-ed4e812a35",
@@ -3921,8 +3901,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.693533,
-      "lng": 139.698043
+      "lat": 35.69209,
+      "lng": 139.70211
     },
     {
       "id": "news-288dd3d7c4",
@@ -3939,8 +3919,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.69209,
-      "lng": 139.70211
+      "lat": 35.69089,
+      "lng": 139.6978
     },
     {
       "id": "news-1dcec011d5",
@@ -3957,8 +3937,8 @@
       "placeKind": "station",
       "matched": "池袋",
       "ward": "豊島区",
-      "lat": 35.729976,
-      "lng": 139.710844
+      "lat": 35.729232,
+      "lng": 139.714664
     },
     {
       "id": "news-65da75eb4e",
@@ -3975,8 +3955,8 @@
       "placeKind": "facility",
       "matched": "仲見世",
       "ward": "台東区",
-      "lat": 35.713456,
-      "lng": 139.79475
+      "lat": 35.713874,
+      "lng": 139.796291
     },
     {
       "id": "news-6675469b9c",
@@ -3993,8 +3973,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.712935,
-      "lng": 139.797901
+      "lat": 35.711126,
+      "lng": 139.796204
     },
     {
       "id": "news-c965ff98c7",
@@ -4011,8 +3991,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.69089,
-      "lng": 139.6978
+      "lat": 35.694224,
+      "lng": 139.700038
     },
     {
       "id": "news-5a86be1259",
@@ -4155,8 +4135,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.694224,
-      "lng": 139.700038
+      "lat": 35.690448,
+      "lng": 139.701183
     },
     {
       "id": "news-a2b217db9d",
@@ -4173,8 +4153,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.6988,
-      "lng": 139.77645
+      "lat": 35.699364,
+      "lng": 139.77145
     },
     {
       "id": "news-7751476787",
@@ -4209,8 +4189,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.710382,
-      "lng": 139.800024
+      "lat": 35.712726,
+      "lng": 139.799757
     },
     {
       "id": "news-e345586f0d",
@@ -4227,8 +4207,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.711126,
-      "lng": 139.796204
+      "lat": 35.709496,
+      "lng": 139.798424
     },
     {
       "id": "news-fae39e6467",
@@ -4245,8 +4225,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.661046,
-      "lng": 139.704813
+      "lat": 35.659047,
+      "lng": 139.705113
     },
     {
       "id": "news-b7e8cf12fd",
@@ -4263,8 +4243,8 @@
       "placeKind": "facility",
       "matched": "赤羽",
       "ward": "北区",
-      "lat": 35.782656,
-      "lng": 139.720607
+      "lat": 35.781516,
+      "lng": 139.71929
     },
     {
       "id": "news-1f579056db",
@@ -4281,26 +4261,8 @@
       "placeKind": "facility",
       "matched": "高円寺",
       "ward": "杉並区",
-      "lat": 35.706189,
-      "lng": 139.649336
-    },
-    {
-      "id": "news-e16974559f",
-      "category": "gourmet",
-      "type": "cafe",
-      "typeLabel": "カフェ・スイーツ",
-      "typeIcon": "🍰",
-      "title": "新大久保にカフェMorning Park Cafeが2026年11月6日オープンへ",
-      "summary": "",
-      "source": "Dellows News",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfbFZSVWxhdjA1Mlc2S1pCUE9DWjFJMURKVWxSQkJWUGh6RXNNWUNaXy1kd1Q4X1RRLU5KeEgzYkd0VUFmNHZ4aFU2d2NmOWk3bGZJY281c3RrV0MzQTJNQTItd2FfVS1S?oc=5",
-      "published": "2026-12-12T01:30+09:00",
-      "place": "新大久保駅",
-      "placeKind": "station",
-      "matched": "新大久保",
-      "ward": "新宿区",
-      "lat": 35.7013,
-      "lng": 139.70024
+      "lat": 35.705008,
+      "lng": 139.650374
     },
     {
       "id": "news-24cc5d7af3",
@@ -4317,8 +4279,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.657806,
-      "lng": 139.701619
+      "lat": 35.659144,
+      "lng": 139.699704
     },
     {
       "id": "news-e6d2f21ad6",
@@ -4335,8 +4297,8 @@
       "placeKind": "station",
       "matched": "新宿駅",
       "ward": "新宿区",
-      "lat": 35.690448,
-      "lng": 139.701183
+      "lat": 35.692654,
+      "lng": 139.69711
     },
     {
       "id": "news-79c12d5cf6",
@@ -4353,8 +4315,8 @@
       "placeKind": "facility",
       "matched": "アキバ",
       "ward": "千代田区",
-      "lat": 35.6976,
-      "lng": 139.77214
+      "lat": 35.699986,
+      "lng": 139.776393
     },
     {
       "id": "news-5c7f6397c8",
@@ -4371,8 +4333,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.662033,
-      "lng": 139.701276
+      "lat": 35.662095,
+      "lng": 139.703846
     },
     {
       "id": "news-f502a93601",
@@ -4393,24 +4355,6 @@
       "lng": 139.77936
     },
     {
-      "id": "news-f888353d2e",
-      "category": "gourmet",
-      "type": "cafe",
-      "typeLabel": "カフェ・スイーツ",
-      "typeIcon": "🍰",
-      "title": "3つの風呂、2つのサウナ、湯カフェがそろう小型温浴施設「HAMANOYU えど遊」が日本橋浜町にオープン",
-      "summary": "3つの風呂、2つのサウナ、湯カフェがそろう小型温浴施設「HAMANOYU えど遊」が日本橋浜町にオープン(1/2) ウォーカープラス",
-      "source": "ウォーカープラス",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51TTBJekVHQVo2Y29WYlZUSTdvVXlhM3RsU2ZoUG1EMGdNTjFxSXRxVW82aF9HbTAycVNKeXlNbW03d1BGZkdlT1RncV9zOG1VUEl5M0dn0gFbQVVfeXFMT1l2ZEdWM0ZWNDNHYVhSY3Y4U1paOWNLZG9oLTlWWDNrZHFyZ0xkWHZWdDhKUWJSTWFEanY2WEVzN1hSV3paUEFRVkRXc0dCT2Q2MVN3bklQWEpPOA?oc=5",
-      "published": "2026-12-11T17:00+09:00",
-      "place": "日本橋",
-      "placeKind": "facility",
-      "matched": "日本橋",
-      "ward": "中央区",
-      "lat": 35.683184,
-      "lng": 139.774307
-    },
-    {
       "id": "news-d57d3c56b1",
       "category": "reviews",
       "type": "other",
@@ -4425,8 +4369,26 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.700934,
-      "lng": 139.774378
+      "lat": 35.696746,
+      "lng": 139.773199
+    },
+    {
+      "id": "news-7d1e0a8e4d",
+      "category": "gourmet",
+      "type": "standing",
+      "typeLabel": "立ち飲み屋",
+      "typeIcon": "🍶",
+      "title": "【2027年】新橋の昼飲み・せんべろ名店10選！昼から開いている立ち飲み・居酒屋も",
+      "summary": "",
+      "source": "Funliday",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqMTMzY3B3M0VGbmI3UmdJMGJfeGt3ZFVIMG5sSWN6VnN0QlFqVHQ3bzlJc1NSTGZZQVh1ZDJzZVltZ2FLYnZZM3k3Y2dRdEFJU2QxaDFhelJHRHUzb3c?oc=5",
+      "published": "2026-12-11T08:50+09:00",
+      "place": "新橋駅",
+      "placeKind": "station",
+      "matched": "新橋",
+      "ward": "港区",
+      "lat": 35.666076,
+      "lng": 139.75935
     },
     {
       "id": "news-a7f9e0326e",
@@ -4443,8 +4405,26 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.697158,
-      "lng": 139.775523
+      "lat": 35.700973,
+      "lng": 139.772856
+    },
+    {
+      "id": "news-1b0e420767",
+      "category": "gourmet",
+      "type": "chinese",
+      "typeLabel": "中華",
+      "typeIcon": "🥟",
+      "title": "ガチ中華の聖地・池袋に「ガチモンゴル」襲来 内モンゴル老舗が初上陸 総工費2億円（テレビ朝日系（ANN））",
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0UlhoZWd0by1GbXNmZExxaUNTeXIwa2YwRkl5UjE1b2hWSmVzM2JoNUZXOTJkYTFVV212Rm5NYmpGdlkyTTFWTEdPMkhXUm1BeER4c1dycnItWEl1ZHhfbmVyOTdEem5pRXBhcVNzLWlTX0ViT3BmYi1FcTFCN2c?oc=5",
+      "published": "2026-12-10T13:15+09:00",
+      "place": "池袋駅",
+      "placeKind": "station",
+      "matched": "池袋",
+      "ward": "豊島区",
+      "lat": 35.729976,
+      "lng": 139.710844
     },
     {
       "id": "news-690b61c6e8",
@@ -4474,13 +4454,13 @@
       "summary": "",
       "source": "エルミタージュ秋葉原",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRTmdvYmMzU1B2TXdEUHlTZTVzY3M5SVo3YkNqUkFqMS1GR3Y2QUthTnZsbHZYWnE5NTRfQ1FtcTlTTFN1WE8ycmtPMzg5emsyMzRDZG1n?oc=5",
-      "published": "2026-12-08T21:55+09:00",
+      "published": "2026-12-08T17:00+09:00",
       "place": "秋葉原",
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.699364,
-      "lng": 139.77145
+      "lat": 35.697987,
+      "lng": 139.776693
     },
     {
       "id": "news-5e26e59886",
@@ -4497,8 +4477,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.712726,
-      "lng": 139.799757
+      "lat": 35.712703,
+      "lng": 139.796673
     },
     {
       "id": "news-b7c706d501",
@@ -4515,8 +4495,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.659047,
-      "lng": 139.705113
+      "lat": 35.657567,
+      "lng": 139.703233
     },
     {
       "id": "news-d78c015a32",
@@ -4533,8 +4513,8 @@
       "placeKind": "facility",
       "matched": "高円寺",
       "ward": "杉並区",
-      "lat": 35.705054,
-      "lng": 139.651309
+      "lat": 35.705396,
+      "lng": 139.64922
     },
     {
       "id": "news-74552f705b",
@@ -4569,8 +4549,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.692654,
-      "lng": 139.69711
+      "lat": 35.693276,
+      "lng": 139.702053
     },
     {
       "id": "news-5ae9b8b540",
@@ -4587,8 +4567,8 @@
       "placeKind": "facility",
       "matched": "高円寺",
       "ward": "杉並区",
-      "lat": 35.704791,
-      "lng": 139.6487
+      "lat": 35.705814,
+      "lng": 139.650761
     },
     {
       "id": "news-3421ea2f32",
@@ -4605,8 +4585,8 @@
       "placeKind": "facility",
       "matched": "アキバ",
       "ward": "千代田区",
-      "lat": 35.699986,
-      "lng": 139.776393
+      "lat": 35.698084,
+      "lng": 139.771284
     },
     {
       "id": "news-ae75a7ad3b",
@@ -4641,8 +4621,8 @@
       "placeKind": "facility",
       "matched": "日本橋",
       "ward": "中央区",
-      "lat": 35.684919,
-      "lng": 139.773836
+      "lat": 35.683184,
+      "lng": 139.774307
     },
     {
       "id": "news-9d64b43cb8",
@@ -4677,8 +4657,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.659144,
-      "lng": 139.699704
+      "lat": 35.661305,
+      "lng": 139.699868
     },
     {
       "id": "news-4b4a3eda00",
@@ -4695,8 +4675,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.693276,
-      "lng": 139.702053
+      "lat": 35.690036,
+      "lng": 139.698859
     },
     {
       "id": "news-18fbeda6a3",
@@ -4713,8 +4693,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.690036,
-      "lng": 139.698859
+      "lat": 35.694263,
+      "lng": 139.698516
     },
     {
       "id": "news-bad4472f0d",
@@ -4731,8 +4711,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.696746,
-      "lng": 139.773199
+      "lat": 35.701035,
+      "lng": 139.775426
     },
     {
       "id": "news-d1dab33711",
@@ -4749,8 +4729,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.694263,
-      "lng": 139.698516
+      "lat": 35.691277,
+      "lng": 139.702353
     },
     {
       "id": "news-63d1a6f9bf",
@@ -4767,8 +4747,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.691277,
-      "lng": 139.702353
+      "lat": 35.691374,
+      "lng": 139.696944
     },
     {
       "id": "news-ef4d6e2afc",
@@ -4785,8 +4765,8 @@
       "placeKind": "station",
       "matched": "渋谷駅",
       "ward": "渋谷区",
-      "lat": 35.662095,
-      "lng": 139.703846
+      "lat": 35.660381,
+      "lng": 139.705546
     },
     {
       "id": "news-2dde856d02",
@@ -4803,8 +4783,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.691374,
-      "lng": 139.696944
+      "lat": 35.694325,
+      "lng": 139.701086
     },
     {
       "id": "news-6dc7ab62a8",
@@ -4821,8 +4801,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.694325,
-      "lng": 139.701086
+      "lat": 35.689797,
+      "lng": 139.700473
     },
     {
       "id": "news-6ee4b88126",
@@ -4839,8 +4819,8 @@
       "placeKind": "facility",
       "matched": "高円寺",
       "ward": "杉並区",
-      "lat": 35.706536,
-      "lng": 139.650537
+      "lat": 35.704454,
+      "lng": 139.649807
     },
     {
       "id": "news-1b9e77f059",
@@ -4857,8 +4837,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.689797,
-      "lng": 139.700473
+      "lat": 35.693535,
+      "lng": 139.697108
     },
     {
       "id": "news-f34a0fc3dd",
@@ -4875,8 +4855,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.693535,
-      "lng": 139.697108
+      "lat": 35.692611,
+      "lng": 139.702786
     },
     {
       "id": "news-e8988741a0",
@@ -4893,8 +4873,8 @@
       "placeKind": "facility",
       "matched": "高円寺",
       "ward": "杉並区",
-      "lat": 35.704092,
-      "lng": 139.650634
+      "lat": 35.706189,
+      "lng": 139.649336
     },
     {
       "id": "news-8d071cd290",
@@ -4929,8 +4909,8 @@
       "placeKind": "station",
       "matched": "新宿駅",
       "ward": "新宿区",
-      "lat": 35.692611,
-      "lng": 139.702786
+      "lat": 35.690136,
+      "lng": 139.697753
     },
     {
       "id": "news-efcec536b4",
@@ -4947,8 +4927,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.690136,
-      "lng": 139.697753
+      "lat": 35.694795,
+      "lng": 139.699433
     },
     {
       "id": "news-3ee64f39f2",
@@ -4965,8 +4945,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.657567,
-      "lng": 139.703233
+      "lat": 35.657906,
+      "lng": 139.700513
     },
     {
       "id": "news-aa145bbded",
@@ -4983,8 +4963,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.694795,
-      "lng": 139.699433
+      "lat": 35.690372,
+      "lng": 139.702104
     },
     {
       "id": "news-3ead70c1bf",
@@ -5019,8 +4999,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.661305,
-      "lng": 139.699868
+      "lat": 35.662565,
+      "lng": 139.702193
     },
     {
       "id": "news-6928507e73",
@@ -5037,8 +5017,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.690372,
-      "lng": 139.702104
+      "lat": 35.692193,
+      "lng": 139.696379
     },
     {
       "id": "news-cca5ecd06b",
@@ -5055,8 +5035,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.692193,
-      "lng": 139.696379
+      "lat": 35.694019,
+      "lng": 139.702193
     },
     {
       "id": "news-faf13fad19",
@@ -5073,8 +5053,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.694019,
-      "lng": 139.702193
+      "lat": 35.689418,
+      "lng": 139.699386
     },
     {
       "id": "news-08f7daa4af",
@@ -5091,8 +5071,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.689418,
-      "lng": 139.699386
+      "lat": 35.694418,
+      "lng": 139.69761
     },
     {
       "id": "news-922e8bab82",
@@ -5109,8 +5089,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.694418,
-      "lng": 139.69761
+      "lat": 35.691671,
+      "lng": 139.703144
     },
     {
       "id": "news-ea80981cb2",
@@ -5127,8 +5107,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.691671,
-      "lng": 139.703144
+      "lat": 35.690645,
+      "lng": 139.696701
     },
     {
       "id": "news-274ed46355",
@@ -5145,8 +5125,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.700973,
-      "lng": 139.772856
+      "lat": 35.696507,
+      "lng": 139.774813
     },
     {
       "id": "news-fc5f13b41f",
@@ -5163,8 +5143,8 @@
       "placeKind": "facility",
       "matched": "高円寺",
       "ward": "杉並区",
-      "lat": 35.705943,
-      "lng": 139.648415
+      "lat": 35.705054,
+      "lng": 139.651309
     },
     {
       "id": "news-97bc7ce418",
@@ -5181,8 +5161,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.660381,
-      "lng": 139.705546
+      "lat": 35.658142,
+      "lng": 139.704864
     },
     {
       "id": "news-f85509df18",
@@ -5199,8 +5179,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.709496,
-      "lng": 139.798424
+      "lat": 35.71126,
+      "lng": 139.80074
     },
     {
       "id": "news-3ad1c6c520",
@@ -5217,8 +5197,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.690645,
-      "lng": 139.696701
+      "lat": 35.694993,
+      "lng": 139.700648
     },
     {
       "id": "news-aa4be5c6d9",
@@ -5235,8 +5215,8 @@
       "placeKind": "facility",
       "matched": "高円寺",
       "ward": "杉並区",
-      "lat": 35.705787,
-      "lng": 139.651752
+      "lat": 35.704791,
+      "lng": 139.6487
     },
     {
       "id": "news-881c521d7f",
@@ -5271,8 +5251,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.712703,
-      "lng": 139.796673
+      "lat": 35.71006,
+      "lng": 139.79643
     },
     {
       "id": "news-0caedc1362",
@@ -5289,8 +5269,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.694993,
-      "lng": 139.700648
+      "lat": 35.689555,
+      "lng": 139.701358
     },
     {
       "id": "news-c590adb65d",
@@ -5307,8 +5287,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.689555,
-      "lng": 139.701358
+      "lat": 35.693217,
+      "lng": 139.696257
     },
     {
       "id": "news-b4ea75191f",
@@ -5325,8 +5305,8 @@
       "placeKind": "station",
       "matched": "渋谷",
       "ward": "渋谷区",
-      "lat": 35.657906,
-      "lng": 139.700513
+      "lat": 35.659963,
+      "lng": 139.699139
     },
     {
       "id": "news-f4a7f3b0d6",
@@ -5343,8 +5323,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.71126,
-      "lng": 139.80074
+      "lat": 35.713394,
+      "lng": 139.798668
     },
     {
       "id": "news-67746035e8",
@@ -5361,8 +5341,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.71006,
-      "lng": 139.79643
+      "lat": 35.709618,
+      "lng": 139.799813
     },
     {
       "id": "news-673bdb0dab",
@@ -5379,8 +5359,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.713394,
-      "lng": 139.798668
+      "lat": 35.711824,
+      "lng": 139.79574
     },
     {
       "id": "news-8d963c3b4c",
@@ -5397,8 +5377,8 @@
       "placeKind": "station",
       "matched": "浅草",
       "ward": "台東区",
-      "lat": 35.709618,
-      "lng": 139.799813
+      "lat": 35.712446,
+      "lng": 139.800683
     },
     {
       "id": "news-8f37dbd4d8",
@@ -5415,8 +5395,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.693217,
-      "lng": 139.696257
+      "lat": 35.693319,
+      "lng": 139.703139
     },
     {
       "id": "news-133f7b72fa",
@@ -5433,8 +5413,8 @@
       "placeKind": "facility",
       "matched": "高円寺",
       "ward": "杉並区",
-      "lat": 35.703991,
-      "lng": 139.649039
+      "lat": 35.706536,
+      "lng": 139.650537
     },
     {
       "id": "news-3c2d2c9e20",
@@ -5451,8 +5431,8 @@
       "placeKind": "station",
       "matched": "新宿",
       "ward": "新宿区",
-      "lat": 35.693319,
-      "lng": 139.703139
+      "lat": 35.689422,
+      "lng": 139.698093
     },
     {
       "id": "news-9a9db118c8",
@@ -5469,8 +5449,8 @@
       "placeKind": "facility",
       "matched": "秋葉原",
       "ward": "千代田区",
-      "lat": 35.697987,
-      "lng": 139.776693
+      "lat": 35.700245,
+      "lng": 139.771448
     }
   ]
 }
