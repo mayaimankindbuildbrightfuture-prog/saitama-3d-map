@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:01+09:00",
+  "generatedAt": "2026-12-27T22:39+09:00",
   "sources": [
     {
       "name": "Googleニュース「仙台市」",
@@ -10,6 +10,21 @@
       "name": "Googleニュース「仙台 青葉区・宮城野区・若林区」",
       "category": "news",
       "url": "https://news.google.com/rss/search?q=%E4%BB%99%E5%8F%B0+%28%E9%9D%92%E8%91%89%E5%8C%BA+OR+%E5%AE%AE%E5%9F%8E%E9%87%8E%E5%8C%BA+OR+%E8%8B%A5%E6%9E%97%E5%8C%BA%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja"
+    },
+    {
+      "name": "Googleニュース「仙台 太白区・泉区」",
+      "category": "news",
+      "url": "https://news.google.com/rss/search?q=%E4%BB%99%E5%8F%B0+%28%E5%A4%AA%E7%99%BD%E5%8C%BA+OR+%E6%B3%89%E5%8C%BA+OR+%E9%95%B7%E7%94%BA+OR+%E6%B3%89%E4%B8%AD%E5%A4%AE%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja"
+    },
+    {
+      "name": "Googleニュース「仙台 アニメ・声優・コスプレ」",
+      "category": "otaku",
+      "url": "https://news.google.com/rss/search?q=%E4%BB%99%E5%8F%B0+%28%E3%82%A2%E3%83%8B%E3%83%A1+OR+%E5%A3%B0%E5%84%AA+OR+%E3%82%B3%E3%82%B9%E3%83%97%E3%83%AC+OR+%E3%82%B3%E3%83%A9%E3%83%9C%E3%82%AB%E3%83%95%E3%82%A7+OR+VTuber%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
+    },
+    {
+      "name": "Googleニュース「仙台 漫画・同人・ポップアップ」",
+      "category": "otaku",
+      "url": "https://news.google.com/rss/search?q=%E4%BB%99%E5%8F%B0+%28%E6%BC%AB%E7%94%BB+OR+%E5%90%8C%E4%BA%BA+OR+%E5%8E%9F%E7%94%BB%E5%B1%95+OR+%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%82%B9%E3%83%88%E3%82%A2+OR+%E3%82%A2%E3%83%8B%E3%82%BD%E3%83%B3+OR+%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
     },
     {
       "name": "Googleニュース「仙台 クマ出没」",
@@ -37,9 +52,34 @@
       "url": "https://news.google.com/rss/search?q=%E4%BB%99%E5%8F%B0%E5%B8%82+%E5%AE%AE%E5%9F%8E%E7%9C%8C%E8%AD%A6+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja"
     },
     {
+      "name": "Googleニュース「仙台市内の警察署」",
+      "category": "crime",
+      "url": "https://news.google.com/rss/search?q=%28%E4%BB%99%E5%8F%B0%E4%B8%AD%E5%A4%AE%E7%BD%B2+OR+%E4%BB%99%E5%8F%B0%E5%8C%97%E7%BD%B2+OR+%E4%BB%99%E5%8F%B0%E5%8D%97%E7%BD%B2+OR+%E4%BB%99%E5%8F%B0%E6%9D%B1%E7%BD%B2+OR+%E6%B3%89%E7%BD%B2+OR+%E8%8B%A5%E6%9E%97%E7%BD%B2%29+when%3A14d&hl=ja&gl=JP&ceid=JP%3Aja"
+    },
+    {
+      "name": "Googleニュース「仙台 ラーメン」",
+      "category": "gourmet",
+      "url": "https://news.google.com/rss/search?q=%E4%BB%99%E5%8F%B0+%28%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3+OR+%E3%81%A4%E3%81%91%E9%BA%BA%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
+    },
+    {
+      "name": "Googleニュース「仙台 和食・牛たん」",
+      "category": "gourmet",
+      "url": "https://news.google.com/rss/search?q=%E4%BB%99%E5%8F%B0+%28%E5%AF%BF%E5%8F%B8+OR+%E3%81%86%E3%81%A9%E3%82%93+OR+%E3%81%9D%E3%81%B0+OR+%E5%92%8C%E9%A3%9F+OR+%E7%89%9B%E3%81%9F%E3%82%93+OR+%E6%B5%B7%E9%AE%AE%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
+    },
+    {
+      "name": "Googleニュース「仙台 中華」",
+      "category": "gourmet",
+      "url": "https://news.google.com/rss/search?q=%E4%BB%99%E5%8F%B0+%28%E4%B8%AD%E8%8F%AF+OR+%E9%A4%83%E5%AD%90+OR+%E7%94%BA%E4%B8%AD%E8%8F%AF+OR+%E9%BA%BB%E5%A9%86%E7%84%BC%E3%81%8D%E3%81%9D%E3%81%B0%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
+    },
+    {
       "name": "Googleニュース「仙台 カレー」",
       "category": "gourmet",
       "url": "https://news.google.com/rss/search?q=%E4%BB%99%E5%8F%B0+%E3%82%AB%E3%83%AC%E3%83%BC+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
+    },
+    {
+      "name": "Googleニュース「仙台 食べ放題」",
+      "category": "gourmet",
+      "url": "https://news.google.com/rss/search?q=%E4%BB%99%E5%8F%B0+%28%E9%A3%9F%E3%81%B9%E6%94%BE%E9%A1%8C+OR+%E3%83%93%E3%83%A5%E3%83%83%E3%83%95%E3%82%A7+OR+%E3%83%90%E3%82%A4%E3%82%AD%E3%83%B3%E3%82%B0%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
     },
     {
       "name": "Googleニュース「仙台 焼肉・洋食・カフェ」",
@@ -50,6 +90,16 @@
       "name": "Googleニュース「仙台 グルメ」",
       "category": "gourmet",
       "url": "https://news.google.com/rss/search?q=%E4%BB%99%E5%8F%B0+%28%E3%82%B0%E3%83%AB%E3%83%A1+OR+%E3%83%A9%E3%83%B3%E3%83%81+OR+%E9%A3%B2%E9%A3%9F%E5%BA%97+OR+%E6%96%B0%E5%BA%97%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
+    },
+    {
+      "name": "Googleニュース「仙台 居酒屋・立ち飲み」",
+      "category": "gourmet",
+      "url": "https://news.google.com/rss/search?q=%E4%BB%99%E5%8F%B0+%28%E5%B1%85%E9%85%92%E5%B1%8B+OR+%E7%AB%8B%E3%81%A1%E9%A3%B2%E3%81%BF+OR+%E3%81%9B%E3%82%93%E3%81%B9%E3%82%8D+OR+%E8%A7%92%E6%89%93%E3%81%A1+OR+%E5%A4%A7%E8%A1%86%E9%85%92%E5%A0%B4+OR+%E6%A8%AA%E4%B8%81%29+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"
+    },
+    {
+      "name": "Googleニュース「仙台市 スーパー 特売」",
+      "category": "supermarket",
+      "url": "https://news.google.com/rss/search?q=%E4%BB%99%E5%8F%B0%E5%B8%82+%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC+%28%E7%89%B9%E5%A3%B2+OR+%E3%82%BB%E3%83%BC%E3%83%AB+OR+%E3%83%81%E3%83%A9%E3%82%B7+OR+%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3+OR+%E3%83%AA%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A2%E3%83%AB%29+when%3A14d&hl=ja&gl=JP&ceid=JP%3Aja"
     },
     {
       "name": "Googleニュース「仙台 スーパー各社」",
@@ -227,22 +277,7 @@
       "url": ""
     },
     {
-      "name": "Misskey #杜の都（misskey.io）",
-      "category": "reviews",
-      "url": ""
-    },
-    {
       "name": "Misskey #宮城（misskey.io）",
-      "category": "reviews",
-      "url": ""
-    },
-    {
-      "name": "Misskey #宮城県（misskey.io）",
-      "category": "reviews",
-      "url": ""
-    },
-    {
-      "name": "Misskey #国分町（misskey.io）",
       "category": "reviews",
       "url": ""
     },
@@ -268,11 +303,6 @@
     },
     {
       "name": "Bluesky「若林区」",
-      "category": "reviews",
-      "url": ""
-    },
-    {
-      "name": "Bluesky「太白区」",
       "category": "reviews",
       "url": ""
     },
@@ -314,22 +344,202 @@
   ],
   "items": [
     {
-      "id": "news-6dddb9b86d",
-      "category": "crime",
-      "type": "suspicious",
-      "typeLabel": "不審者・声かけ",
+      "id": "news-cf836b929d",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "おそらく薄着の民草はオシャレは我慢、もしくは、仙台あったかいっしょ！？(寒いべさ)それでもか！？！鍛えられあげた県北や…",
+      "summary": "おそらく薄着の民草はオシャレは我慢、もしくは、仙台あったかいっしょ！？(寒いべさ)それでもか！？！鍛えられあげた県北や山形市青葉区の民である。(意外と県南の方々は寒がり) ページェントは昔のフィラメント電球時代の時のがムーディーで良かったのじゃ！ LEDだと発熱がよわっちぃので、ちょいと離れた望むとこからページェントが蜃気楼の様なモヤ〜ンがもう観れまへん🥲",
+      "source": "Bluesky「仙台 青葉区」",
+      "url": "https://bsky.app/profile/mar-2.bsky.social/post/3n5nmvuaqo22k",
+      "published": "2026-12-27T21:30+09:00",
+      "place": "青葉区",
+      "placeKind": "ward",
+      "matched": "青葉区",
+      "ward": "青葉区",
+      "lat": 38.26908,
+      "lng": 140.87045
+    },
+    {
+      "id": "news-d73027cc57",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
       "typeIcon": "",
-      "title": "（宮城）仙台市青葉区鷺ケ森２丁目で声かけ　１２月２６日",
-      "summary": "（宮城）仙台市青葉区鷺ケ森２丁目で声かけ １２月２６日 ｄメニューニュース",
-      "source": "ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNczJiRFJhLUJUMzdzdzhfWDEyOWJqWGlhUGZlWUxZN0l4TzBHdlpXanNGSDVfa3BpbndqOVNSdFhHdnJDa3oyX0swMEhSQ1hnbXAtVTRkdzNHaVpQcmFjQjNNSHZrVlNGN1Rzc09ITWFvbTZzRUVDYW1XbEcxV3B4VnlTZUt3N3lwcUZ6YjNVZkY1SWJpLUhyVGhkcnnSAaIBQVVfeXFMT3JnWGhYeTJ0UXAteGI2TjY2SklUaXJKRmlZazdLSmNzR3RVRVlKRDFfb2ZLX0h0SlREWjhCekdwcUxtaTdld0VfVzcyMXpGV0ZkdnJwMlpDQ0stVDdIX0JVajVEWTZvTmlDNVdfcE9FWU84dG9LRHNFVXlHVXI1NHR3LTlITnVIdXdBejVNU3ViU0dtVTJqMGlTWUMyQmljaWFn?oc=5",
-      "published": "2026-12-27T14:35+09:00",
+      "title": "【仙台市地下鉄】2026-27年・年末年始の運行ダイヤについて",
+      "summary": "",
+      "source": "河北新報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45YWx5dmJzdjk4ZVFTbTR0VE05OXpNV1BMSjhCZDlZZVhpa2lIT3Z3NmVXLVdIRU9PV216bVBiMElkU3I3T21Cc2FIcnBzUVE4OG0xQm9iQXRmS2w0djNrQkJB?oc=5",
+      "published": "2026-12-27T21:20+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.2682,
+      "lng": 140.86946
+    },
+    {
+      "id": "news-6cc321140d",
+      "category": "reviews",
+      "type": "transport",
+      "typeLabel": "交通・道路",
+      "typeIcon": "🚃",
+      "title": "本日のお宿に到着！ 仙台駅で迷子になってあっちこっちうろうろしたから疲れた 山形駅に着いた時、ちょうどやまぎん県民ホー…",
+      "summary": "本日のお宿に到着！ 仙台駅で迷子になってあっちこっちうろうろしたから疲れた 山形駅に着いた時、ちょうどやまぎん県民ホールの終演時間だったみたいで外から見えるロビーに人がいっぱい見えた。キレーな建物✨ さて、明日に備えて一休み💤",
+      "source": "Bluesky「仙台駅」",
+      "url": "https://bsky.app/profile/medama-bon.bsky.social/post/3n5nkfrrnxk2y",
+      "published": "2026-12-27T20:45+09:00",
+      "place": "仙台駅",
+      "placeKind": "station",
+      "matched": "仙台駅",
+      "ward": "青葉区",
+      "lat": 38.26035,
+      "lng": 140.88239
+    },
+    {
+      "id": "news-4e0bf47ec2",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "宮城県警によると、１２月２６日午後６時２０分頃、仙台市青葉区鷺ケ森２丁目の路上で、女子中学生への声かけが発生しました。…",
+      "summary": "宮城県警によると、１２月２６日午後６時２０分頃、仙台市青葉区鷺ケ森２丁目の路上で、女子中学生への声かけが発生しました。（実行者の特徴：男性、３０～４０歳、金髪交じり、暗色ジャンパー） > ・帰宅途中の女子生徒に声をかけた。 > ・「未成年？ お小遣いあげるからＳＮＳのアカウントを交換しよう」 女子中学生のアカウントか あっても話せることないなぁ",
+      "source": "Bluesky「仙台市」",
+      "url": "https://bsky.app/profile/f-square.bsky.social/post/3n5njd4jmw22j",
+      "published": "2026-12-27T20:25+09:00",
       "place": "青葉区",
       "placeKind": "ward",
       "matched": "仙台市青葉区",
       "ward": "青葉区",
-      "lat": 38.26908,
-      "lng": 140.87045
+      "lat": 38.268748,
+      "lng": 140.870824
+    },
+    {
+      "id": "news-bee537650e",
+      "category": "reviews",
+      "type": "other",
+      "typeLabel": "つぶやき",
+      "typeIcon": "💬",
+      "title": "年末は30日まで、 年始は5日から仕事初めです💕 平日は10時から18時固定です🎶 その後の土日はもう少し長く出ます😊…",
+      "summary": "年末は30日まで、 年始は5日から仕事初めです💕 平日は10時から18時固定です🎶 その後の土日はもう少し長く出ます😊 姫納め、姫初め お待ちしております(⸝⸝ ◜~◝⸝⸝) #仙台 #国分町 #ラブホテル #シティヘブン",
+      "source": "Bluesky「国分町」",
+      "url": "https://bsky.app/profile/arakureonna.bsky.social/post/3n5nguqywrc2e",
+      "published": "2026-12-27T19:42+09:00",
+      "place": "国分町",
+      "placeKind": "facility",
+      "matched": "国分町",
+      "ward": "青葉区",
+      "lat": 38.26415,
+      "lng": 140.86865
+    },
+    {
+      "id": "news-50c1f5ec00",
+      "category": "reviews",
+      "type": "transport",
+      "typeLabel": "交通・道路",
+      "typeIcon": "🚃",
+      "title": "#AI画像生成 #AIart #AI漫画 #仙台駅前物語 仙台駅前物語語外伝 火の国から、海の街へ後編17ただいま、熊本",
+      "summary": "#AI画像生成 #AIart #AI漫画 #仙台駅前物語 仙台駅前物語語外伝 火の国から、海の街へ後編17ただいま、熊本",
+      "source": "Bluesky「仙台駅」",
+      "url": "https://bsky.app/profile/sendmanga.bsky.social/post/3n5nfjvmlws2y",
+      "published": "2026-12-27T19:18+09:00",
+      "place": "仙台駅",
+      "placeKind": "station",
+      "matched": "仙台駅",
+      "ward": "青葉区",
+      "lat": 38.260018,
+      "lng": 140.882764
+    },
+    {
+      "id": "news-90365de7af",
+      "category": "reviews",
+      "type": "transport",
+      "typeLabel": "交通・道路",
+      "typeIcon": "🚃",
+      "title": "仙台駅の仙山線がホームに今(17:19 このギャラかシー85% 一旦 ここら辺で充電を終了させる)す やはり 専称寺を…",
+      "summary": "仙台駅の仙山線がホームに今(17:19 このギャラかシー85% 一旦 ここら辺で充電を終了させる)す やはり 専称寺を地図にしようにも グーグルもNAVITIMEもダメだ バッテリーの充電ポイントが ネックだ この世界がシミュレーションである可能性と言うのは、 まあ オカルト スピリチュアルにカテゴライズされる あの世、の科学的な証明に 踏み込めては いないだろうか、 は 想う誰かも少なからず いるのではないか、 とσ(^_^;)は想う 。 まだ 電車が来てない .",
+      "source": "Bluesky「仙台駅」",
+      "url": "https://bsky.app/profile/blue-spi.bsky.social/post/3n5n77h2swc2x",
+      "published": "2026-12-27T17:24+09:00",
+      "place": "仙台駅",
+      "placeKind": "station",
+      "matched": "仙台駅",
+      "ward": "青葉区",
+      "lat": 38.260406,
+      "lng": 140.88161
+    },
+    {
+      "id": "news-a4e37151dd",
+      "category": "reviews",
+      "type": "event",
+      "typeLabel": "イベント・お出かけ",
+      "typeIcon": "🎪",
+      "title": "仙台市博物館の常設展見に行ってきた〜今日が展示最終日の上杉謙信所用の具足や、政宗から小十郎に宛てた書状など色々見られて…",
+      "summary": "仙台市博物館の常設展見に行ってきた〜今日が展示最終日の上杉謙信所用の具足や、政宗から小十郎に宛てた書状など色々見られて楽しかったです🥳",
+      "source": "Bluesky「仙台市」",
+      "url": "https://bsky.app/profile/aoimukahi.bsky.social/post/3n5n3m2jujs2k",
+      "published": "2026-12-27T16:20+09:00",
+      "place": "仙台市博物館",
+      "placeKind": "facility",
+      "matched": "仙台市博物館",
+      "ward": "青葉区",
+      "lat": 38.25599,
+      "lng": 140.85686
+    },
+    {
+      "id": "news-537f822f12",
+      "category": "reviews",
+      "type": "transport",
+      "typeLabel": "交通・道路",
+      "typeIcon": "🚃",
+      "title": "#仙台駅 #アックア #ワイン #トスカーナ料理 前菜盛り合わせとるのわすれてた",
+      "summary": "#仙台駅 #アックア #ワイン #トスカーナ料理 前菜盛り合わせとるのわすれてた",
+      "source": "Bluesky「仙台駅」",
+      "url": "https://bsky.app/profile/cryearh.bsky.social/post/3n5n3g5zyys26",
+      "published": "2026-12-27T16:17+09:00",
+      "place": "仙台駅",
+      "placeKind": "station",
+      "matched": "仙台駅",
+      "ward": "青葉区",
+      "lat": 38.260824,
+      "lng": 140.883151
+    },
+    {
+      "id": "news-ce9f469131",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "2月の「うらがわ探検隊」参加者を募集します",
+      "summary": "2月の「うらがわ探検隊」参加者を募集します｜八木山動物公園フジサキの杜 仙台市公式ホームページ",
+      "source": "仙台市公式ホームページ",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PNU8xQW8zZjQ3RFJqMXI5bUhHeTFJNTRmVlQxMWZUWkVNSmxLRnc2a3dtdnFNX0pMNWJIQU03Z2lFZjlwRVZWQVE1elNjWkNqR0JrbUV5QkRkVk9fT0EtWVFSaERFR00?oc=5",
+      "published": "2026-12-27T15:10+09:00",
+      "place": "八木山動物公園",
+      "placeKind": "facility",
+      "matched": "八木山動物公園",
+      "ward": "太白区",
+      "lat": 38.24339,
+      "lng": 140.84601
+    },
+    {
+      "id": "news-3acd5200f4",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "宮城・仙台市に観光いちご農園「あまいちベリーパーク仙台泉」OPEN！公式サイト＆公式Instagramを開設、予約受付開始",
+      "summary": "",
+      "source": "STRAIGHT PRESS",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHU0dSa0Z6V183ZzRiejZ3OW5LbXZaOS1FNmg5aXRFMjFEUVBKUnRtZ2hEemhQdXRnanAzcTRkTHlVS0hreW5IbjlUa3pTRXhIZkI4?oc=5",
+      "published": "2026-12-27T15:03+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.267868,
+      "lng": 140.869834
     },
     {
       "id": "news-46f145de8e",
@@ -348,6 +558,78 @@
       "ward": "太白区",
       "lat": 38.22904,
       "lng": 140.71241
+    },
+    {
+      "id": "news-cf34df3d94",
+      "category": "crime",
+      "type": "sexual",
+      "typeLabel": "性犯罪・盗撮",
+      "typeIcon": "",
+      "title": "エバー航空の仙台便で盗撮疑惑、台湾籍の男を日本の警察が連行か―台湾メディア",
+      "summary": "",
+      "source": "ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1NkRlcxa29SbG1oRmRFY2xXMzVyZGFNWDZDNnVmbDlHd1hBSEFpSlU5NTFtWkVLNGI3NjdDemM1c0dRaUpSYjFQOXpRcW42ZHV5cjJoUEExMU1mNEdEQlQyZXRmUkhMWTBoajV2NjVONUlCLVR6MWswOGJJakNYRHZLVHhiUGJMU3Nv0gGQAUFVX3lxTE5NMTEwRnNDbWpNWDJYdmxwb0xUQTU2SEFtV3hvRnltdlVLWEhhR2o5MEIwa1VUYkpfS0FsUkxTcEJTb0pBeDJtRTRlajJDeEg2TzlDcmtnS3lzQm9Ub3lfbWFzRHhKMHQ3M3hHbkhpc0Z6MDFvaHkxSlRFbjREZzVoNDFuTE43NWxiOElBVDRBMw?oc=5",
+      "published": "2026-12-27T14:00+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.268256,
+      "lng": 140.86868
+    },
+    {
+      "id": "news-7d6e6e2df8",
+      "category": "otaku",
+      "type": "anime",
+      "typeLabel": "アニメ・漫画",
+      "typeIcon": "",
+      "title": "【仙台市太白区】ポケモン拡張パックを毎日プレゼント？！万代の太っ腹企画は1/14まで！",
+      "summary": "",
+      "source": "地域ニュースサイト号外NET",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RMEJXeENQN0Q1QWZUeXVHUnRPZ1VfUVNNUVYyMV9ZRlZOZ2NTT2dmbzZqNHJfT2djZDJMeG1ZMXZwcWUtN2Jud09qT19INDMtS3VVdmdzUjhnbzRXRDdCcHBJU1Zxa2F3?oc=5",
+      "published": "2026-12-27T13:10+09:00",
+      "place": "太白区",
+      "placeKind": "ward",
+      "matched": "仙台市太白区",
+      "ward": "太白区",
+      "lat": 38.22432,
+      "lng": 140.87715
+    },
+    {
+      "id": "news-25af36ee24",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "【 森高千里（57） 】雪降る仙台でクリスマスライブ「ホワイトクリスマスになりました〜」サンタ衣装や街歩きショット公開",
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPRm8yTWxyVmU4YmFsWEYzbHdhNE5USVNRWmtfd2dLeHBPRlduZ0kxbjRxODRzY09aaThYUG9yTERtelFPbTlPd2xzYzRjTmVFVHVtNHgwcWJVeE94Y1JyZ043Q25ETEJFN3dEcXNOejVmZzhGa3pTLWNKT1VQMzg?oc=5",
+      "published": "2026-12-27T12:32+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.268674,
+      "lng": 140.870221
+    },
+    {
+      "id": "news-bc8c67cf60",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "郡仙台市長のアメリカ出張費公表 １２２７万円 「事業展開に向け関係構築を図れた」",
+      "summary": "",
+      "source": "khb東日本放送",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qcVl5MlREbXRPNy1aM01qRm1kRGJFcW40WFI0T2xlV1dHQXE3X20zakpkeWtzVU14ZnFITFg3ZmlEaDB6cWREVzdNbW5QMU0?oc=5",
+      "published": "2026-12-27T12:30+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.267314,
+      "lng": 140.869267
     },
     {
       "id": "news-92a0b87831",
@@ -400,8 +682,44 @@
       "placeKind": "station",
       "matched": "仙台駅",
       "ward": "青葉区",
-      "lat": 38.26035,
-      "lng": 140.88239
+      "lat": 38.259464,
+      "lng": 140.882197
+    },
+    {
+      "id": "news-6040aa566e",
+      "category": "gourmet",
+      "type": "chinese",
+      "typeLabel": "中華",
+      "typeIcon": "🥟",
+      "title": "横手やきそばに仙台麻婆やきそば！東北3県ご当地やきそば食べ比べ！",
+      "summary": "",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWTY5cVBoNnRZOXZsX2t5Z0l4OElaakoySDh6MHVfbi1jWlZiU1ZxcXd0MFI0TlpvQ2NjSi1mLXZBN05ISExHTmlMaGNBdklPbW9fYmlBaHdSLVktczNLMGEtdFQ4d9IBa0FVX3lxTE5LSDdZRzRtbFRNZ0ZIOU9MZlZMbmlPbERQUkFvTTY0T1NsdUdHNHduRFdtXzBiMG1tOUJxbGdpYmZ0aUVqTXpQQUFFbmVqNGx5QTlQVlJOa2dGOUNXRlg0c0o3UkM3cFRyeWZZ?oc=5",
+      "published": "2026-12-27T10:23+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.269049,
+      "lng": 140.868796
+    },
+    {
+      "id": "news-925df55b8a",
+      "category": "crime",
+      "type": "violent",
+      "typeLabel": "暴力・凶悪事件",
+      "typeIcon": "",
+      "title": "逮捕の４人は仙台の中高生 愛知・小牧で強盗関与疑い",
+      "summary": "",
+      "source": "山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jMFNHZUNTcXRmNENMYlQ1dFlzMlVqT1pXcnZLMVVvdEFqQW4zNzNCRnM1QWZBLUFyVi1LQk0xRDdLYk5sY1RtYWZBTFVlN195dWgtSjRDVUVRbTdkUkt3MnVOMXRjalhjVG1UTjN6eW9VbG51TU13?oc=5",
+      "published": "2026-12-27T10:05+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.267914,
+      "lng": 140.870769
     },
     {
       "id": "news-aa69973752",
@@ -418,8 +736,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.2682,
-      "lng": 140.86946
+      "lat": 38.267651,
+      "lng": 140.86816
     },
     {
       "id": "news-1c6606136f",
@@ -436,8 +754,44 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.267868,
-      "lng": 140.869834
+      "lat": 38.269396,
+      "lng": 140.869997
+    },
+    {
+      "id": "news-3b5e34680b",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "【泉区】もちもちロールの『CLIONE（クリオネ）』が、2027年1月7日まで催事出店！",
+      "summary": "",
+      "source": "Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tTzAyY3lVOWo5a3NrMEUwLVZYT2FQbVM0TmxMZTNHR2JleHNxQ3pfRTFZUE1ucDRXd2Vz?oc=5",
+      "published": "2026-12-27T07:09+09:00",
+      "place": "泉区",
+      "placeKind": "ward",
+      "matched": "泉区",
+      "ward": "泉区",
+      "lat": 38.325938,
+      "lng": 140.881694
+    },
+    {
+      "id": "news-f2b8a13a04",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "【太白区】ザ・モール仙台長町で、2026年12月20日をもって閉店をされたお店があるみたい。",
+      "summary": "",
+      "source": "河北新報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hSkdDNkdkT1hJZXhFakNOQl9RNlhjZ1RSd3JzNTRhOTI4S1dQbHFYcHdKb3ZOdmF4QjMzVjNOaU9DVUs1eHVVS1pEb0paODBEd2Voa1RuYXZjb19sdzl1ejlB?oc=5",
+      "published": "2026-12-27T07:08+09:00",
+      "place": "あすと長町",
+      "placeKind": "area",
+      "matched": "長町",
+      "ward": "太白区",
+      "lat": 38.229,
+      "lng": 140.886
     },
     {
       "id": "news-759692d0f0",
@@ -454,8 +808,8 @@
       "placeKind": "ward",
       "matched": "青葉区",
       "ward": "青葉区",
-      "lat": 38.268748,
-      "lng": 140.870824
+      "lat": 38.269136,
+      "lng": 140.86967
     },
     {
       "id": "news-7e421a9ed8",
@@ -472,8 +826,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.268256,
-      "lng": 140.86868
+      "lat": 38.266952,
+      "lng": 140.870094
     },
     {
       "id": "news-4a8174195e",
@@ -490,8 +844,8 @@
       "placeKind": "facility",
       "matched": "国分町",
       "ward": "青葉区",
-      "lat": 38.26415,
-      "lng": 140.86865
+      "lat": 38.263818,
+      "lng": 140.869024
     },
     {
       "id": "news-42291d952e",
@@ -508,8 +862,8 @@
       "placeKind": "station",
       "matched": "仙台駅",
       "ward": "青葉区",
-      "lat": 38.260018,
-      "lng": 140.882764
+      "lat": 38.261199,
+      "lng": 140.881726
     },
     {
       "id": "news-39c34bcceb",
@@ -526,8 +880,26 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.268674,
-      "lng": 140.870221
+      "lat": 38.268803,
+      "lng": 140.867875
+    },
+    {
+      "id": "news-5de3a0f59e",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "講師は近藤良平さん 仙台市がダンスワークショップ参加者募集",
+      "summary": "",
+      "source": "河北新報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ETVRhLW4yZjFnSEx2VmF5R29hd3N3bkNULUFXMXBiZDVOTHpyd0EtMnVFcFFBa3lRZW9SVThFVG9ZdHdZS2ZsYmowd0M4X3FVdDZiZTQ0S29iLUU?oc=5",
+      "published": "2026-12-27T05:00+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.268647,
+      "lng": 140.871212
     },
     {
       "id": "news-dcb7a2827c",
@@ -544,8 +916,8 @@
       "placeKind": "facility",
       "matched": "国分町",
       "ward": "青葉区",
-      "lat": 38.263818,
-      "lng": 140.869024
+      "lat": 38.264206,
+      "lng": 140.86787
     },
     {
       "id": "news-33c2181a0a",
@@ -562,8 +934,26 @@
       "placeKind": "facility",
       "matched": "国分町",
       "ward": "青葉区",
-      "lat": 38.264206,
-      "lng": 140.86787
+      "lat": 38.264624,
+      "lng": 140.869411
+    },
+    {
+      "id": "news-b5c2cce9c5",
+      "category": "gourmet",
+      "type": "ramen",
+      "typeLabel": "ラーメン",
+      "typeIcon": "🍜",
+      "title": "画像6 / 6＞【宮城・仙台】ジュワ～ッと口の中に広がる鶏の旨味！気鋭の店主が手掛ける渾身の塩ラーメン",
+      "summary": "",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZUTU2bXlsOU43cHhpMExOZExPclNZLXNKVm9NSjI3bGFYUU5ocWdNcGJ4VVM2cjcxSWtmXzc3Wk9RcWhvNTNiU3VLaHl6aXAyTW5FOEp3M3E4a05MTmtqVlRDN2k0V3ZUdlA5SlU2ZlpabVVQMnNsWkxvWQ?oc=5",
+      "published": "2026-12-27T03:40+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.266851,
+      "lng": 140.868499
     },
     {
       "id": "news-8def262f57",
@@ -580,8 +970,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.267314,
-      "lng": 140.869267
+      "lat": 38.269785,
+      "lng": 140.869031
     },
     {
       "id": "news-8587dd72d9",
@@ -598,8 +988,44 @@
       "placeKind": "area",
       "matched": "長町",
       "ward": "太白区",
-      "lat": 38.229,
-      "lng": 140.886
+      "lat": 38.228668,
+      "lng": 140.886374
+    },
+    {
+      "id": "news-3148b38ef9",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "＜画像7 / 7＞【宮城・仙台】高級焼干しなどを使ったスープ＆煮干し入りの麺とニボニボづくし！",
+      "summary": "",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ndmhTclFfc0ZyblV1U2F4aVlUQjlHMDFyRHBNUUY3U2tnYk9haEl6WnJVYTJJdlBvUS1fS19EX1pJX2NEV2hqbmVvUHNDSVRVWHdHX1NLUU9LdVV6dXE3eE9zMWJDbXA1MWJqYlhjQlBiby1KeTFtdVphQQ?oc=5",
+      "published": "2026-12-27T00:50+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.267232,
+      "lng": 140.871154
+    },
+    {
+      "id": "news-749dbb1055",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "キャンプ場徹底解剖！「IZUMI PEAK BASE」",
+      "summary": "キャンプ場徹底解剖！「IZUMI PEAK BASE」(宮城県仙台市泉区)｜天然温泉の露天風呂付き！高原リゾートでワーケーションもできるハイブリッド施設(2/2) ウォーカープラス",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xVE9TM2RQZjdLSnY4aDc0amc4Q0U2VThhRFZGZXlOX1FlQ2h2eERGcXpTU09mNXJzNEFtZjlpNERSR0hybjlDRWdPVm9wRU1fYnU5SEtwd1VpbVVvbHc?oc=5",
+      "published": "2026-12-26T23:54+09:00",
+      "place": "泉区",
+      "placeKind": "ward",
+      "matched": "仙台市泉区",
+      "ward": "泉区",
+      "lat": 38.326326,
+      "lng": 140.88054
     },
     {
       "id": "news-f9498aaf42",
@@ -616,26 +1042,8 @@
       "placeKind": "ward",
       "matched": "仙台市青葉区",
       "ward": "青葉区",
-      "lat": 38.269136,
-      "lng": 140.86967
-    },
-    {
-      "id": "news-e3ed4a6528",
-      "category": "reviews",
-      "type": "transport",
-      "typeLabel": "交通・道路",
-      "typeIcon": "🚃",
-      "title": "太白区：歩道・道路方向制限の修正、碑の追加 by Zunyu",
-      "summary": "太白区：歩道・道路方向制限の修正、碑の追加 by Zunyu",
-      "source": "Bluesky「太白区」",
-      "url": "https://bsky.app/profile/osmjp-miyagi.bsky.social/post/3n5l7tgdhoo26",
-      "published": "2026-12-26T22:30+09:00",
-      "place": "太白区",
-      "placeKind": "ward",
-      "matched": "太白区",
-      "ward": "太白区",
-      "lat": 38.22432,
-      "lng": 140.87715
+      "lat": 38.269554,
+      "lng": 140.871211
     },
     {
       "id": "news-5d331175c4",
@@ -652,8 +1060,8 @@
       "placeKind": "ward",
       "matched": "仙台市泉区",
       "ward": "泉区",
-      "lat": 38.325938,
-      "lng": 140.881694
+      "lat": 38.326744,
+      "lng": 140.882081
     },
     {
       "id": "news-73a1a9ab85",
@@ -670,8 +1078,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.269049,
-      "lng": 140.868796
+      "lat": 38.267976,
+      "lng": 140.867334
     },
     {
       "id": "news-576ec01d52",
@@ -688,8 +1096,26 @@
       "placeKind": "facility",
       "matched": "国分町",
       "ward": "青葉区",
-      "lat": 38.264624,
-      "lng": 140.869411
+      "lat": 38.263264,
+      "lng": 140.868457
+    },
+    {
+      "id": "news-d0749d7bae",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "仙台市出身の千葉百音、出遅れを巻き返し4位＜フィギュア全日本選手権・女子フリー＞",
+      "summary": "",
+      "source": "河北新報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mNmlWVm9rS3gxdlZFY3RFeDlYd0ZLZVN3VDk1Y3JhbFNwMUJnd1Job1BWYUJrVnNsTTZ4Q3JwZEx5eUpnMFFYZTVMNDhoWnlyaTQybVcxT0JuTjg?oc=5",
+      "published": "2026-12-26T22:02+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.269576,
+      "lng": 140.870887
     },
     {
       "id": "news-b0f6d802b1",
@@ -706,8 +1132,8 @@
       "placeKind": "station",
       "matched": "仙台駅",
       "ward": "青葉区",
-      "lat": 38.260406,
-      "lng": 140.88161
+      "lat": 38.260064,
+      "lng": 140.883699
     },
     {
       "id": "news-f92613bac3",
@@ -724,26 +1150,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.267914,
-      "lng": 140.870769
-    },
-    {
-      "id": "news-9d1c9a2d2f",
-      "category": "reviews",
-      "type": "nature",
-      "typeLabel": "公園・自然・季節",
-      "typeIcon": "🌳",
-      "title": "太白区：公園・ポンプ場タグの修正 by Zunyu",
-      "summary": "太白区：公園・ポンプ場タグの修正 by Zunyu",
-      "source": "Bluesky「太白区」",
-      "url": "https://bsky.app/profile/osmjp-miyagi.bsky.social/post/3n5l57k6usn2c",
-      "published": "2026-12-26T21:43+09:00",
-      "place": "太白区",
-      "placeKind": "ward",
-      "matched": "太白区",
-      "ward": "太白区",
-      "lat": 38.223988,
-      "lng": 140.877524
+      "lat": 38.266346,
+      "lng": 140.869554
     },
     {
       "id": "news-966a5e5dac",
@@ -778,8 +1186,8 @@
       "placeKind": "facility",
       "matched": "国分町",
       "ward": "青葉区",
-      "lat": 38.263264,
-      "lng": 140.868457
+      "lat": 38.264999,
+      "lng": 140.867986
     },
     {
       "id": "news-b6161db6f9",
@@ -796,8 +1204,62 @@
       "placeKind": "station",
       "matched": "仙台駅",
       "ward": "青葉区",
-      "lat": 38.260824,
-      "lng": 140.883151
+      "lat": 38.259801,
+      "lng": 140.88109
+    },
+    {
+      "id": "news-79c50b0d17",
+      "category": "gourmet",
+      "type": "cafe",
+      "typeLabel": "カフェ・スイーツ",
+      "typeIcon": "🍰",
+      "title": "【新店レポ】二日町にオープンした小さなパン屋さん「BATEAU」でカルダモンロール400円",
+      "summary": "【新店レポ】二日町にオープンした小さなパン屋さん「BATEAU」でカルダモンロール400円｜仙台市青葉区 河北新報オンライン",
+      "source": "河北新報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XWnNYTmM0Y1lnMWlLMDRyX3BWWnlkZWhMeGx1bktuTmJFVlBFS2k0a1AtZTRiNDdoaXFCMmJvenhwa3NMSlVfX1EyYVB6TG1JVUJkQk1fRnRGTzZ6TFE3SWRn?oc=5",
+      "published": "2026-12-26T19:22+09:00",
+      "place": "青葉区",
+      "placeKind": "ward",
+      "matched": "仙台市青葉区",
+      "ward": "青葉区",
+      "lat": 38.268194,
+      "lng": 140.870257
+    },
+    {
+      "id": "news-1f6065f216",
+      "category": "otaku",
+      "type": "anime",
+      "typeLabel": "アニメ・漫画",
+      "typeIcon": "",
+      "title": "勾当台公園の工事現場に超人気アニメの巨大ビジュアルが登場！",
+      "summary": "",
+      "source": "au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwT3EzOVdWc0tNR1d5OUt6NWgwSGdkMlJqQV9vb2FfaHhHcjQ0T3pqSkN6R1M5TWhmeEdTdVhZRGd3ZmhfVkQ0aDJ3b0oxMGZHUmFGYnhvYUpPSExZMFFfOEpuOGF0RExhdGlQV3dn?oc=5",
+      "published": "2026-12-26T19:04+09:00",
+      "place": "勾当台公園",
+      "placeKind": "facility",
+      "matched": "勾当台公園",
+      "ward": "青葉区",
+      "lat": 38.26678,
+      "lng": 140.87112
+    },
+    {
+      "id": "news-dc55fa7895",
+      "category": "gourmet",
+      "type": "ramen",
+      "typeLabel": "ラーメン",
+      "typeIcon": "🍜",
+      "title": "【セブン】こういうのがいいんだよ「仙台辛味噌ラーメン」濃厚ピリ辛スープが辛旨のウマ！（ネタフル） - エキスパート",
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXVzY1lOaFNrM0xGY3NUbTQzVlBSTmk3QWZTRnpiR0Y5bFR5NWJZTzNVcFNycEV6RTk3SWswZEt5QjdMM2J0bmJTQlM5clJONVFiSDNKendrRFRsSTBjRTBjV3p3SWpQX1RUSW1rRmI1bmpzbUVKeU5aWWQ4ZGFPNHRxWWVsbHVU?oc=5",
+      "published": "2026-12-26T18:45+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.269553,
+      "lng": 140.867803
     },
     {
       "id": "news-2dfd3a2ab2",
@@ -836,22 +1298,58 @@
       "lng": 140.881
     },
     {
-      "id": "news-7fbc113024",
-      "category": "reviews",
-      "type": "transport",
-      "typeLabel": "交通・道路",
-      "typeIcon": "🚃",
-      "title": "#AI画像生成 #AIart #AI漫画 #仙台駅前物語 仙台駅前物語語外伝 火の国から、海の街へ後編16また来いよ",
-      "summary": "#AI画像生成 #AIart #AI漫画 #仙台駅前物語 仙台駅前物語語外伝 火の国から、海の街へ後編16また来いよ",
-      "source": "Bluesky「仙台駅」",
-      "url": "https://bsky.app/profile/sendmanga.bsky.social/post/3n5kq7lkauc2x",
-      "published": "2026-12-26T17:51+09:00",
-      "place": "仙台駅",
-      "placeKind": "station",
-      "matched": "仙台駅",
-      "ward": "青葉区",
-      "lat": 38.259464,
-      "lng": 140.882197
+      "id": "news-2a78074c46",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "渡邉晋氏がセレッソ大阪の監督に就任、仙台では途中就任から6年連続J1残留 山形・蔚山までの経歴と「ムーヴメンタル！」の意味",
+      "summary": "",
+      "source": "https://mediadogs.jp/",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FQ2pOSGZUUDZmZENnWU5qbUJGTVdWRUpuYmNWNS1aSmdSTUlYLTN0WUFTYm9GMktndGpNTlJFM1RTeG9aZWxQaG1YUmhNMFRiNFlqQzhySUJUa2pvSUxqNG1DdEVuVlBzT0tXcEZaYUhFSmpHUU5RNw?oc=5",
+      "published": "2026-12-26T17:41+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.26811,
+      "lng": 140.87187
+    },
+    {
+      "id": "news-2256032300",
+      "category": "gourmet",
+      "type": "ramen",
+      "typeLabel": "ラーメン",
+      "typeIcon": "🍜",
+      "title": "【セブン】「7プレミアム 仙台辛味噌ラーメン」濃厚でピリ辛なスープがもっちり麺に絡んで辛旨ぞ！",
+      "summary": "",
+      "source": "ネタフル",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05TWxYQW1WMWtuLVZ4T0g4cmxublR3cDRBRGtBVzY0OWhHRm1RMjN5UTJKU2twRkFmWEQxaVFEckpPTE15TlVhZ3lYYU1sNGxXTUlwdUJGWQ?oc=5",
+      "published": "2026-12-26T14:30+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.26691,
+      "lng": 140.86756
+    },
+    {
+      "id": "news-83575f5b97",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "仙台市×ソニックのコラボイベントが期間延長するみたい。",
+      "summary": "",
+      "source": "河北新報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LWnRUcE81SWJFc3dQbGZ2LVpYN19Vd1psNnBkODdNTUoyVnhNcUFZZkxfQVplZDRNeTNINEttalBER2swTmRrZmtPeGxDRWFVVTVpbElKUE0zSHVobFlxVVZR?oc=5",
+      "published": "2026-12-26T13:58+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.270244,
+      "lng": 140.869798
     },
     {
       "id": "news-45f8a0ccd4",
@@ -872,6 +1370,24 @@
       "lng": 140.872874
     },
     {
+      "id": "news-fb80463bfd",
+      "category": "gourmet",
+      "type": "ramen",
+      "typeLabel": "ラーメン",
+      "typeIcon": "🍜",
+      "title": "＜画像5 / 6＞東京で人気のつけ麺店「つけ麺 和」が仙台でも大躍進！",
+      "summary": "",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00MnhXMmdSMmtYTUNmMnhyT2FlT1NmVFJKT05RbHJZNTRLZWJ3XzJBanZEcmk1T2w2eTAxWTdFT0cwQXNZNFM5Z0gxOWpGTi0zM1M4TERLaGF4Z2JGWVhucUhIUUdOclhjeWVTd1VR?oc=5",
+      "published": "2026-12-26T13:14+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.266468,
+      "lng": 140.870943
+    },
+    {
       "id": "news-7c676becdc",
       "category": "news",
       "type": "",
@@ -886,11 +1402,11 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.267651,
-      "lng": 140.86816
+      "lat": 38.268674,
+      "lng": 140.86687
     },
     {
-      "id": "news-c21d8eea4f",
+      "id": "news-95b6e8c128",
       "category": "news",
       "type": "",
       "typeLabel": "",
@@ -898,17 +1414,17 @@
       "title": "森高千里、仙台公演で老舗のずんだ餅・牛たん弁当など名物大集合⇨雪のケヤキ並木にも「綺麗で感動しました〜」",
       "summary": "",
       "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BR2FyeHZDMG80Z0EzLXdTVWR1aENWdU5ROTNBYXVBbzlLcnk3cTFMendJcTF2U2YyZkZ1cXd3aXlNZ014VW5yMTdQeWdlZFl2d2FQdnd4MXFmeXF0UG94b0pwdGVGWExXaEZRenREdFJjNDhkU1hwR1paaXpBZjQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdEt4eTV6UmNMUVpCQ21kVkNuUkJFTmx0X1lBMV9FUzdDUXVSeElxWng0bjdZWXVGQ3dpTFJWOWdXbmF3QUxiNmQzV0ZZUG5CV2tOeVVzU1RSRVFtT044TV9kQ2dsb2JYcHFtLW1iVlFLTDBneE5aQ01YS3N5SnJlQmoxb1MyaFRxSFdVRzV3?oc=5",
       "published": "2026-12-26T11:50+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.269396,
-      "lng": 140.869997
+      "lat": 38.269296,
+      "lng": 140.871813
     },
     {
-      "id": "news-8d38189169",
+      "id": "news-69f3904e5a",
       "category": "news",
       "type": "",
       "typeLabel": "",
@@ -916,14 +1432,50 @@
       "title": "【経費の詳細も】郡和子仙台市長の米国出張 旅費730万円・セミナー開催費500万円 内訳を公表",
       "summary": "",
       "source": "TBS NEWS DIG",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iMjBLdnlPZVR1SVprWGRtTVdMc2gyc0VDVUxkakF0T0lsUU5GR19QLWdMVXMtcFVXLXgtcjFDSmcyNUJ5R3hPMHFNbDlQZlpYQXM1N3RHWmk5UjZjSGV2ZG10R1VOWmc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UWlc3MFZjSTZzZWtCenFCcU9na3Y0VHBUSHV2eUstcjJibXNMRkNOZ2h1TlctYWpMT3pFYzRORVNlalhVTjdGU2ZnT1VsVlNRWFRGUTU2cUpQeFExOXBGR0kyRQ?oc=5",
       "published": "2026-12-26T11:39+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.266952,
-      "lng": 140.870094
+      "lat": 38.266056,
+      "lng": 140.868619
+    },
+    {
+      "id": "news-de94ef9d95",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "グランピング徹底解剖！「Glamping Spa SENDAI 杜 〜KOMOREBI〜」",
+      "summary": "グランピング徹底解剖！「Glamping Spa SENDAI 杜 〜KOMOREBI〜」(宮城県仙台市太白区)｜プライベート露天風呂付き！仙台市初のドーム型テントグランピング施設が誕生(1/2) ウォーカープラス",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56WURmZ3Nnb0p5Vk9ma0NQdXU1MEhEeWhVcmNGLWM1azJBUnZib1ZnWGlWVDBaMW9TbWxfMFp6amFzRzJKZVJjbnRXdXQ4empxMHJ4Nzl30gFbQVVfeXFMUHRMU0paUFlfekJJcTROcktJNUozeXQ1TnFsN0JjU0R6Q09hblNlWExhT1diT0Q3YUp2YzJRamxkdU16OHdZcWt5NWtveU9hOV9kTHpraWxJQTlkNA?oc=5",
+      "published": "2026-12-26T11:35+09:00",
+      "place": "太白区",
+      "placeKind": "ward",
+      "matched": "仙台市太白区",
+      "ward": "太白区",
+      "lat": 38.223988,
+      "lng": 140.877524
+    },
+    {
+      "id": "news-b65a531a59",
+      "category": "gourmet",
+      "type": "ramen",
+      "typeLabel": "ラーメン",
+      "typeIcon": "🍜",
+      "title": "明星食品 仙台辛味噌ラーメン（ユーザー登録）クチコミ1件・評価4.0/7点",
+      "summary": "",
+      "source": "もぐナビ",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zSmZnZWNFNFZsQ21JSjAzS25xaW40Z2FSSFBKNV9zT2Y4eFIweEs4WTczNGRSQno1ZDlTSmE3YVdXWmtRbkFhbWZB?oc=5",
+      "published": "2026-12-26T11:14+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.270283,
+      "lng": 140.868276
     },
     {
       "id": "news-04b4472c3f",
@@ -940,8 +1492,8 @@
       "placeKind": "station",
       "matched": "仙台駅",
       "ward": "青葉区",
-      "lat": 38.261199,
-      "lng": 140.881726
+      "lat": 38.261546,
+      "lng": 140.882927
     },
     {
       "id": "news-24e8b7bc93",
@@ -958,8 +1510,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.268803,
-      "lng": 140.867875
+      "lat": 38.267297,
+      "lng": 140.872113
     },
     {
       "id": "news-332a83cd39",
@@ -976,8 +1528,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.268647,
-      "lng": 140.871212
+      "lat": 38.267394,
+      "lng": 140.866704
     },
     {
       "id": "news-2a2cb09cff",
@@ -994,8 +1546,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.266851,
-      "lng": 140.868499
+      "lat": 38.270345,
+      "lng": 140.870846
     },
     {
       "id": "news-cd924bff20",
@@ -1012,8 +1564,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.269785,
-      "lng": 140.869031
+      "lat": 38.265817,
+      "lng": 140.870233
     },
     {
       "id": "news-ce717a15e9",
@@ -1030,8 +1582,26 @@
       "placeKind": "station",
       "matched": "仙台駅",
       "ward": "青葉区",
-      "lat": 38.260064,
-      "lng": 140.883699
+      "lat": 38.259102,
+      "lng": 140.883024
+    },
+    {
+      "id": "news-8760fbcae7",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "「リブマックスリゾート泉ヶ岳温泉」、12月22日リブランドオープン",
+      "summary": "",
+      "source": "TRAICY（トライシー）",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DUUQ0RGF5eElhSmxOSzFnUHptZnVSclBZaEdNbEdFNEVCeEFRUlNrSWluOExpSnFrRWNTMXVwa0FZS1Fnc0RTVFNRdngzWGpMVldDRGRJOA?oc=5",
+      "published": "2026-12-26T07:17+09:00",
+      "place": "泉ヶ岳",
+      "placeKind": "facility",
+      "matched": "泉ヶ岳",
+      "ward": "泉区",
+      "lat": 38.41153,
+      "lng": 140.71002
     },
     {
       "id": "news-ea9b5ef5aa",
@@ -1048,8 +1618,8 @@
       "placeKind": "facility",
       "matched": "勾当台公園",
       "ward": "青葉区",
-      "lat": 38.26678,
-      "lng": 140.87112
+      "lat": 38.266448,
+      "lng": 140.871494
     },
     {
       "id": "news-626204bdb2",
@@ -1066,8 +1636,8 @@
       "placeKind": "facility",
       "matched": "国分町",
       "ward": "青葉区",
-      "lat": 38.264999,
-      "lng": 140.867986
+      "lat": 38.263864,
+      "lng": 140.869959
     },
     {
       "id": "news-5b42da8590",
@@ -1084,8 +1654,8 @@
       "placeKind": "facility",
       "matched": "国分町",
       "ward": "青葉区",
-      "lat": 38.263864,
-      "lng": 140.869959
+      "lat": 38.263601,
+      "lng": 140.86735
     },
     {
       "id": "news-29351b93e6",
@@ -1102,8 +1672,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.267232,
-      "lng": 140.871154
+      "lat": 38.269555,
+      "lng": 140.866868
     },
     {
       "id": "news-9259e1d770",
@@ -1120,8 +1690,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.267976,
-      "lng": 140.867334
+      "lat": 38.268631,
+      "lng": 140.872546
     },
     {
       "id": "news-09f2bcd120",
@@ -1138,8 +1708,26 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.269576,
-      "lng": 140.870887
+      "lat": 38.266156,
+      "lng": 140.867513
+    },
+    {
+      "id": "news-48ecf0bd37",
+      "category": "otaku",
+      "type": "cosplay",
+      "typeLabel": "コスプレ・同人",
+      "typeIcon": "",
+      "title": "＜画像5 / 11＞「仙台コスプレ復興発信使」、アジア4か国代表は美形ぞろい",
+      "summary": "",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LNDVVTUlUZG5EaHY0dmZjMzBrYWxsbmx5ZmdQM3Q0TGcxZk1Pc2k2Y2NGRE5MWjMwWVcyOWhQdm5TN3M4MWVibmFkdExON1ZZTFVnTDRJNlBvQXlDNURzVjhzRU9SYW9k?oc=5",
+      "published": "2026-12-25T22:41+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.270815,
+      "lng": 140.869193
     },
     {
       "id": "news-63f9013cfa",
@@ -1156,8 +1744,8 @@
       "placeKind": "ward",
       "matched": "青葉区",
       "ward": "青葉区",
-      "lat": 38.269554,
-      "lng": 140.871211
+      "lat": 38.269929,
+      "lng": 140.869786
     },
     {
       "id": "news-09e2cb9f75",
@@ -1174,8 +1762,8 @@
       "placeKind": "station",
       "matched": "仙台駅",
       "ward": "青葉区",
-      "lat": 38.259801,
-      "lng": 140.88109
+      "lat": 38.260953,
+      "lng": 140.880805
     },
     {
       "id": "news-1791f1cf1f",
@@ -1214,6 +1802,24 @@
       "lng": 140.84485
     },
     {
+      "id": "news-d13488f566",
+      "category": "gourmet",
+      "type": "buffet",
+      "typeLabel": "食べ放題",
+      "typeIcon": "🍽️",
+      "title": "業界初の海鮮食べ飲み放題2780円から。「魚野郎」が1月20日オープン",
+      "summary": "業界初の海鮮食べ飲み放題2780円から。「魚野郎」が1月20日オープン｜仙台市青葉区 au Webポータル",
+      "source": "au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yRWxTU1dweFgtYU14VXNyWEZ0bnJlNjNjVWNwTnVDVHZsNnNnTFZYR1JjWHBjM2FEQW0xVkdqT0hMMFFUVjlLMXpwcXRVeUItZi1oUFdCcWZsY0xwWnhTOEVMajhBLXROcTJ2THBR?oc=5",
+      "published": "2026-12-25T20:53+09:00",
+      "place": "青葉区",
+      "placeKind": "ward",
+      "matched": "仙台市青葉区",
+      "ward": "青葉区",
+      "lat": 38.268794,
+      "lng": 140.871759
+    },
+    {
       "id": "news-c4c973e99b",
       "category": "reviews",
       "type": "transport",
@@ -1228,8 +1834,8 @@
       "placeKind": "station",
       "matched": "仙台駅",
       "ward": "青葉区",
-      "lat": 38.261546,
-      "lng": 140.882927
+      "lat": 38.260797,
+      "lng": 140.884142
     },
     {
       "id": "news-7f86ded9b2",
@@ -1246,8 +1852,8 @@
       "placeKind": "station",
       "matched": "仙台駅",
       "ward": "青葉区",
-      "lat": 38.259102,
-      "lng": 140.883024
+      "lat": 38.259001,
+      "lng": 140.881429
     },
     {
       "id": "news-630d95c874",
@@ -1264,8 +1870,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.266346,
-      "lng": 140.869554
+      "lat": 38.266392,
+      "lng": 140.871864
     },
     {
       "id": "news-e44922caac",
@@ -1282,8 +1888,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.269553,
-      "lng": 140.867803
+      "lat": 38.268213,
+      "lng": 140.866139
     },
     {
       "id": "news-63d46a31c5",
@@ -1302,6 +1908,24 @@
       "ward": "宮城野区",
       "lat": 38.26619,
       "lng": 140.90991
+    },
+    {
+      "id": "news-4d3117830d",
+      "category": "gourmet",
+      "type": "ramen",
+      "typeLabel": "ラーメン",
+      "typeIcon": "🍜",
+      "title": "辛くなくても美味しいかも 仙台辛味噌ラーメン セブンイレブン新作本音レビュー（セブンイレブンに魂を売った男） - エキスパート",
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0xCejc4V2ZFMjJuU0tJTHFDZzRZVy10enBHUEpwdzFOTmNuTkFKM3RCaDB5LWlVbFhLUGR5QUhDWExpU2tZYTZ1SjJtUjA3eGlHZkg3cURKWXl0RGpRSDJTNUpwS1Yyd0pGOEdrVFFCWTVSM0lYeXZwaUc5WThvNlpGZUl6VE5l?oc=5",
+      "published": "2026-12-25T19:01+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.270039,
+      "lng": 140.871953
     },
     {
       "id": "news-3007e31211",
@@ -1336,8 +1960,8 @@
       "placeKind": "facility",
       "matched": "国分町",
       "ward": "青葉区",
-      "lat": 38.263601,
-      "lng": 140.86735
+      "lat": 38.265346,
+      "lng": 140.869187
     },
     {
       "id": "news-5a384c8472",
@@ -1354,8 +1978,26 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.26811,
-      "lng": 140.87187
+      "lat": 38.265438,
+      "lng": 140.869146
+    },
+    {
+      "id": "news-b819ddec31",
+      "category": "otaku",
+      "type": "anime",
+      "typeLabel": "アニメ・漫画",
+      "typeIcon": "",
+      "title": "AIが来庁者を案内 床面に光のアニメ投影 仙台・泉区役所の新庁舎で見学会",
+      "summary": "",
+      "source": "河北新報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OZ2tDT29SZ1laVVJTYUxvc1MtTmtNOGllalkxR0FKLV9JMUhnV1Z5bHJ4WDJmOFc0c2NxeHFtNkZiQzJvVDRadE90dlB6WldfUndwRThhME9nQlk?oc=5",
+      "published": "2026-12-25T18:10+09:00",
+      "place": "泉区",
+      "placeKind": "ward",
+      "matched": "泉区",
+      "ward": "泉区",
+      "lat": 38.325384,
+      "lng": 140.881127
     },
     {
       "id": "news-d16394f439",
@@ -1372,8 +2014,26 @@
       "placeKind": "facility",
       "matched": "国分町",
       "ward": "青葉区",
-      "lat": 38.265346,
-      "lng": 140.869187
+      "lat": 38.262902,
+      "lng": 140.869284
+    },
+    {
+      "id": "news-fb4bf3d0d0",
+      "category": "gourmet",
+      "type": "ramen",
+      "typeLabel": "ラーメン",
+      "typeIcon": "🍜",
+      "title": "ハマー 【仙台市ラーメンマップ】 (@hamavelily) on X",
+      "summary": "",
+      "source": "Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBBZ29zZVVCV0ZYQmsxWDJjb3ZJNDhmNDZCU1l4NXJHRnBvaTdmTXUyTF9odlItWnlvS1VJ?oc=5",
+      "published": "2026-12-25T16:39+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.270438,
+      "lng": 140.86737
     },
     {
       "id": "news-d610c3d56e",
@@ -1390,8 +2050,26 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.26691,
-      "lng": 140.86756
+      "lat": 38.267691,
+      "lng": 140.872904
+    },
+    {
+      "id": "news-782ae93f43",
+      "category": "gourmet",
+      "type": "ramen",
+      "typeLabel": "ラーメン",
+      "typeIcon": "🍜",
+      "title": "【宮城・仙台】正統派なのにクセになる味！一週間に一度は食べたくなる技アリ中華そば",
+      "summary": "",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPY284M2MtV0x1X0FMZW8wSVI0SGQ5d0FsYW13OG1tSHNTOV9Nd0NOTzNIUDBLeUd2TTFxaUdMMERYX29tQWN5UUZuS0M5akNRVmVQZmZsYTlfX1FCcW5xbnF5VmpiZ9IBa0FVX3lxTE5sUjZXYllKUVdsM0J1a3FEdm1qd2NvVTRLcnQ2N1NCOGJfVE16YXByX1J2SFFaUnJwd0dnOXBsNXdPMS1hRWxUcm5OZ1pkTFp0WDVSLUdCc19XQ1NpODhtQ1lDWEwzRllCWDZr?oc=5",
+      "published": "2026-12-25T16:19+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.266665,
+      "lng": 140.866461
     },
     {
       "id": "news-968100f0d9",
@@ -1408,8 +2086,8 @@
       "placeKind": "area",
       "matched": "長町",
       "ward": "太白区",
-      "lat": 38.228668,
-      "lng": 140.886374
+      "lat": 38.229056,
+      "lng": 140.88522
     },
     {
       "id": "news-b906b1c754",
@@ -1426,8 +2104,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.270244,
-      "lng": 140.869798
+      "lat": 38.271013,
+      "lng": 140.870408
     },
     {
       "id": "news-990884803e",
@@ -1444,8 +2122,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.266468,
-      "lng": 140.870943
+      "lat": 38.265575,
+      "lng": 140.871118
     },
     {
       "id": "news-2d612761a4",
@@ -1462,8 +2140,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.268674,
-      "lng": 140.86687
+      "lat": 38.269237,
+      "lng": 140.866017
     },
     {
       "id": "news-31d407987e",
@@ -1480,8 +2158,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.269296,
-      "lng": 140.871813
+      "lat": 38.269339,
+      "lng": 140.872899
     },
     {
       "id": "news-3853c6504f",
@@ -1498,8 +2176,8 @@
       "placeKind": "facility",
       "matched": "勾当台公園",
       "ward": "青葉区",
-      "lat": 38.266448,
-      "lng": 140.871494
+      "lat": 38.266836,
+      "lng": 140.87034
     },
     {
       "id": "news-ee1cac7c14",
@@ -1516,8 +2194,98 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.266056,
-      "lng": 140.868619
+      "lat": 38.265442,
+      "lng": 140.867853
+    },
+    {
+      "id": "news-e65f6188ef",
+      "category": "crime",
+      "type": "suspicious",
+      "typeLabel": "不審者・声かけ",
+      "typeIcon": "",
+      "title": "（宮城）仙台市宮城野区新田１丁目で声かけ　１２月２４日",
+      "summary": "（宮城）仙台市宮城野区新田１丁目で声かけ １２月２４日 ｄメニューニュース",
+      "source": "ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQREFuWW1iOXFSZElsV29jVVp3d1NibXlJelVFbWFXSTNHSm1scm8zVTVrYUEtRU1sd0V6eWFqdnZMTDVid1JOeGxxdC0xRHRGSm16QlFJbFFPTk5jbVhhU1NYbEJQMHVHY0UxdGxJeEdiVGRBMHVtbTdTZVhfZW11bnFvSENTSEUzXzFXRHJLd2lCeG9LWUpUN1o0VV_SAaIBQVVfeXFMTjFTdVNnZ0huUmhZVVdoREk5NVB6LWFCenFqaDRsYlFOU1BhWVpoWFJjeDNabEVXQ2lNUUFueHpnS1gwRk0wbzFGOXVCa2x1c3pJM0N4R3M1S3VoRDJtbnFMNW9MSlpVdEdpOTJVcHcxcGRUOEl2NF9GX1hNUlZmMkY1YjZUSzBrMlpnQl9KeWFBbFdMaC1WTndUSlFnVEZkSUJ3?oc=5",
+      "published": "2026-12-25T14:43+09:00",
+      "place": "宮城野区",
+      "placeKind": "ward",
+      "matched": "仙台市宮城野区",
+      "ward": "宮城野区",
+      "lat": 38.265858,
+      "lng": 140.910284
+    },
+    {
+      "id": "news-b6ade46eb2",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "「東北MONO WEB SHOP」が仙台駅で新春催事！鉄道グッズ販売＆2027年「未」干支柄の赤べこ絵付け体験を開催します！！",
+      "summary": "",
+      "source": "アニメ！アニメ！",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xbkFORzVQcDFUQ1lRc2pwcXI3QllsQnZkSnM0bklRbURXTEZoRWgtc244X1dhSkhpdmQ0X0x2b2cySkYxUlk5MEpsSGJFNHlPQVlYRGwwUHVvaXlZa2htR1NrYVFpbEhmbEE?oc=5",
+      "published": "2026-12-25T14:16+09:00",
+      "place": "仙台駅",
+      "placeKind": "station",
+      "matched": "仙台駅",
+      "ward": "青葉区",
+      "lat": 38.261935,
+      "lng": 140.881961
+    },
+    {
+      "id": "news-57d97e0de5",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "一番町に12月24日オープンしたお店があるみたい。",
+      "summary": "",
+      "source": "Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5rby13T1JEQjctY2Rfd0pRQm9Kc2xhdGU2WDNKQWlkVEtjOTRXSkRrbVJ3SkJaVmM3dDB3?oc=5",
+      "published": "2026-12-25T13:58+09:00",
+      "place": "一番町",
+      "placeKind": "area",
+      "matched": "一番町",
+      "ward": "青葉区",
+      "lat": 38.260456,
+      "lng": 140.87172
+    },
+    {
+      "id": "news-73fcf6987f",
+      "category": "gourmet",
+      "type": "other",
+      "typeLabel": "その他のグルメ",
+      "typeIcon": "🍴",
+      "title": "ローソン「からあげクン 牛たん炭焼利久監修 牛たんしお味」",
+      "summary": "ローソン「からあげクン 牛たん炭焼利久監修 牛たんしお味」｜そぼろ入りで仙台の名物グルメを再現 ライブドアニュース",
+      "source": "ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZM05jVVp5ZjZTX0lqczYxS0E4OWdJYllWOVNCYWNOMEJoUHVEMHBzNEFiaXkwTXp4dEF2d0I4VjlwV2Y4Sm9QS2prQXZ5TEhvZm1aOWJuMFVLNHYtNTlF?oc=5",
+      "published": "2026-12-25T13:42+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.271148,
+      "lng": 140.868341
+    },
+    {
+      "id": "news-b64b9529a7",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "画像6 / 6＞【宮城・仙台】長時間煮込んだ味わい深さに感動！味噌だれと豚骨スープのレボリューション",
+      "summary": "",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmQjkyMjhfdDVqa0d5VlI4N3FHY3ZUUWtjSk1BQnZFYkYwWWNoVUFLZWd5Wk9IakJ2bTRVSFRia2NyckllN0JQUW53cnVxMHkwX0xJNEg1cWlncEZnZHlDdjV3Vlc4ZU5fTzJOM1hDU0h0WVUxTUd6TlRrUQ?oc=5",
+      "published": "2026-12-25T13:40+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.266624,
+      "lng": 140.872769
     },
     {
       "id": "news-8a888d7f1a",
@@ -1534,8 +2302,44 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.270283,
-      "lng": 140.868276
+      "lat": 38.267538,
+      "lng": 140.865672
+    },
+    {
+      "id": "news-ca5c5ca3bf",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "南海部品仙台店で「ゆく年くる年ウルトラ大感謝セール」！12月26日からバイク用品がお買い得に！",
+      "summary": "",
+      "source": "Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1oQ01WaS1zM0NTR2xmbkE3Y2ZIYnd5YktwMUVLTmpwYmt4akhnYUFSeWZJMG16NkhTaFBz?oc=5",
+      "published": "2026-12-25T13:01+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.270794,
+      "lng": 140.871726
+    },
+    {
+      "id": "news-53f97fcef0",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "【仙台】当たれば食事代や飲み代が最大で全額無料に！「仙台みらいん横丁」で会計5,500円以上を対象に「おごりますキャンペーン」開催",
+      "summary": "",
+      "source": "valuepress",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aTjhlQTBkek13Z3hVbVBSRnlJSkNPU3prdExPOS1RVGZpQ1FYc3A3SUl0eXdoRE9BQk9GZXBZV05YaW9HdHNGMXhRZ05vb1hXWU40SDd0bFBHOVU?oc=5",
+      "published": "2026-12-25T13:00+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.265011,
+      "lng": 140.869949
     },
     {
       "id": "news-fabf43426d",
@@ -1552,8 +2356,26 @@
       "placeKind": "ward",
       "matched": "仙台市宮城野区",
       "ward": "宮城野区",
-      "lat": 38.265858,
-      "lng": 140.910284
+      "lat": 38.266246,
+      "lng": 140.90913
+    },
+    {
+      "id": "news-8568a3341e",
+      "category": "news",
+      "type": "",
+      "typeLabel": "",
+      "typeIcon": "",
+      "title": "【更新】仙台で今季初の積雪1センチ観測 雪が吹き付けるホワイトクリスマスに",
+      "summary": "",
+      "source": "河北新報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01aXFXX3N1OEdpdXRqeTRTT3FjQV9UTWhNcXdoa01vMGl0RDJyVHN6b0ZIekkyNlRkVUFwVXBsVWh1T1FBWXhPZko1OWR3QmsxT2FJRjVBTXFHRXM?oc=5",
+      "published": "2026-12-25T12:38+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.270303,
+      "lng": 140.86642
     },
     {
       "id": "news-92a449d75a",
@@ -1570,80 +2392,26 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.267297,
-      "lng": 140.872113
+      "lat": 38.26832,
+      "lng": 140.873487
     },
     {
-      "id": "news-49311cf163",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "【速報】車同士が出合い頭に衝突 うち１台が横転 ６０代女性が胸の痛みを訴え病院に搬送",
-      "summary": "【速報】車同士が出合い頭に衝突 うち１台が横転 ６０代女性が胸の痛みを訴え病院に搬送（仙台放送） Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11bUU2clhiMWc5QmhZUHh2RHI3a0JYMjBHNG94em5GTGVvQVRvZWdtbzBVZEVPNTBpYzdBaHFOUC1CV1EzTGhYMmkzOTdxTVpCNlY4STZmODg3REZYN0pJNGh5TXhyaEJETlg1NTF0bmJwTmxRYzVMa1ZPZVFiOVU?oc=5",
-      "published": "2026-12-25T11:18+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 38.267394,
-      "lng": 140.866704
-    },
-    {
-      "id": "news-f72bb2b6df",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "仙台ずんだシェイク🟢しばき隊＆遠征カウンター (@DoZPXs2hqfDp4xy) on X",
+      "id": "news-4f28f8bb08",
+      "category": "gourmet",
+      "type": "buffet",
+      "typeLabel": "食べ放題",
+      "typeIcon": "🍽️",
+      "title": "広瀬川の渓流美＆館内アクティビティで子どもも大満足！豪華バイキングと名湯を満喫できる仙台のおすすめ宿【宮城・作並】",
       "summary": "",
-      "source": "Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ER0NzaTNwNFp3VmVKdVJ3ZjJ3Z015VUxPb01Vb21mX0pKdktRenNFS0FSWExwQmNPNDEw?oc=5",
-      "published": "2026-12-25T11:11+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 38.270345,
-      "lng": 140.870846
-    },
-    {
-      "id": "news-f04b9e67c0",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "【仙台市若林区】ちびっこに大人気のバネ人間がやってくる！2027年1月17日（日）BOOM TOHOKU仙台港で「運動教室×バネ教室」が開催されます。",
-      "summary": "",
-      "source": "ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZjdNdUVxSlpfZ0Q2d2FjNUkwTTNRZVk2UDZrUXNnREJJa1lEeEhCWnBJR29wNmxONFJDemdHVTM0a1EtN09FZUtSQWV3VFROSFNFWC1lT2thQjlKQzdaa2lYQ0czbW1Db2FkN1JIS2lPeW51SGJSM0Fyc1p2YW9aeTJhTURDTVpfekHSAY8BQVVfeXFMT0EwdGVKbWtMbS1sM1lHZEpVdFNOSlB5VXcycDQyd1d3R3N1LWpoeU9rd3p1Z2JSeHdXMWpseG9lcmIyejlSazNFWm9CTjZmSzBqc2VmNTFMSnRYVU5ZbWhLQXkzYjB3WnlRYVdYa1hoN1RwYXk4YWRKc3BLWkpMSHpmMXJTdlFLcUp3RVd0SGM?oc=5",
-      "published": "2026-12-25T11:01+09:00",
-      "place": "仙台港",
-      "placeKind": "area",
-      "matched": "仙台港",
-      "ward": "宮城野区",
-      "lat": 38.2694,
-      "lng": 141.005
-    },
-    {
-      "id": "news-57f382b3b9",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "新春の歌会始、仙台市の13歳が預選者に 「誇りと自信持って参加」",
-      "summary": "新春の歌会始、仙台市の13歳が預選者に 「誇りと自信持って参加」 (朝日新聞) Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUzUxUEVNUVdwb09xcXlyb0NWUkNyU3dGTmdNUEE3ZWF0U1JoX0hSQ2lwXzdIVTlyeDQxcGFJYTNLZUFJaFp0Wjh2c204UVhTN2xpczEtYVlkcldtY1BvYWI1cDlibFIxRVFySGVvTWhfMGpyRFppS1ozTWF0SE9Pd0h4XzI0dTItVWNSSUl3?oc=5",
-      "published": "2026-12-25T10:20+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 38.265817,
-      "lng": 140.870233
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jVTFDMFF1Q2daWFI4bWRjc1pRX1JTNUtXSG9meWdqZUZvR2FyWjM5R3o1TDk1MWRKTUhLTjA5WFhGUFNlc18wTEdhOExYTXVQUmhVYVpn?oc=5",
+      "published": "2026-12-25T09:25+09:00",
+      "place": "広瀬川",
+      "placeKind": "facility",
+      "matched": "広瀬川",
+      "ward": "青葉区",
+      "lat": 38.25817,
+      "lng": 140.86008
     },
     {
       "id": "news-5f9c02adcd",
@@ -1660,8 +2428,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.269555,
-      "lng": 140.866868
+      "lat": 38.265878,
+      "lng": 140.866563
     },
     {
       "id": "news-8c472e810b",
@@ -1678,116 +2446,26 @@
       "placeKind": "station",
       "matched": "仙台駅",
       "ward": "青葉区",
-      "lat": 38.260953,
-      "lng": 140.880805
+      "lat": 38.259382,
+      "lng": 140.884084
     },
     {
-      "id": "news-e48d7eceb8",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
+      "id": "news-8508671a9b",
+      "category": "otaku",
+      "type": "vtuber",
+      "typeLabel": "VTuber・声優・アイドル",
       "typeIcon": "",
-      "title": "【若林区】杜の市場で『新春初売り市』を、2027年1月2-3日に開催！",
+      "title": "【10/30（木）19：30～20：30頃 UST＆ニコ生で生配信！】大阪・ミナミのTSUTAYA EBISUBASHIを拠点したアイドルグループが誕生！仙台からDorothy Little Happyもやって来た！",
       "summary": "",
-      "source": "Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE90OHgyQjNIS0lUanVrSGlaV2dKYW81RXFIVlRjcC1zdzJVdnZ0LWNLQ2lfLVpVREVKMGc0?oc=5",
-      "published": "2026-12-25T07:04+09:00",
-      "place": "若林区",
-      "placeKind": "ward",
-      "matched": "若林区",
-      "ward": "若林区",
-      "lat": 38.243808,
-      "lng": 140.901194
-    },
-    {
-      "id": "news-6e34484a71",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "【青葉区】仙台ファーストタワーの階段にクリスマスツリーが点灯していました。",
-      "summary": "",
-      "source": "河北新報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KaXB5bXprb3lCUEg1anphcWE0YWNVSVJpTzhMU05EcmtvZjRfMXQ1MGQ0dnpZQl9WOWF6b3diWkdQSjVtZDRBekJlNmxKRW9kSG45NHpUMUc1Zmpta0QxUF9B?oc=5",
-      "published": "2026-12-25T07:04+09:00",
-      "place": "青葉区",
-      "placeKind": "ward",
-      "matched": "青葉区",
-      "ward": "青葉区",
-      "lat": 38.268194,
-      "lng": 140.870257
-    },
-    {
-      "id": "news-6f00ce0b88",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "【青葉区】『POEM Christmas Special Live 2026』を、12月25日に開催！",
-      "summary": "",
-      "source": "Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE15SzF1aVIwU1JrT2ZWcnFlZmszNHNTc29lVE9rOWp1N0FlYXNFUURnX1AtZW9NNno2TnU0?oc=5",
-      "published": "2026-12-25T07:03+09:00",
-      "place": "青葉区",
-      "placeKind": "ward",
-      "matched": "青葉区",
-      "ward": "青葉区",
-      "lat": 38.269929,
-      "lng": 140.869786
-    },
-    {
-      "id": "news-65baf431bb",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "【名取市】仙台89ERSのパブリックビューイングを、2026年12月26日に開催！",
-      "summary": "",
-      "source": "Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1jUjZ3c3o5clVYQkdQM3BzZDgxN29PUGVUeGNIMlBjb2UzMGpsSm1nMWxhbWJXSlp1eHdZ?oc=5",
-      "published": "2026-12-25T07:00+09:00",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lUUhNa1Y5X0prRzF1NkxpSXFnbzIzeXJUZm90SkQ5blBGc0U4NDk4S08xVlZienMyelEwMjJIN3ZJWFIyd1Y0VTZXZldBXzdsQWl30gFYQVVfeXFMUFpHbG5rYUpMc1hfUnM4VG5JSGozUGhuUkxWelBEMnl1OW5SZ1VUWG43SEY2ZkZGSUZ5dURMZTVTUnF4Tk04cDlGZlo1NzB0WWtFX2FYaFFhcQ?oc=5",
+      "published": "2026-12-25T08:06+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.268631,
-      "lng": 140.872546
-    },
-    {
-      "id": "news-a7978d3afa",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "【青葉区】一番町のタワービル裏の『バル』が、2027年1月中旬を目処に閉店に。",
-      "summary": "",
-      "source": "Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FeThQUS00NFlKbWI5UUtSeV9MMS1GaDdnV3hCSzkyUGFJclNmTHVMaHVrTTByUWozY29B?oc=5",
-      "published": "2026-12-25T06:58+09:00",
-      "place": "一番町",
-      "placeKind": "area",
-      "matched": "一番町",
-      "ward": "青葉区",
-      "lat": 38.260456,
-      "lng": 140.87172
-    },
-    {
-      "id": "news-531d8a1aaa",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "【仙台、母親の遺体を自宅に放置した疑いで60歳男を逮捕】 仙台市太白区に住む60歳の無職の男が、同居する80代の母親の…",
-      "summary": "【仙台、母親の遺体を自宅に放置した疑いで60歳男を逮捕】 仙台市太白区に住む60歳の無職の男が、同居する80代の母親の遺体を自宅に放置した疑いで逮捕された。 訪問介護職員からの通報で発覚。男は容疑を認めており、警察は詳しい経緯を調べている。 #news #breakingnews #ニュース #宮城県 #仙台市 #死体遺棄 #逮捕",
-      "source": "Bluesky「仙台市」",
-      "url": "https://bsky.app/profile/uruuruchan.bsky.social/post/3n5h37jlw5c2b",
-      "published": "2026-12-25T06:57+09:00",
-      "place": "太白区",
-      "placeKind": "ward",
-      "matched": "仙台市太白区",
-      "ward": "太白区",
-      "lat": 38.224376,
-      "lng": 140.87637
+      "lat": 38.271533,
+      "lng": 140.869669
     },
     {
       "id": "news-1d0f0c20a9",
@@ -1804,26 +2482,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.266156,
-      "lng": 140.867513
-    },
-    {
-      "id": "news-f076085eb1",
-      "category": "crime",
-      "type": "violent",
-      "typeLabel": "暴力・凶悪事件",
-      "typeIcon": "",
-      "title": "逮捕の４人は仙台の中高生 愛知・小牧で強盗関与疑い",
-      "summary": "",
-      "source": "山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ3A1TGZBc3VLcG1zUEpMRWl5SGpPODJ5b0Y0MU1FRW1FaE4zX0JiSDFiYk1FSzltdm1QRXQ0V29xekZYQ3VoQnBGc0lqNmplMXNNaURmSW93dDRXX0tnMmFYeVkyVnNJTGNUbzBNR2JKWXNlY09yTFJXSGlMTFpKSGhkd3dXeXF2dkE?oc=5",
-      "published": "2026-12-25T03:50+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 38.270815,
-      "lng": 140.869193
+      "lat": 38.265604,
+      "lng": 140.872099
     },
     {
       "id": "news-d39f5b3fc3",
@@ -1833,87 +2493,15 @@
       "typeIcon": "🍴",
       "title": "深夜にはまだたくさんいますから。 国分町の客引きは合法ですか？と思うくらい行政は無関心で。 師走になり、逮捕者が多数出…",
       "summary": "深夜にはまだたくさんいますから。 国分町の客引きは合法ですか？と思うくらい行政は無関心で。 師走になり、逮捕者が多数出てもおかしくないのですが、報道は皆無です。 通りの人が少なくなり、見込み客が減れば、しつこくつきまとい、餌食となった人の１回の被害額は増えるでしょう。 特に多い国分町通りは避けて、目的の店を目指してください。 「５０万円になります」繁華街飲食店のぼったくりに注意 被害者が語る(khb東日本放送) #Yahooニュース",
-      "source": "Bluesky「仙台市」",
+      "source": "Bluesky「国分町」",
       "url": "https://bsky.app/profile/bar3103.bsky.social/post/3n5gq4nxyw22l",
       "published": "2026-12-25T03:38+09:00",
       "place": "国分町",
       "placeKind": "facility",
       "matched": "国分町",
       "ward": "青葉区",
-      "lat": 38.262902,
-      "lng": 140.869284
-    },
-    {
-      "id": "news-b4bb9bbcbd",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "新春「歌会始」入選者 仙台市の中学生ら10人が選ばれる",
-      "summary": "",
-      "source": "NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OQUFrVHhzUk95MGtud3RmWVphMDh4UWpnZ255bTlUaW9ESEhzamxuV2dHQnRxUm5iUWF5R01tZ0YwQlR3RUxsVkhSWmZWcDlONFBKRzJjWXdXZGZYODdR?oc=5",
-      "published": "2026-12-25T00:24+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 38.266392,
-      "lng": 140.871864
-    },
-    {
-      "id": "news-97a1184188",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "泉区役所の窓口が新庁舎へ移転します",
-      "summary": "",
-      "source": "仙台市公式ホームページ",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VRUhOMnM0TUpaZkg4WEFqbTV6SjZxLWQ1MzhCemZQNDRlbU1HSzRyUkY1RXYycnpoSzN1YVR1My1IMWs2bU5oRFZGWFdGZGVFempxLVFXYmY0QTNCM1UxTng0bjQ?oc=5",
-      "published": "2026-12-25T00:23+09:00",
-      "place": "泉区",
-      "placeKind": "ward",
-      "matched": "泉区",
-      "ward": "泉区",
-      "lat": 38.326326,
-      "lng": 140.88054
-    },
-    {
-      "id": "news-c181e54497",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "１月の「歌会始の儀」、入選者１０人を発表…最年少は仙台市の女子中学生",
-      "summary": "",
-      "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNkxiMDd4SEE0SWc4N2c3WWl6VGJJOEJ4aV83N1dyYjhFdEFTenhpcGUtclRTQU53bjNHVVBQWklrbko0OTFhelVEZGpsQlZVaF9BZy1faDJ6eUluaGRYZHd2WWpxcms?oc=5",
-      "published": "2026-12-25T00:00+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 38.268213,
-      "lng": 140.866139
-    },
-    {
-      "id": "news-e41f2a757b",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "（宮城）仙台市太白区鹿野２丁目で刃物所持の疑い　１２月２４日",
-      "summary": "（宮城）仙台市太白区鹿野２丁目で刃物所持の疑い １２月２４日 ｄメニューニュース",
-      "source": "ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVFuMzBNbnhSRndCNm1iNWdXWGdyaWJEVGVSNFRtTlhBb3RFR0tCdXZoU2ZtZlRDalpab1pqQVp5dk1faXNsTFRjQUFRQWRqOV84bXkteXJYZ0MzX0xXTXU1M2lFY1BNR0thTXlPX05KbEtQQ2trc2tObHFZYnV4Y2hNLTYyM1BrdlhVOHpSNUdnREExRmZoTkZsZk_SAaIBQVVfeXFMUHRVZmJsZlozSlBhYllqNHdhRW12bjZ3VnZYWS1NRlVDcEhTeGZuakJzbl9pQ085ME5SeHJkNHFjTGZpekljSDJtcTYtMXoyOG9RYkNYOElxMElwWENlQzhtRnUyQk9BcVl0UWVlMFNGZjJ3alhSTDNlZnN6MmNETnBNbm0xTi1MdDl1MEpMMDBIbjZlVkM4S24wcEVoMWxETFB3?oc=5",
-      "published": "2026-12-24T23:51+09:00",
-      "place": "太白区",
-      "placeKind": "ward",
-      "matched": "仙台市太白区",
-      "ward": "太白区",
-      "lat": 38.224794,
-      "lng": 140.877911
+      "lat": 38.264753,
+      "lng": 140.867065
     },
     {
       "id": "news-05759f8c47",
@@ -1930,80 +2518,26 @@
       "placeKind": "station",
       "matched": "仙台駅",
       "ward": "青葉区",
-      "lat": 38.260797,
-      "lng": 140.884142
+      "lat": 38.260126,
+      "lng": 140.880264
     },
     {
-      "id": "news-ba96c283e1",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "刃物のようなものを持った男が目撃され警察が警戒強化 仙台市太白区（khb東日本放送） #Yahooニュース #khb東…",
-      "summary": "刃物のようなものを持った男が目撃され警察が警戒強化 仙台市太白区（khb東日本放送） #Yahooニュース #khb東日本放送 #仙台市太白区 x.gd/sVWX0",
-      "source": "Bluesky「太白区」",
-      "url": "https://bsky.app/profile/bblqhiegsf41695.bsky.social/post/3n5g6uifw5k2t",
-      "published": "2026-12-24T22:30+09:00",
-      "place": "太白区",
-      "placeKind": "ward",
-      "matched": "仙台市太白区",
-      "ward": "太白区",
-      "lat": 38.223434,
-      "lng": 140.876957
-    },
-    {
-      "id": "news-f7575ed64d",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "\"包丁のようなもの\"を持った男の目撃情報＜仙台市太白区＞",
-      "summary": "\"包丁のようなもの\"を持った男の目撃情報＜仙台市太白区＞（ミヤギテレビ） Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9McHVGQnNpQmlWb0didHJGVjNDRXA0aTdiZTk2ZmV1dHVvUW9qT0RUc2xIOFhkUHFKand5ZVRpdzFBdkVXWnRMU2lhMkdHNmItUzNRMWlEczliaGtzOU9hLWV2cXNQaGJfVmNDS21pWFJWM08zNjVVUDFSa28wRmM?oc=5",
-      "published": "2026-12-24T22:25+09:00",
-      "place": "太白区",
-      "placeKind": "ward",
-      "matched": "仙台市太白区",
-      "ward": "太白区",
-      "lat": 38.225169,
-      "lng": 140.876486
-    },
-    {
-      "id": "news-4e51cff3eb",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "仙台市の音楽ホールと震災メモリアル複合施設「立ち止まって市民と共に考える機会を」市民団体が計画の見直し求める要望書提出",
+      "id": "news-d43cebd7a3",
+      "category": "gourmet",
+      "type": "ramen",
+      "typeLabel": "ラーメン",
+      "typeIcon": "🍜",
+      "title": "＜画像4 / 5＞仙台のつけ麺は、この店なしには語れない。店主の夢が詰まった「つけ麺屋 しずく 夢」",
       "summary": "",
-      "source": "河北新報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Gal95T0lYeHJvcDNmSkpmRVZSN2dPZVo0c2t5N19HVXZ0Z0pkN2Q0cUNaNXdwc0MwVVFCUmg1c3RNR1doeXJ0Wl83czVmS2g3NlNZUE90dnVvbVk?oc=5",
-      "published": "2026-12-24T20:58+09:00",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44cm1ab01Ic01UdXhPT05SanAxdGZlOUJYMGlPT2lwM3pKUDRkVWpET09odldOeUNMR0llWVN0QWJDdnhDOGVBYUREV2FUUG5ZaWpVUzRGZG1zNTlUUmg1TURMRWFNb0NMdVE?oc=5",
+      "published": "2026-12-24T22:32+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.270039,
-      "lng": 140.871953
-    },
-    {
-      "id": "news-ab88f77ff8",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "【青葉区】2年ぶり。『第11回伊達祭2027』を、8月21-22日に開催されるみたい！",
-      "summary": "",
-      "source": "Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tSkxYX0RsMmJva0U2SW5TdDNlRFFCWjdXUUNSLTZiMTY5aEJNLW1HYmtvQThfN0NTSUFR?oc=5",
-      "published": "2026-12-24T20:31+09:00",
-      "place": "青葉区",
-      "placeKind": "ward",
-      "matched": "青葉区",
-      "ward": "青葉区",
-      "lat": 38.268794,
-      "lng": 140.871759
+      "lat": 38.268669,
+      "lng": 140.865321
     },
     {
       "id": "news-ac10f59d2a",
@@ -2056,8 +2590,8 @@
       "placeKind": "facility",
       "matched": "国分町",
       "ward": "青葉区",
-      "lat": 38.264753,
-      "lng": 140.867065
+      "lat": 38.264597,
+      "lng": 140.870402
     },
     {
       "id": "news-028f2d116d",
@@ -2074,116 +2608,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.265438,
-      "lng": 140.869146
-    },
-    {
-      "id": "news-bec509e713",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "「市民の意見聞き事業の再考を」仙台市が整備進める複合施設めぐり市民団体が署名提出＜宮城・仙台＞",
-      "summary": "「市民の意見聞き事業の再考を」仙台市が整備進める複合施設めぐり市民団体が署名提出＜宮城・仙台＞（ミヤギテレビ） Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1Zl94NF9oOXVZR0k0REdIN2M2cVllb1Rwd0pEeW95bVJ6R1dHUGxkUkhoSFFzUkdGU3lqRUhHeDBzN3NLaDUtZlB6QnJOZ3pNVktHS3F5QlNacHNfSElNZVE3dEhoMjQyeEhkaEtTSTFUSmxCMUNtY1RTRVBLUk0?oc=5",
-      "published": "2026-12-24T18:41+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 38.270438,
-      "lng": 140.86737
-    },
-    {
-      "id": "news-4bc96fd584",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "東北学院と仙台市が包括連携協定締結 学生の視点を市政に",
-      "summary": "",
-      "source": "河北新報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tb1VjZHVyWWU5dy0teUFHekRwcmdvM1VPbUVpci1YeGdnZ3FlV0pMNEZGd0ExWXgyRFlHN1hBQ1Y4QW9Rd2FEYXlKTm9LT2FXVjBqNkY1UTE4azQ?oc=5",
-      "published": "2026-12-24T17:54+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 38.267691,
-      "lng": 140.872904
-    },
-    {
-      "id": "news-2c2571eeca",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "仙台市立小学校のいじめ裁判 当時の校長が出廷し「継続的ないじめはなかった」と述べる",
-      "summary": "",
-      "source": "TBS NEWS DIG",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JenlQd2hETldDemIwVWNvZ2lnVjBOSXNjZ1F3NjY3WUhNVEl2aGVjRHdVVGVvbUE5cXNPYzJfcjFpdmJtNGpQMU1UM1J0UU94SmFubnNfdm5kYkFpLU50SzdJMXZlRkk?oc=5",
-      "published": "2026-12-24T17:44+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 38.266665,
-      "lng": 140.866461
-    },
-    {
-      "id": "news-0a53eb7d8c",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "フィギュア全日本選手権25日開幕 仙台市出身の千葉百音、佐藤駿が公式練習 千葉「やるべきことに集中」",
-      "summary": "",
-      "source": "河北新報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NbnZYZ0dVRWdlR3JOejZqNkdRamRGMWU0OHU3OVdGQkdBVDR3eVdOcUMxMm9wTHVhak9QZVh2cng4c3Q2VUZUSjlFZHpLeHlZYkZlUnI1b0R1SGs?oc=5",
-      "published": "2026-12-24T17:35+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 38.271013,
-      "lng": 140.870408
-    },
-    {
-      "id": "news-0f3007a173",
-      "category": "news",
-      "type": "",
-      "typeLabel": "",
-      "typeIcon": "",
-      "title": "自転車の男性と車が衝突 自転車の男性意識不明 仙台 宮城野区",
-      "summary": "",
-      "source": "NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wNnFxZmRzRFYwdk94dk9nU21CaURwakxESk84OVJkeHpTdzE5NmRTeWRHSDVrcHJ5eGJJb3ZlRzdHUVhqbDJYZEhlSTkxQk9CSVNLQkliWk53SWJjVHpz?oc=5",
-      "published": "2026-12-24T17:34+09:00",
-      "place": "宮城野区",
-      "placeKind": "ward",
-      "matched": "宮城野区",
-      "ward": "宮城野区",
-      "lat": 38.266246,
-      "lng": 140.90913
-    },
-    {
-      "id": "news-cfb9e6a868",
-      "category": "gourmet",
-      "type": "other",
-      "typeLabel": "その他のグルメ",
-      "typeIcon": "🍴",
-      "title": "仙台牛サーロイン焼きすきやきのランチセット+アニバーサリープレート",
-      "summary": "",
-      "source": "オズモール",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vdDYxczJwMGpyZTE3S01uTExUSWlMMU9DLXJnRktxdTE5aDROa3pDa0dObEFVTXUxcS1YeG9yQUlTX3I1TmRuYkhWXzdsaWlkZ2luYTU4dlhzemg5RERLaVc0bGo?oc=5",
-      "published": "2026-12-24T17:00+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 38.265575,
-      "lng": 140.871118
+      "lat": 38.270144,
+      "lng": 140.872931
     },
     {
       "id": "news-79f5ea32bd",
@@ -2200,8 +2626,26 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.269237,
-      "lng": 140.866017
+      "lat": 38.264831,
+      "lng": 140.868507
+    },
+    {
+      "id": "news-9ea6ecd3e4",
+      "category": "otaku",
+      "type": "vtuber",
+      "typeLabel": "VTuber・声優・アイドル",
+      "typeIcon": "",
+      "title": "画像2 / 3＞【連載「ポッター平井の激推しアイドル！」第22回】 仙台発のガールズユニットに恋をしよう！「Dorothy Little Happy」",
+      "summary": "",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OclBuX1NseUN0QVY1X2JqbmFGWlYweGRoLWN4OUlfYVdxZVdUdTN1MmlkMVJNaEl0NTdkWTFqdXJNRTgwVjdOdFd2YUhPM04xa0xsVmdORjFnRC1Va3kwWFVkdnZ0UEJF?oc=5",
+      "published": "2026-12-24T15:17+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.271232,
+      "lng": 140.867346
     },
     {
       "id": "news-0f183351c0",
@@ -2236,44 +2680,44 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.269339,
-      "lng": 140.872899
+      "lat": 38.267116,
+      "lng": 140.873572
     },
     {
-      "id": "news-e3ce5296df",
+      "id": "news-08c3b1430b",
       "category": "crime",
       "type": "other",
       "typeLabel": "その他の事件",
       "typeIcon": "",
-      "title": "８０代の母親の遺体を１１月下旬ごろから自宅で放置し遺棄か 太白区の無職の男（６０）を逮捕〈仙台市〉",
-      "summary": "",
-      "source": "FNNプライムオンライン",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95bFlfSlB2VEdTNnZSWGR4aFl5eC1JUzZBcmlycUc3V1QzOThzdlp3eUNGTlpEMkZJSmtwbE1wbV9SZ0FKX3NsRl9qbUVCZw?oc=5",
-      "published": "2026-12-24T11:26+09:00",
+      "title": "母親の遺体を自宅に放置した疑い 仙台・太白区の男（６０）を逮捕",
+      "summary": "母親の遺体を自宅に放置した疑い 仙台・太白区の男（６０）を逮捕（khb東日本放送） Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xcHVjZE9VU015dW0yYVlUdno5TndVZzZvNHdFX2VSNDNPMjlQOURLbVlTeEpKNzRHNXJlM3k4WGk0RUNpZ2Q2WVRVcFBlQTJrTGt1WkxEa2NINVpzUkpxaUQ0SThPajV4WlpqZDRLWFBWd19kcWtRUXlkd21DRWc?oc=5",
+      "published": "2026-12-24T11:51+09:00",
       "place": "太白区",
       "placeKind": "ward",
       "matched": "太白区",
       "ward": "太白区",
-      "lat": 38.224034,
-      "lng": 140.878459
+      "lat": 38.224376,
+      "lng": 140.87637
     },
     {
-      "id": "news-23a2ebe6fb",
+      "id": "news-22c0aa050c",
       "category": "crime",
       "type": "other",
       "typeLabel": "その他の事件",
       "typeIcon": "",
-      "title": "「他人と話をするのが嫌だった」母親の遺体を自宅に放置 60歳の男を逮捕 仙台南署",
+      "title": "母親の遺体を自宅に放置、60歳の男を逮捕 仙台南署",
       "summary": "",
-      "source": "河北新報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QQlBnZXZtSU9rOGowMnl3WURIT0pxRFQ1MFNjclZKdE1OdEpoVXdvZ1lkaWx3bndzRjZ0QzkyZzh3d1B3MHU0aFdFYll3RTdUaXl1aWNUNzV5UFE?oc=5",
-      "published": "2026-12-24T08:29+09:00",
+      "source": "Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HMmJBR0U1ckp1QnlrQ0U3MmIyNmRXRWxJalRaVzFQd3dmNVd4VGUyUDk4VW9nRm1RVFU2MzVYYzlHTmVrMV9RS044Tm5yTl9fa3g2N19oUTg5VWZhWGQwVXphbGZzNjZQVWo1enJvVmF2dw?oc=5",
+      "published": "2026-12-24T10:48+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.265442,
-      "lng": 140.867853
+      "lat": 38.266729,
+      "lng": 140.865495
     },
     {
       "id": "news-6d3722fe05",
@@ -2290,8 +2734,8 @@
       "placeKind": "facility",
       "matched": "国分町",
       "ward": "青葉区",
-      "lat": 38.264597,
-      "lng": 140.870402
+      "lat": 38.262801,
+      "lng": 140.867689
     },
     {
       "id": "news-aca26d5903",
@@ -2308,8 +2752,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.271148,
-      "lng": 140.868341
+      "lat": 38.271488,
+      "lng": 140.871175
     },
     {
       "id": "news-8447f556a6",
@@ -2326,8 +2770,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.266624,
-      "lng": 140.872769
+      "lat": 38.264807,
+      "lng": 140.870939
     },
     {
       "id": "news-0dcd5ae1ae",
@@ -2344,8 +2788,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.267538,
-      "lng": 140.865672
+      "lat": 38.269903,
+      "lng": 140.86552
     },
     {
       "id": "news-b780b540ad",
@@ -2362,8 +2806,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.270794,
-      "lng": 140.871726
+      "lat": 38.269115,
+      "lng": 140.873813
     },
     {
       "id": "news-1cb77d24dd",
@@ -2380,8 +2824,8 @@
       "placeKind": "facility",
       "matched": "国分町",
       "ward": "青葉区",
-      "lat": 38.262801,
-      "lng": 140.867689
+      "lat": 38.265735,
+      "lng": 140.868221
     },
     {
       "id": "news-7024deafc5",
@@ -2398,8 +2842,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.265011,
-      "lng": 140.869949
+      "lat": 38.265111,
+      "lng": 140.866992
     },
     {
       "id": "news-f994e1cadf",
@@ -2416,8 +2860,26 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.270303,
-      "lng": 140.86642
+      "lat": 38.27186,
+      "lng": 140.868708
+    },
+    {
+      "id": "news-751b37aff9",
+      "category": "gourmet",
+      "type": "other",
+      "typeLabel": "その他のグルメ",
+      "typeIcon": "🍴",
+      "title": "【ランチ】仙台牛とホタテ貝柱など全7皿",
+      "summary": "【ランチ】仙台牛とホタテ貝柱など全7皿(1/6～2/28) オズモール",
+      "source": "オズモール",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05QWx4dlpjYkxvWlYyMFNnb2pKYWtnLTg0NGtVdVM1NWlwSDFIbmxZMFBoNndJbl9kbGtQZTVScHRfVXBPYmwyNUpaV3lCcDhRLVViUTBobG1DbUNRVEJsT0VB?oc=5",
+      "published": "2026-12-23T17:00+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.265897,
+      "lng": 140.873082
     },
     {
       "id": "news-a8f20fdf95",
@@ -2434,8 +2896,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.26832,
-      "lng": 140.873487
+      "lat": 38.267907,
+      "lng": 140.864843
     },
     {
       "id": "news-6525f5955c",
@@ -2452,8 +2914,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.265878,
-      "lng": 140.866563
+      "lat": 38.270971,
+      "lng": 140.872643
     },
     {
       "id": "news-624d652f0c",
@@ -2470,8 +2932,8 @@
       "placeKind": "ward",
       "matched": "泉区",
       "ward": "泉区",
-      "lat": 38.326744,
-      "lng": 140.882081
+      "lat": 38.327119,
+      "lng": 140.880656
     },
     {
       "id": "news-4dbc2c9028",
@@ -2488,8 +2950,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.271533,
-      "lng": 140.869669
+      "lat": 38.264382,
+      "lng": 140.869415
     },
     {
       "id": "news-d1bfb572cf",
@@ -2506,8 +2968,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.265604,
-      "lng": 140.872099
+      "lat": 38.27106,
+      "lng": 140.866299
     },
     {
       "id": "news-b034bf5727",
@@ -2542,8 +3004,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.268669,
-      "lng": 140.865321
+      "lat": 38.267825,
+      "lng": 140.874199
     },
     {
       "id": "news-4aba288a97",
@@ -2560,8 +3022,8 @@
       "placeKind": "station",
       "matched": "仙台駅",
       "ward": "青葉区",
-      "lat": 38.259001,
-      "lng": 140.881429
+      "lat": 38.261726,
+      "lng": 140.883817
     },
     {
       "id": "news-520de66602",
@@ -2578,8 +3040,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.270144,
-      "lng": 140.872931
+      "lat": 38.265858,
+      "lng": 140.865628
     },
     {
       "id": "news-9c8a07f0e7",
@@ -2596,8 +3058,8 @@
       "placeKind": "area",
       "matched": "長町",
       "ward": "太白区",
-      "lat": 38.229056,
-      "lng": 140.88522
+      "lat": 38.229474,
+      "lng": 140.886761
     },
     {
       "id": "news-b6a376448b",
@@ -2618,24 +3080,6 @@
       "lng": 140.909717
     },
     {
-      "id": "news-d7906fcbc3",
-      "category": "wildlife",
-      "type": "monkey",
-      "typeLabel": "サル",
-      "typeIcon": "🐒",
-      "title": "横浜を北上したサル 泉区から鶴見区まで1カ月の足跡と市民の追跡マップ",
-      "summary": "",
-      "source": "ヨコハマ経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wT1hiS0J0MEU3RVUxeThNclk0UUFhX1FsOUZZcHhTZ25raXpsMmNQRUJ0ZWtsd09JMGpyNzhCRmtOaVJZbW5UT2xFYw?oc=5",
-      "published": "2026-12-22T23:57+09:00",
-      "place": "泉区",
-      "placeKind": "ward",
-      "matched": "泉区",
-      "ward": "泉区",
-      "lat": 38.325384,
-      "lng": 140.881127
-    },
-    {
       "id": "news-d174671283",
       "category": "crime",
       "type": "violent",
@@ -2650,8 +3094,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.264831,
-      "lng": 140.868507
+      "lat": 38.272056,
+      "lng": 140.870346
     },
     {
       "id": "news-905840b975",
@@ -2668,44 +3112,8 @@
       "placeKind": "station",
       "matched": "仙台駅",
       "ward": "青葉区",
-      "lat": 38.261935,
-      "lng": 140.881961
-    },
-    {
-      "id": "news-48813e9cb4",
-      "category": "reviews",
-      "type": "transport",
-      "typeLabel": "交通・道路",
-      "typeIcon": "🚃",
-      "title": "📍半田屋（仙台駅東口Bivi） れんぴちゃんの大学生時代・大学院生時代を体験できます 豚汁が山盛りで最高😸おすすめはめ…",
-      "summary": "📍半田屋（仙台駅東口Bivi） れんぴちゃんの大学生時代・大学院生時代を体験できます 豚汁が山盛りで最高😸おすすめはめし(並)と豚汁とイカの塩辛です！",
-      "source": "Bluesky「仙台駅」",
-      "url": "https://bsky.app/profile/ohanyo.bsky.social/post/3n5b4wiu7s22a",
-      "published": "2026-12-22T22:12+09:00",
-      "place": "仙台駅",
-      "placeKind": "station",
-      "matched": "仙台駅",
-      "ward": "青葉区",
-      "lat": 38.259382,
-      "lng": 140.884084
-    },
-    {
-      "id": "news-658249dbb4",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "#議員定数削減反対 #比例定数削減反対 ふざけんじゃねぇ いいかげんにしろ このばかやろうが 宮城県仙台市青葉区一番町…",
-      "summary": "#議員定数削減反対 #比例定数削減反対 ふざけんじゃねぇ いいかげんにしろ このばかやろうが 宮城県仙台市青葉区一番町 ソロ・プロテスト 2026年12月22日夕",
-      "source": "Bluesky「仙台 青葉区」",
-      "url": "https://bsky.app/profile/mcotone.bsky.social/post/3n5b34v2xqs2c",
-      "published": "2026-12-22T21:39+09:00",
-      "place": "一番町",
-      "placeKind": "area",
-      "matched": "一番町",
-      "ward": "青葉区",
-      "lat": 38.260874,
-      "lng": 140.873261
+      "lat": 38.258496,
+      "lng": 140.882484
     },
     {
       "id": "news-b9f68aabf9",
@@ -2740,44 +3148,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.271232,
-      "lng": 140.867346
-    },
-    {
-      "id": "news-57d3c75a1d",
-      "category": "reviews",
-      "type": "other",
-      "typeLabel": "つぶやき",
-      "typeIcon": "💬",
-      "title": "昨夜よりは、暖かい感じですが、やはり寒いです 今宵も通常営業しておりますm(_ _)m 仙台国分町の日本酒処参壱丸撰🍶",
-      "summary": "昨夜よりは、暖かい感じですが、やはり寒いです 今宵も通常営業しておりますm(_ _)m 仙台国分町の日本酒処参壱丸撰🍶",
-      "source": "Bluesky「国分町」",
-      "url": "https://bsky.app/profile/bar3103.bsky.social/post/3n5ash74xkk2p",
-      "published": "2026-12-22T19:04+09:00",
-      "place": "国分町",
-      "placeKind": "facility",
-      "matched": "国分町",
-      "ward": "青葉区",
-      "lat": 38.265735,
-      "lng": 140.868221
-    },
-    {
-      "id": "news-f333c50c2e",
-      "category": "crime",
-      "type": "violent",
-      "typeLabel": "暴力・凶悪事件",
-      "typeIcon": "",
-      "title": "強盗致傷などの非行内容 愛知・小牧市の事件で仙台市の少年４人 少年審判開始を決定 仙台家庭裁判所",
-      "summary": "",
-      "source": "khb東日本放送",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YdDlBYlZvREQwYXFmSXdsUEdxUkhOanhKbFFiNXVZNmhaOXhKQTVWcGY0N3N4c3BvWlVIM3cwNzhiRVNheG4ybzVsZS1GWXM?oc=5",
-      "published": "2026-12-22T18:15+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 38.267116,
-      "lng": 140.873572
+      "lat": 38.264848,
+      "lng": 140.872028
     },
     {
       "id": "news-772d375f4b",
@@ -2794,8 +3166,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.266729,
-      "lng": 140.865495
+      "lat": 38.269268,
+      "lng": 140.864751
     },
     {
       "id": "news-8c8939fbef",
@@ -2812,8 +3184,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.271488,
-      "lng": 140.871175
+      "lat": 38.27001,
+      "lng": 140.873847
     },
     {
       "id": "news-19d598144b",
@@ -2830,8 +3202,8 @@
       "placeKind": "ward",
       "matched": "仙台市太白区",
       "ward": "太白区",
-      "lat": 38.223771,
-      "lng": 140.87585
+      "lat": 38.224794,
+      "lng": 140.877911
     },
     {
       "id": "news-66c3a07c0a",
@@ -2848,26 +3220,80 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.264807,
-      "lng": 140.870939
+      "lat": 38.264433,
+      "lng": 140.867718
     },
     {
-      "id": "news-82a8aabb16",
+      "id": "news-80f0a9ce3a",
+      "category": "crime",
+      "type": "traffic",
+      "typeLabel": "交通犯罪",
+      "typeIcon": "",
+      "title": "「悲惨な事故をゼロにする」 宮城交通グループが署名簿提出、飲酒運転根絶誓う 仙台東署",
+      "summary": "",
+      "source": "河北新報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUU1JWktmVkJQYThFaG5Ec0JRSW5WRFlWTFc2QzFDQnF2c1BjVjhycDdUYmJHT0gyR0dqRFoyQmMwRE1qbjR3c1BfV05zZ0tDS2E0MnZvNks3blE?oc=5",
+      "published": "2026-12-22T05:00+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.271958,
+      "lng": 140.867603
+    },
+    {
+      "id": "news-2b9caf06c1",
+      "category": "gourmet",
+      "type": "ramen",
+      "typeLabel": "ラーメン",
+      "typeIcon": "🍜",
+      "title": "看板商品の「中華そば」 仙台パルコ2に「田中そば店」",
+      "summary": "",
+      "source": "仙台経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VZHpvRERGRm1VWUlfZ3BWdUJkT1FRNlBCSWpYQ0hTUWRKNW1mb2tTeUZWZ1EyanQzQUx5Vmp2OE9mbFRLVVZ2a0xSa3dLTVhLVkxhVjFR?oc=5",
+      "published": "2026-12-22T02:13+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.266438,
+      "lng": 140.873979
+    },
+    {
+      "id": "news-12a0139cd2",
+      "category": "gourmet",
+      "type": "japanese",
+      "typeLabel": "和食",
+      "typeIcon": "🍣",
+      "title": "仙台パルコ2に「田中そば店」 県内9店目、駅前出店で新たなファン獲得へ",
+      "summary": "",
+      "source": "仙台経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11SzVlUDZDaGI3LVZBdWNTS0RCTklhZWFRTF84ekNwQmU0c2NpTWd6ZjV1TGt1VnJOdV9XblVOM1NIZkJVckNMdEgyUmhIMlhRd1E?oc=5",
+      "published": "2026-12-21T22:21+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.26701,
+      "lng": 140.864634
+    },
+    {
+      "id": "news-b275d86deb",
       "category": "crime",
       "type": "other",
       "typeLabel": "その他の事件",
       "typeIcon": "",
       "title": "「中に人がいるかも」留守の住宅で室外機が動き…家族が通報 21歳男と17歳少年を住居侵入容疑で現行犯逮捕〈仙台市泉区〉",
       "summary": "",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fWFd5MlBFWVRiamZvOUE3RHJRRW5LcWMyOVdwLUNGcUIwRjlPUjFIWVhISzFILU80YXQ0YzNCekR4ZF8ycm42YUJBWEx4d1huTGkzQXdqa1BUSWZxTHFxNXVJbTVlTklkaDM0OGxpSjVsRWN0dnVieDNTODNibE0?oc=5",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WRHlOXzdQeXRtemdlU1FZZHZEajJURldXRTg0dWFrTkIxMjdyaDdVTWphdGhYRFlfUzl5ZHhQNWtzVzBBY2g4TUQ4bjRfUHZ0TGx4bGhwV01LOC1YdDc3QUFMeFk1OHJVdkJvOGQwMU1NYXlZZWtfUzEyelhmR00?oc=5",
       "published": "2026-12-21T19:27+09:00",
       "place": "泉区",
       "placeKind": "ward",
       "matched": "仙台市泉区",
       "ward": "泉区",
-      "lat": 38.327119,
-      "lng": 140.880656
+      "lat": 38.325984,
+      "lng": 140.882629
     },
     {
       "id": "news-9943de1bfb",
@@ -2884,26 +3310,62 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.269903,
-      "lng": 140.86552
+      "lat": 38.271749,
+      "lng": 140.872045
     },
     {
-      "id": "news-f926970765",
+      "id": "news-36c750e27d",
       "category": "gourmet",
-      "type": "cafe",
-      "typeLabel": "カフェ・スイーツ",
-      "typeIcon": "🍰",
-      "title": "仙台PARCO2のゴンチャと韓美膳で、カフェもごはんも楽しめるみたい！",
+      "type": "chinese",
+      "typeLabel": "中華",
+      "typeIcon": "🥟",
+      "title": "塚地武雅、宮城・仙台の老舗中華料理店で“元祖冷やし中華”を絶賛⇒「美味しいよねー！」「お目が高い」の声",
       "summary": "",
-      "source": "河北新報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUSTdnOFBvWnRicTVkUEV1OW5KM1FpVDRyN2RrdmswaUJpV1ZRU2lyRDhvcDZIV0h3bVRxamRRY0NNR2xnajFEdVdqc0I5ejFyVEZtSzZQVXJaYWlVbVJOVHlR?oc=5",
-      "published": "2026-12-21T13:50+09:00",
+      "source": "Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeGFXZDdadkVhTHJSaHl6UmNsYUd1OVVxUmFQV19lS3JzU2NEQkhrLUdxcTJJSW1QMVBUYU1aZ0NFREVaNjE0Q1p0OEctSl92TkVpZ3QtaGxWd3VrbHRCbFRwS0hRak94UmdBaERkZ09Bd0ZN?oc=5",
+      "published": "2026-12-21T11:03+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.269115,
-      "lng": 140.873813
+      "lat": 38.26414,
+      "lng": 140.870508
+    },
+    {
+      "id": "news-f1c72177eb",
+      "category": "gourmet",
+      "type": "ramen",
+      "typeLabel": "ラーメン",
+      "typeIcon": "🍜",
+      "title": "【若林区】霞目の『中華そば煖々』が、2026年12月29日で閉店。翌年2月以降に新たな中華そば店が出店か。",
+      "summary": "",
+      "source": "河北新報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11am9rczZLSGFKNDhiVlRXTy02cnNlVXBTd2NmdWFzNFZUWHpmdTZyRWFtakFlMDBycmtPcjJhcGlFY3FiMnV4b2xiWnlFcTJkWFhuMGlFZ2l1V0lpSzZSNVVR?oc=5",
+      "published": "2026-12-20T09:20+09:00",
+      "place": "若林区",
+      "placeKind": "ward",
+      "matched": "若林区",
+      "ward": "若林区",
+      "lat": 38.243808,
+      "lng": 140.901194
+    },
+    {
+      "id": "news-6840d3489a",
+      "category": "gourmet",
+      "type": "ramen",
+      "typeLabel": "ラーメン",
+      "typeIcon": "🍜",
+      "title": "仙台市若林区のラーメン店が12月29日をもって閉店に",
+      "summary": "",
+      "source": "河北新報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16c1VSWktLTVZYOEp2TnBSOGdRTmpyOVNhdEZLdkw4T2ZaMlEtZVZOX2VTLU9WcGNmNktEZWhLVWF4ZkJWRmctWkRiMHRZTUxGZ3lGYmw2aFhVRkVDNlc0T0dR?oc=5",
+      "published": "2026-12-20T07:00+09:00",
+      "place": "若林区",
+      "placeKind": "ward",
+      "matched": "仙台市若林区",
+      "ward": "若林区",
+      "lat": 38.244196,
+      "lng": 140.90004
     },
     {
       "id": "news-abdc7e80a3",
@@ -2920,8 +3382,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.265111,
-      "lng": 140.866992
+      "lat": 38.270632,
+      "lng": 140.865289
     },
     {
       "id": "news-1bc5499a03",
@@ -2938,8 +3400,44 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.27186,
-      "lng": 140.868708
+      "lat": 38.2687,
+      "lng": 140.874586
+    },
+    {
+      "id": "news-915dedb601",
+      "category": "crime",
+      "type": "other",
+      "typeLabel": "その他の事件",
+      "typeIcon": "",
+      "title": "留置場の鍵の一部をかけない管理が常態化 仙台東署の警部を戒告処分 宮城県警",
+      "summary": "",
+      "source": "河北新報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qUUROUmFnQTlOYmJncFc2UjNyQXFMdTM1Slh4bjFuRDVnOG53UUhmdDVjeGt0UnBlY2NucWJ2b1hoZGpvNGIzNXhsLUFiNzkteEZhUzcyblpSbHc?oc=5",
+      "published": "2026-12-18T17:15+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.264998,
+      "lng": 140.866076
+    },
+    {
+      "id": "news-f6cde98509",
+      "category": "crime",
+      "type": "fraud",
+      "typeLabel": "詐欺",
+      "typeIcon": "",
+      "title": "仙台市出身の声優・伊達さゆりさんが一日警察署長 年末年始の防犯を呼びかけ 特殊詐欺警戒",
+      "summary": "",
+      "source": "FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xY3JvN3RYdWFJdWpUX1h2dGVEcnc1dTU2WmRQaF95NUtnNGNqWm5ZYjdUSFZqb2k3ZFRTVk4tSUlVbjhiRk04NV84cVR0dw?oc=5",
+      "published": "2026-12-18T17:00+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.272443,
+      "lng": 140.869294
     },
     {
       "id": "news-a34a93863d",
@@ -2956,8 +3454,8 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.265897,
-      "lng": 140.873082
+      "lat": 38.265146,
+      "lng": 140.873129
     },
     {
       "id": "news-5af0957297",
@@ -2974,26 +3472,44 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.267907,
-      "lng": 140.864843
+      "lat": 38.268439,
+      "lng": 140.864188
     },
     {
-      "id": "news-6a31513241",
+      "id": "news-b2a29c2231",
       "category": "gourmet",
       "type": "other",
       "typeLabel": "その他のグルメ",
       "typeIcon": "🍴",
-      "title": "エスパル仙台地下飲食店街がリニューアル完了 新規2ゾーンに14店",
-      "summary": "エスパル仙台地下飲食店街がリニューアル完了 新規2ゾーンに14店（みんなの経済新聞ネットワーク） Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2ZWZNMV9GUVAtem5TSjJDa2k2XzlKYVZScUNtbEhJYUhuTTgtNmxQMUdGWHRqVmEyaVZZTkpINWNTZW1GZkdyc01iUjVLT2lncUd1NmtCMGVZNHdsamdvcVJ6WjlBbVhLUm9KZTlSbzJLYkpSemgtVlV0SHhRNHM?oc=5",
-      "published": "2026-12-16T17:00+09:00",
+      "title": "【仙台旅行】絶品グルメ、外せない観光地、センスのいいお土産まで！",
+      "summary": "【仙台旅行】絶品グルメ、外せない観光地、センスのいいお土産まで！｜＠BAILA（バイラ） BAILA（バイラ）",
+      "source": "BAILA（バイラ）",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sZHNuNUVJWWpxLS1BOXZ1X3N5THFfUU92ckcyQkxUbGRjNTJKSWNmc3EzNEdIbzROWkxVVXJDOEt0VkJ5MEI5QXo5RGtrNDZfTnlhdkd5SEI?oc=5",
+      "published": "2026-12-17T17:00+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.270971,
-      "lng": 140.872643
+      "lat": 38.270934,
+      "lng": 140.873568
+    },
+    {
+      "id": "news-cc27646927",
+      "category": "crime",
+      "type": "sexual",
+      "typeLabel": "性犯罪・盗撮",
+      "typeIcon": "",
+      "title": "「痴漢は重大犯罪です」声優の伊達さゆりさんが一日署長 仙台",
+      "summary": "",
+      "source": "河北新報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81UTlCSUFvR0VKY3oxcHY5Y1RSZ0taTUxJWVZkY1hxR0FHbDlONnB6UURTdmVLdnBKS1J3dmtjdHprODRFZkNBU1pfNi1ybFNqaXFDb0cyampWcW8?oc=5",
+      "published": "2026-12-16T22:25+09:00",
+      "place": "市全体",
+      "placeKind": "city",
+      "matched": "",
+      "ward": "",
+      "lat": 38.263905,
+      "lng": 140.868698
     },
     {
       "id": "news-ccf0189ecf",
@@ -3010,242 +3526,80 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.264382,
-      "lng": 140.869415
+      "lat": 38.271805,
+      "lng": 140.866437
     },
     {
-      "id": "news-2455a30511",
+      "id": "news-6a31513241",
       "category": "gourmet",
       "type": "other",
       "typeLabel": "その他のグルメ",
       "typeIcon": "🍴",
-      "title": "石狩鍋や仙台牛タン、佐賀牛サーロインも登場！ 「ホテルモントレ姫路新春グルメブッフェ」 姫路市",
-      "summary": "",
-      "source": "ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ETHowYmRoVzFpQUZXVUlpNldIQzhKX0Z5WVhmSF9ZVjdYb3RyOXdmME5KdDhsN1diOW5DM3Y4bjJWSXhVNFNjV1pITmxCdW00YUgwdmE4SmFDUjlNZVc2SDR5M3FsVTVkWE5ZQWo2VWticGJlY082WDJLLWrSAYIBQVVfeXFMTTRrRHd6dEhQbXBtWTgwYXNESDU5VTRIVTVFcnlWMm1JYVlscW1vWGlrNXBIdF95WWEyRm5pYmlRa3NaWDFvTHhGaThGLUc2M3hlNVVEc2J2TUlHVUt1R2V4ek8tVTJsSTU2WW8zYjYtR1djMkJMWDFuRkxiN2tXRkJBdw?oc=5",
-      "published": "2026-12-16T16:20+09:00",
+      "title": "エスパル仙台地下飲食店街がリニューアル完了 新規2ゾーンに14店",
+      "summary": "エスパル仙台地下飲食店街がリニューアル完了 新規2ゾーンに14店（みんなの経済新聞ネットワーク） Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2ZWZNMV9GUVAtem5TSjJDa2k2XzlKYVZScUNtbEhJYUhuTTgtNmxQMUdGWHRqVmEyaVZZTkpINWNTZW1GZkdyc01iUjVLT2lncUd1NmtCMGVZNHdsamdvcVJ6WjlBbVhLUm9KZTlSbzJLYkpSemgtVlV0SHhRNHM?oc=5",
+      "published": "2026-12-16T17:00+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.27106,
-      "lng": 140.866299
+      "lat": 38.267197,
+      "lng": 140.874712
     },
     {
-      "id": "news-54764a3c00",
-      "category": "gourmet",
+      "id": "news-77cab73698",
+      "category": "crime",
       "type": "other",
-      "typeLabel": "その他のグルメ",
-      "typeIcon": "🍴",
-      "title": "松村雄基さんがヒュッテグルメを満喫 仙台クリスマスマーケット",
-      "summary": "松村雄基さんがヒュッテグルメを満喫 仙台クリスマスマーケット（khb東日本放送） Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rbjAxZzI5N3Q5NEFYck5OVTUzbk9zWklDdTZjT2tsVHZ4OC1fM1pVY2NZSnFEY2Z0eEk3UTZma21aV3RYekU3S05nQzNFTGp3dXlPMFQ3VkFKcEt5ODNwWXNIampybUdrblNFOF80Yi1UWVo3RVpvUVBKcG1lTFk?oc=5",
+      "typeLabel": "その他の事件",
+      "typeIcon": "",
+      "title": "ラブライブ声優伊達さゆりさんが一日警察署長 おじは仙台ゆかりの… [宮城県]",
+      "summary": "",
+      "source": "朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ab0JZNThsR0xlRURJRlNNVS1qSkttTm9JbUFBWWdmTmt1VzFMNGVSRVFfVEJhTGxYRTV3M1U5bTl1ZXdXaXVtMUdNaXJOc2UtM3U0MlRzV3RsNkd0QU9VZ2dnamFBNlE?oc=5",
       "published": "2026-12-15T17:00+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.267825,
-      "lng": 140.874199
+      "lat": 38.266044,
+      "lng": 140.864729
     },
     {
-      "id": "news-ec30b9b18d",
-      "category": "gourmet",
-      "type": "other",
-      "typeLabel": "その他のグルメ",
-      "typeIcon": "🍴",
-      "title": "【楽天】広島→仙台で「寒いなと」 現役ドラフトで加入の福岡出身イケメン右腕が仰天したランチ「めちゃくちゃおいしかった」",
+      "id": "news-2e2e4d9d8d",
+      "category": "otaku",
+      "type": "anime",
+      "typeLabel": "アニメ・漫画",
+      "typeIcon": "",
+      "title": "天然温泉も7種類の岩盤浴も1,000円！漫画・書籍約9,000冊まで楽しめる仙台の日帰り温泉施設",
       "summary": "",
-      "source": "スポーツ報知",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14bWJoZWVWVDBmWWNseE9XSjRaSW9QMHBCSHF0dUVpLVNTMFdhVlhGeVRtUnV3alJxS2syQlBYRzVmaGJmbDA2d2VTZ3dEbU5jWWw2d1BUZkNodDFLbTEwX21n?oc=5",
-      "published": "2026-12-15T17:00+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 38.265858,
-      "lng": 140.865628
-    },
-    {
-      "id": "news-83afde4686",
-      "category": "gourmet",
-      "type": "other",
-      "typeLabel": "その他のグルメ",
-      "typeIcon": "🍴",
-      "title": "魚介と野菜の鉄板焼ランチコースが新登場／仙台ロイヤルパークホテル",
-      "summary": "",
-      "source": "Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUMjl5Qm5sS3E4RUo4NktQNmZfZHZBVFVkODVUTTFScHhROU9GQU9OTFRyeDVSVE94RUVCeG5LWVVaTnh4b2RJNzVacXBNNEJ2S1FJR29Yd290UkR0WkdVMF83WTFZWElYeURMNVF4TVkzQQ?oc=5",
-      "published": "2026-12-15T12:15+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 38.272056,
-      "lng": 140.870346
-    },
-    {
-      "id": "news-8ae36a90a4",
-      "category": "gourmet",
-      "type": "western",
-      "typeLabel": "洋食・イタリアン",
-      "typeIcon": "🍝",
-      "title": "東北初！イタリアン「TANTO TANTO」仙台駅直結に誕生、500℃薪窯のもちふわピッツァ",
-      "summary": "",
-      "source": "いこーよニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XMEM3b2xudnhlVUNKSExpTkVuNmsxX1B5bVNvS1J5M3ZtOGUxWG5DdzdUZnZueXNVTW9rQUwwWmdlbTBFc0VsS1VSbHN2cFR1THc?oc=5",
-      "published": "2026-12-14T17:00+09:00",
-      "place": "仙台駅",
-      "placeKind": "station",
-      "matched": "仙台駅",
-      "ward": "青葉区",
-      "lat": 38.260126,
-      "lng": 140.880264
-    },
-    {
-      "id": "news-f5c186b939",
-      "category": "gourmet",
-      "type": "japanese",
-      "typeLabel": "和食",
-      "typeIcon": "🍣",
-      "title": "有名寿司店の立ち食いカウンターも登場 JR仙台駅直結「エスパル仙台」地下レストラン街 15日リニューアルオープン",
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1bzhCRVRtT05ZTUI2RVYzTjA3TGlhSkJ5WGNYSUJOZVQ3OURyZURGdW85TDFad1l4aG5xQktYZ1F2c09wdE5fQmw0eW9hM3psNjhSelNsZ1liZ09QSWZiblBHMGhjbjM2V0JxMjQxb1psNlozRWFRa0pwR2k0OFk?oc=5",
-      "published": "2026-12-14T17:00+09:00",
-      "place": "仙台駅",
-      "placeKind": "station",
-      "matched": "仙台駅",
-      "ward": "青葉区",
-      "lat": 38.261726,
-      "lng": 140.883817
-    },
-    {
-      "id": "news-59855b934f",
-      "category": "gourmet",
-      "type": "other",
-      "typeLabel": "その他のグルメ",
-      "typeIcon": "🍴",
-      "title": "若手楽天イーグルス投手2選手が登場！ 1/17開催『荘司康誠選手 & 古謝樹選手が贈る！プロ野球スペシャルトーク＆ランチショー2027in 仙台』",
-      "summary": "",
-      "source": "エンタメ特化型情報メディア スパイス",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9uS28wdzVsQ21tZzRsR09xX3VkNnJQcVRoLTFEVmxwU1A0RXZjV1o2S1g1SVI5el9WeThWSWl0MDJUeDd1alI0Zm1QX2JodE3SAVRBVV95cUxQdHJCLVM2MGp5b2gzTTRwR0o4MEdlZGUzbThTVTZKblBmZVE2alk1eHhuVmV5Z0l0SjFzT0h5R1hvbXpsUVlpdjN0a2ppUEFsRGxaUm0?oc=5",
+      "source": "au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CT1pWMjZCZzgxY2NTN3ZGUEdndzRTeXRyQ01VVDNkTjlLU0dIUmFQczBlY2t3a0FkM1dHRUx0QlVRNmdGNXl0ZVRKNExrUVNUSUlDY1c5Y21xeDhOMnl4TjJzSEg2Y0liMzRJRTNn?oc=5",
       "published": "2026-12-14T17:00+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.264848,
-      "lng": 140.872028
+      "lat": 38.272409,
+      "lng": 140.871166
     },
     {
-      "id": "news-0da31b2aa8",
-      "category": "gourmet",
-      "type": "japanese",
-      "typeLabel": "和食",
-      "typeIcon": "🍣",
-      "title": "仙台駅地下レストラン街リニューアルお披露目 塩釜すし哲“新業態”や東北初進出5店舗が登場",
-      "summary": "",
-      "source": "日テレNEWS NNN",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUFlnQ01iNm5haXdsOVNjQzMyRVVyX3U1VkxDOWpCZTdQMDVGNG5TX0toSmxzbEFxTHdQb0RzMWd4VXJuZnVVVFpsMVRDeVdGbWZvM1RVa1NGcVVkWmc4RWlkcXI0VjlNMi1nM2pQbGdHUmZwYVV4VUZsbERVcVpzWUdHcEVSWlk?oc=5",
-      "published": "2026-12-14T17:00+09:00",
-      "place": "仙台駅",
-      "placeKind": "station",
-      "matched": "仙台駅",
-      "ward": "青葉区",
-      "lat": 38.258496,
-      "lng": 140.882484
-    },
-    {
-      "id": "news-6d0eebd5f5",
-      "category": "gourmet",
-      "type": "curry",
-      "typeLabel": "カレー",
-      "typeIcon": "🍛",
-      "title": "【青葉区】宮町の『秀作カレー』が、2026年12月18日16時に移転オープン予定！",
+      "id": "news-ed8c501618",
+      "category": "otaku",
+      "type": "anime",
+      "typeLabel": "アニメ・漫画",
+      "typeIcon": "",
+      "title": "仙台パルコの2027年冬の『パルコグランバザール』は、アニメ『ジョジョの奇妙な冒険』とタイアップ！1月2日-11日に。",
       "summary": "",
       "source": "河北新報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sWTBkd04tZVYyR2M2Qk9mQlJ2ZVRoUWpPX2d1UkIzTDJNcUljaGpUX1RyZ0thNWdDODNNdGtKZWlxMVVqNTdCZ1h4c3U1YVdGQV9TdUlDY1VzdERYNl9rTVB3?oc=5",
-      "published": "2026-12-14T06:46+09:00",
-      "place": "青葉区",
-      "placeKind": "ward",
-      "matched": "青葉区",
-      "ward": "青葉区",
-      "lat": 38.269683,
-      "lng": 140.868865
-    },
-    {
-      "id": "news-6acb6993c2",
-      "category": "wildlife",
-      "type": "bear",
-      "typeLabel": "クマ",
-      "typeIcon": "🐻",
-      "title": "仙台・北環状線沿いの住宅地に熊出没",
-      "summary": "",
-      "source": "河北新報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KOFFLV3lmejU4NUlFSFBNTnFRQlRGV1h2cVc5b0J0c3JST3NOQW11Y1czTzVlcUFfUko5QlVINWEyM2JETm1IUThwY2NSY0hBeUN0Wm1UX0RfOUU?oc=5",
-      "published": "2026-12-13T17:00+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 38.269268,
-      "lng": 140.864751
-    },
-    {
-      "id": "news-a552681cb9",
-      "category": "wildlife",
-      "type": "bear",
-      "typeLabel": "クマ",
-      "typeIcon": "🐻",
-      "title": "（宮城）仙台市青葉区吉成２丁目でクマ出没　１２月１３日",
-      "summary": "（宮城）仙台市青葉区吉成２丁目でクマ出没 １２月１３日 ｄメニューニュース",
-      "source": "ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmdKRDVPYmtGNVFrcG5ycHFCU010bUhwR1JFNzN6YUNDU0lQNGU2ajh6UDFqSHB1cTBGcXE2dWgxZldMWDJqMzVtOTFxLVZlS29IMWhOdm1pQ0VSam9oWVktU0JaYkNvdlZGRThfSzZ2M0JlcE1HdlR4QUx6eUlpcm1hMHA1bEFBeXlyUnNfT3VvSkpJZU1OajlRWS3SAaIBQVVfeXFMUDVjQ1pQVnM4ZzhNcWZBc2ZMOFNncE5tbXd6SlFHckxjLW5lVmlRMzVMN1MwejVaTFQxamhDd2ZwX09qNHVqUl9ySlpVXzNvOVlOUS1NRHYwZTVFbVBrMlItYWRDOXNVRk9qY3h0T3dJUVpGUHZ5Yi10dTl1MXRiRDRDQU9XUzFVT1BaSkhIRm9SX1hwSWpLTmRTMDktSmYydGhR?oc=5",
-      "published": "2026-12-13T17:00+09:00",
-      "place": "青葉区",
-      "placeKind": "ward",
-      "matched": "仙台市青葉区",
-      "ward": "青葉区",
-      "lat": 38.269527,
-      "lng": 140.872202
-    },
-    {
-      "id": "news-84ab67ac38",
-      "category": "gourmet",
-      "type": "other",
-      "typeLabel": "その他のグルメ",
-      "typeIcon": "🍴",
-      "title": "『羽釜ごはん はしや』仙台初出店！ 2026年12月15日（火）グランドオープン！ 日常使い、旅の合間にも立ち寄りやすい仙台駅直結「エスパル仙台」に新登場！",
-      "summary": "『羽釜ごはん はしや』仙台初出店！ 2026年12月15日（火）グランドオープン！ 日常使い、旅の合間にも立ち寄りやすい仙台駅直結「エスパル仙台」に新登場！ | 株式会社クリエイト・レストランツ・ホールディングスのプレスリリース PR TIMES",
-      "source": "PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pM0g5dWlsRFZWWlR4V3JqNlJOX2RGUk1fNnRkR2NmRWVJakJJM0FoMTQ0cnpnT0JDb3Q2NVIzNlBwQU0wMFpNTy1nQzcxeVRzTlBsTVBjaUFYOWNuZWZyRTM0cEc1QzZONHA4?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBocllWSVNoR2xUdTFTNlFTRy04NmNvN0RLc003SllJaGpWRmtST1lDZkhYNUV6cklyZTAyaE9DVW93WjdDS25XN2JTdlI4ZjlGY2tISDFEUVZfcTNnNV94MHdR?oc=5",
       "published": "2026-12-12T17:00+09:00",
-      "place": "仙台駅",
-      "placeKind": "station",
-      "matched": "仙台駅",
-      "ward": "青葉区",
-      "lat": 38.261703,
-      "lng": 140.880733
-    },
-    {
-      "id": "news-478ea66dae",
-      "category": "gourmet",
-      "type": "cafe",
-      "typeLabel": "カフェ・スイーツ",
-      "typeIcon": "🍰",
-      "title": "【仙台のXmasイベント・前編】特大ツリーにフード＆スイーツ。仙台クリスマスマーケットへ🧑‍🎄",
-      "summary": "",
-      "source": "Web eclat",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fa29qSXdkTVJIX2NqRHQ0YnpsSGJHdjZOT25KSURFN2NqVkZ4UnRPeU1ubWJKQ2pxOUlDTjV6Y3Y0SlV3NS1XOGN6aFZCTlJ3bk4xUjhiUjZVcXFiZEZzOGhuYw?oc=5",
-      "published": "2026-12-11T17:00+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.27001,
-      "lng": 140.873847
+      "lat": 38.264139,
+      "lng": 140.871711
     },
     {
       "id": "news-6e466b2a4a",
@@ -3262,152 +3616,62 @@
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.264433,
-      "lng": 140.867718
+      "lat": 38.269967,
+      "lng": 140.8644
     },
     {
-      "id": "news-519923548b",
-      "category": "gourmet",
-      "type": "cafe",
-      "typeLabel": "カフェ・スイーツ",
-      "typeIcon": "🍰",
-      "title": "スイーツプレートが話題 「推し」を楽しく撮影＜仙台市宮城野区原町／Victorian Cafe＞",
-      "summary": "",
-      "source": "河北新報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yR2tuMmttei1GbUp6QzI5QWdzU0V4a3k4Zmpxc3NhYTdxT1BRZXRYeXhVTmIyNkNielR3MUVRd3hObldUaldWUkh1QWhPcFo0Ukl2aG1UZl91Uzg?oc=5",
-      "published": "2026-12-10T17:00+09:00",
-      "place": "宮城野区",
-      "placeKind": "ward",
-      "matched": "仙台市宮城野区",
-      "ward": "宮城野区",
-      "lat": 38.267039,
-      "lng": 140.909246
-    },
-    {
-      "id": "news-b704897472",
-      "category": "gourmet",
-      "type": "cafe",
-      "typeLabel": "カフェ・スイーツ",
-      "typeIcon": "🍰",
-      "title": "【仙台駅東口】飲食店『Luca』で、間借り喫茶店『カフェ山ノ季』がプレオープン。2027年1月以降週１営業に。",
-      "summary": "",
-      "source": "河北新報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Fc1VTMkZZeHQweHo3Z1ZybWdjWTFweHlqN3paV3pVSFdPcHBZRnFQdUVxbkp1Q0poVFVoeHhLWTEwWEwxTFBYZmo4ZUk2YnRoYVl0dE52aUQwTzlQYlZzV19R?oc=5",
-      "published": "2026-12-09T17:00+09:00",
-      "place": "仙台駅",
-      "placeKind": "station",
-      "matched": "仙台駅",
-      "ward": "青葉区",
-      "lat": 38.26026,
-      "lng": 140.8848
-    },
-    {
-      "id": "news-ec158e2f40",
-      "category": "gourmet",
-      "type": "other",
-      "typeLabel": "その他のグルメ",
-      "typeIcon": "🍴",
-      "title": "超宇宙刑事ギャバンインフィニティと「ギャバい」グルメを満喫 仙台クリスマスマーケット",
+      "id": "news-3652ca73b9",
+      "category": "otaku",
+      "type": "anime",
+      "typeLabel": "アニメ・漫画",
+      "typeIcon": "",
+      "title": "仙台クリスマスマーケットが舞台 専門学生がアニメを制作",
       "summary": "",
       "source": "khb東日本放送",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xbGV4d2gzX1ZXelk2eDA4MjR0Q2x1Q0x3WTdfbXI1T3R2cm1iR2ZHR3R5R1FtVDlDYy16TW04YkE2YXBNQ0J4WEtRMDVESk0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TRXdmd3p6NFFEaDd0WWxmblU1RWdaSmtqSHR6SFJkSUhqenM3eDJWTDV3SHk1dEpTQk5Rd0J1djZPcE9YeWpVeTdBbkU5amc?oc=5",
       "published": "2026-12-09T17:00+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.271958,
-      "lng": 140.867603
+      "lat": 38.269683,
+      "lng": 140.874686
     },
     {
-      "id": "news-5853313e06",
-      "category": "gourmet",
-      "type": "other",
-      "typeLabel": "その他のグルメ",
-      "typeIcon": "🍴",
-      "title": "仙台・国分町の飲食店でぼや",
-      "summary": "",
-      "source": "河北新報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tcmg1dmx6TnEzUjF6dVZRTEVOUVpRaG5TQVNkQ1lYaV9hdENPcGxwLVIwV3hhSjRrYVhGNW8xV3FnZk9ZQ0FaZzd5YnpVdVBVOXhTUUFzdmc1TEk?oc=5",
-      "published": "2026-12-08T17:00+09:00",
-      "place": "国分町",
-      "placeKind": "facility",
-      "matched": "国分町",
-      "ward": "青葉区",
-      "lat": 38.263182,
-      "lng": 140.870344
-    },
-    {
-      "id": "news-c428296a26",
-      "category": "gourmet",
+      "id": "news-1ab9e72d5f",
+      "category": "otaku",
       "type": "cafe",
-      "typeLabel": "カフェ・スイーツ",
-      "typeIcon": "🍰",
-      "title": "冬の味覚とスイーツを満喫 仙台ロイヤルパークホテルで1月6日から",
+      "typeLabel": "コラボカフェ・グッズ",
+      "typeIcon": "",
+      "title": "「ちいぽけ」公式グッズ第5弾が12月19日より発売！東京・仙台・大阪・名古屋・福岡でのポップアップストア開催も",
       "summary": "",
-      "source": "東北ITトレンド",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oR3NSdmhrQWNCdVhYelZMZWVpMDQxZzYyYW91SnBmOEhvbS1DUVNuUEJPa1BlaHotZ1lGTFVydkoyQ0J5SDRLWVRvNG12UUpVRm1tbVhBdUVvdExlR3ZLWTYxaHVwOEFPOW9zclpMSFlad2lvLTU0cTM3OVc?oc=5",
+      "source": "Gamer",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DRmlMQzN3aXBOaEZEX1hWZFdUeC00UWtJQmIwUHBHMTlKSmNsS3QwbkZFcDVVR3l0VUFsbU0xdndvX1NJQ0FhUV9JS0JPUzJkYVJrUQ?oc=5",
       "published": "2026-12-07T17:00+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.266438,
-      "lng": 140.873979
+      "lat": 38.264217,
+      "lng": 140.866826
     },
     {
-      "id": "news-f24a48ed2f",
-      "category": "gourmet",
-      "type": "japanese",
-      "typeLabel": "和食",
-      "typeIcon": "🍣",
-      "title": "【仙台ランチ】体にやさしい玄米定食でほっとひと息♡『玄米食堂 番』〜青葉区本町〜",
+      "id": "news-48b149b140",
+      "category": "otaku",
+      "type": "cafe",
+      "typeLabel": "コラボカフェ・グッズ",
+      "typeIcon": "",
+      "title": "太平洋フェリー、船内売店で仙台ご当地アイドル「大森杏子」とのコラボグッズを発売 限定御船印など3商品",
       "summary": "",
-      "source": "せんだいマチプラ",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IeVBXV0k2YjQyTi1tLW1HSk0zLWFuUTFjSkZxOF85NUx6cVdqNkJTVElMSG0wQWV2WkJXSzJRYWVGdzdQb1VzRThTY09FY2o0OTlUaEpobmYtZUZyQmln?oc=5",
-      "published": "2026-12-04T18:17+09:00",
-      "place": "青葉区",
-      "placeKind": "ward",
-      "matched": "青葉区",
-      "ward": "青葉区",
-      "lat": 38.267731,
-      "lng": 140.869489
-    },
-    {
-      "id": "news-364844acf3",
-      "category": "gourmet",
-      "type": "other",
-      "typeLabel": "その他のグルメ",
-      "typeIcon": "🍴",
-      "title": "グルメ杵屋、酒と韓国おかず「呑んで韓」を仙台に 韓国料理も専門店化、杵屋はオケージョンで斬る",
-      "summary": "",
-      "source": "FDN フードリンクニュース",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aQm1uY09zT29qLUNwU2x3bUtEWklfZlRlRV9GVUZyTGRSNzhLZ1dMVGhGQUxta3dad3hOOHR0R2NZc0lwZlFlTTRsbWFyTTRIWTFhaHVuQTEzS1hSUjdWVFRn?oc=5",
-      "published": "2026-12-04T17:00+09:00",
+      "source": "Funeco",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBWc3lPbkFtUzZBRmNYS19EdG9vMDNfaDNVYnpBYnVKX1pEUEUweHNuZUpLYl9Ua3BJSWZQUXlfdEtvWmFzekJqWDNR?oc=5",
+      "published": "2026-12-02T17:00+09:00",
       "place": "市全体",
       "placeKind": "city",
       "matched": "",
       "ward": "",
-      "lat": 38.26701,
-      "lng": 140.864634
-    },
-    {
-      "id": "news-b0e50b96fe",
-      "category": "gourmet",
-      "type": "other",
-      "typeLabel": "その他のグルメ",
-      "typeIcon": "🍴",
-      "title": "12/12・仙台戦 スタジアムグルメ情報",
-      "summary": "",
-      "source": "大宮アルディージャ",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96Z1R2NU9ZaThydmZKOVVaRXVRYjUzVkJCTXlkUEZvTVE3aWFtVUdWdmh0VjNjWk92R3I5allyd003T0J6TmlDOUszOHM3ZEdOZzFMYnNLRVhwUQ?oc=5",
-      "published": "2026-12-03T17:00+09:00",
-      "place": "市全体",
-      "placeKind": "city",
-      "matched": "",
-      "ward": "",
-      "lat": 38.271749,
-      "lng": 140.872045
+      "lat": 38.272605,
+      "lng": 140.868086
     }
   ]
 }
