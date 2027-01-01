@@ -1,6 +1,6 @@
 {
   "_comment": "東京23区内のライブカメラ。type: youtube（YouTubeのライブを埋め込む）・links（配信元のページへのリンクの一覧）。lat/lng はおおよその位置（ウェザーニュースは区役所の位置）。youtube は scripts/fetch_livecams.py --city tokyo が配信中の動画（videoId・live・embeddable）を調べて書き込む。titleKeywords を書くと、その語を含むタイトルの配信だけを使う。",
-  "checkedAt": "2027-01-02T02:44+09:00",
+  "checkedAt": "2027-01-02T08:58+09:00",
   "cameras": [
     {
       "id": "kasumigaseki-cam",
@@ -51,9 +51,9 @@
       "siteUrl": "https://www.youtube.com/watch?v=pm65bK0rw4M",
       "youtube": {
         "channelId": "UCQZvctelm9hPKKkP0RpvFyQ",
-        "videoId": null,
-        "live": false,
-        "embeddable": null
+        "videoId": "Ag0uVxDKngE",
+        "live": true,
+        "embeddable": true
       }
     },
     {
@@ -555,7 +555,7 @@
       "siteUrl": "https://www.youtube.com/watch?v=d7VthBGkPvw",
       "youtube": {
         "channelId": "UCE5uxiZBrhwFPwzlSfmdWQA",
-        "videoId": "XUT5f5JuGBk",
+        "videoId": "bM6v_U4tXA8",
         "live": true,
         "embeddable": true
       }
@@ -572,7 +572,7 @@
       "siteUrl": "https://www.youtube.com/watch?v=pOhgG8bTIkc",
       "youtube": {
         "channelId": "UCDyC7xeQxsihyZj8SoICLEw",
-        "videoId": "v7uDNtyNhQw",
+        "videoId": "gUXLrn7omsU",
         "live": true,
         "embeddable": true,
         "titleKeywords": [
@@ -592,7 +592,7 @@
       "siteUrl": "https://www.youtube.com/watch?v=qB2u0egPILQ",
       "youtube": {
         "channelId": "UCQejnkADwqjZcWHO6s53TyQ",
-        "videoId": "DZ_2sMPj_vA",
+        "videoId": "ClisMp9fBwA",
         "live": true,
         "embeddable": true
       }
@@ -629,7 +629,7 @@
       "siteUrl": "https://www.youtube.com/watch?v=6ZBrisjGTro",
       "youtube": {
         "channelId": "UC9fzK_WLWg0U6Y3EON9-nKw",
-        "videoId": "vbnzPIIAZYs",
+        "videoId": "DaIXMT2tPa8",
         "live": true,
         "embeddable": false
       }
